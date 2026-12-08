@@ -32,8 +32,9 @@ subject may be very young.
 "HasanBroker" was the original owner and public face of one of the forums that
 competed to replace BreachForums after its repeated seizures. According to
 KELA's tracking of the period, he launched the forum on a clearnet domain in
-January 2026; it moved to breached[.]st in March after that domain was
-suspended, and claimed to have imported over 300,000 users. KELA records him
+January 2026; by March it was operating at breached[.]st (KELA's own account
+is inconsistent about when that domain came into use), and it claimed to have
+imported over 300,000 users. KELA records him
 announcing attacks on rival forums, including a claimed takedown in February
 and a campaign with a group using the LAPSUS$ name in March, while the forum
 itself hosted advertisements for stolen source code and ransomware affiliate
