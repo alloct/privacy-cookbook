@@ -1,0 +1,5 @@
+{
+    "section":  "Private AI",
+    "layout":  "layouts/article.njk",
+    "sectionUrl":  "/ai/"
+}

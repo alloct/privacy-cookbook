@@ -78,6 +78,18 @@
     ]
   },
   {
+    "title": "Private AI",
+    "url": "/ai/",
+    "items": [
+      { "title": "How AI Services Use Your Data", "url": "/ai/how-your-data-is-used/" },
+      { "title": "AI Privacy Settings", "url": "/ai/data-settings/" },
+      { "title": "Sensitive Data and AI", "url": "/ai/sensitive-data/" },
+      { "title": "AI Chats as Evidence", "url": "/ai/ai-chats-as-evidence/" },
+      { "title": "Private AI Services", "url": "/ai/private-options/" },
+      { "title": "Self-Hosting AI", "url": "/ai/self-hosting/" }
+    ]
+  },
+  {
     "title": "Recommendations",
     "url": "/recommendations/",
     "items": [
