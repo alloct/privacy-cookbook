@@ -14,8 +14,8 @@ life's contexts so that exposure of one doesn't cascade into the others. It
 is how a breach of your gaming forum account doesn't reach your employer,
 and how a pseudonymous byline survives the author's coffee being subpoenaed.
 
-Everyone already does this socially, you don't tell your boss what you tell
-your doctor. The digital versions just require more deliberateness, because
+Everyone already does this socially: you don't tell your boss what you tell
+your doctor. The digital version takes more deliberate effort, because
 platforms are engineered to *join* contexts.
 
 ## The levels
@@ -24,13 +24,13 @@ platforms are engineered to *join* contexts.
 (or profile) for accounts that know your name; another for general browsing
 with [stricter settings](/browsing/browser-hardening/). Add
 [email aliases](/communications/email/) per service. Cost: nearly zero.
-Defeats: most commercial cross-context profiling, breach cascade.
+Defeats: most commercial cross-context profiling and breach cascades.
 
 **Level 2: separate the identities (pseudonymity).** A persona with its own
 email, username, passwords, and accounts, never touching your real ones.
 Sufficient against doxxing by other users, casual investigation, and
-platform data sharing, the realistic adversaries for most people who need
-a name that isn't theirs (moderators, sex workers, people writing about
+platform data sharing. Those are the realistic adversaries for most people
+who need a name that isn't theirs (moderators, sex workers, people writing about
 their employer's industry).
 
 **Level 3: separate the infrastructure (anonymity).** When the adversary
@@ -39,19 +39,22 @@ sessions ([Tor Browser](/network/tor/)), payment that doesn't chain back
 (prepaid, appropriately acquired crypto), no shared phone number, hardware
 or VM separation (Qubes OS exists for exactly this), and no cellular device
 that travels with the identity. This level is expensive to maintain
-honestly; claiming it while doing Level 2 is how people get hurt.
+properly; believing you are at Level 3 while doing Level 2 is how people
+get hurt.
 
 ## The linkage channels
 
 Compartments fail at their joins. The known ways identities get connected:
 
 - **Direct reuse:** an email, username, phone number, payment method, or
-  password shared across compartments. The most common and most avoidable, see [the Ulbricht](/darwin-awards/ross-ulbricht/) and
-  [AlphaBay](/darwin-awards/alphabay-welcome-email/) cases for the canonical
-  , career-ending versions.
-- **Network identity:** the same IP address serving both identities, one
+  password shared across compartments. The most common and most avoidable. See
+  [the Ulbricht](/darwin-awards/ross-ulbricht/) and
+  [AlphaBay](/darwin-awards/alphabay-welcome-email/) cases for the best
+  known, career-ending examples.
+- **Network identity:** the same IP address serving both identities. One
   login without [Tor](/network/tor/) or the VPN
-  ([Guccifer 2.0](/darwin-awards/guccifer-2/)) is a durable, logged join.
+  ([Guccifer 2.0](/darwin-awards/guccifer-2/)) creates a lasting, logged
+  link.
 - **Fingerprints:** the same [browser fingerprint](/browsing/fingerprinting/)
   across sessions quietly links them for anyone with visibility into both.
 - **Content:** writing style (stylometry is a real, published technique),
@@ -67,11 +70,11 @@ Compartments fail at their joins. The known ways identities get connected:
 - **Fewer, cleaner compartments.** Two identities maintained perfectly beat
   five maintained approximately. Every compartment multiplies bookkeeping.
 - **Write it down (securely).** Which email, which username, which payment,
-  which browser for each compartment, ambiguity produces the fatal
+  which browser for each compartment. Uncertainty leads to the fatal
   "just this once" improvisation. A [password manager](/accounts/password-managers/)
   section per identity works.
 - **Never migrate anything across.** A photo, a phrase you're proud of, a
-  favorite username "just this once", cross-contamination is permanent, and
+  favorite username "just this once": cross-contamination is permanent, and
   history (archives, caches, breach dumps) never forgets the week your new
   identity reused the old handle.
 - **Decide the compartment's birth story.** An identity created from your
@@ -80,5 +83,5 @@ Compartments fail at their joins. The known ways identities get connected:
 
 The [Darwin Awards](/darwin-awards/) section is, from one angle, a list of
 compartmentalization failures by people with far stronger incentives than
-you have. The lesson isn't their sophistication, it's that the joins are
-where everyone breaks.
+you have. The lesson is that the joins are where everyone breaks, however
+sophisticated they are.

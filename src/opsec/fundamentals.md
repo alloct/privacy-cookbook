@@ -20,7 +20,7 @@ most military process, it translates to civilian life without loss:
    This is [threat modeling](/start-here/threat-modeling/).
 3. **Analyze vulnerabilities.** Where does that information currently leak?
    Usernames, writing style, posting times, metadata, friends who tag you.
-4. **Assess risk.** Likelihood × consequence, honestly. You cannot fix
+4. **Assess risk.** Likelihood × consequence, estimated realistically. You cannot fix
    everything; fix what matters.
 5. **Apply countermeasures.** Only now do tools enter the picture, chosen
    to close the leaks you found, not the leaks that are fashionable.
@@ -33,11 +33,11 @@ timezone-revealing messages under a username you've had since high school.
 
 ## Consistency beats intensity
 
-A single gap collapses the whole effort, and this is the defining, brutal
-property of OPSEC. Signal for 99 conversations and SMS for the hundredth;
+A single gap collapses the whole effort. This is the defining property of
+OPSEC. Signal for 99 conversations and SMS for the hundredth;
 Tor every time except once from home; metadata stripped from every photo but
 one. The [Sabu entry](/darwin-awards/sabu-lulzsec/) in our Darwin Awards is
-the canonical example: an experienced operator, unmasked by logging into IRC
+the best-known example: an experienced operator, unmasked by logging into IRC
 without Tor a single time.
 
 The practical corollary: **choose a level of protection you can sustain
@@ -47,8 +47,8 @@ a paranoid routine with monthly lapses.
 
 ## The failure patterns
 
-Studied across real cases, deanonymization is boring. It's almost always one
-of these:
+Across real cases, deanonymization is rarely clever. It is almost always
+one of these:
 
 - **Reuse.** A username, email, password, phone number, wallet, or server
   shared between the protected identity and an unprotected one
@@ -73,5 +73,5 @@ in the discipline: information shared is information you no longer control.
 OPSEC thinking can tip into a paranoia that costs more than any adversary
 ever will. The five-step process is also the antidote: it tells you what
 *doesn't* matter, which is most things. Decide what's critical, protect it
-without exceptions, and let the rest be normal life. Sustainable is the
-whole game.
+without exceptions, and let the rest be normal life. What you can sustain is what
+protects you.

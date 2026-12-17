@@ -11,8 +11,8 @@ last_reviewed: 2026-08-24
 
 Social engineering is hacking the person instead of the machine: convincing
 you to open the door rather than picking the lock. It works because it
-exploits reflexes that are correct in normal life, helpfulness, deference to
-authority, urgency response, and because it scales. Verizon's annual breach
+exploits reflexes that are correct in normal life (helpfulness, deference
+to authority, responding to urgency), and because it scales. Verizon's annual breach
 report has for years attributed a substantial share of breaches to the human
 element rather than technical exploitation.[^dbir]
 
@@ -33,9 +33,9 @@ Nearly every social-engineering attack combines three ingredients:
 - **An ask.** Click this, read me the code, install this remote-access
   tool, buy gift cards, wire the payment, let me through the door.
 
-The technical delivery varies, email phishing, SMS ("smishing"), voice
-calls with cloned or convincing voices, QR codes, fake login pages, but the
-skeleton doesn't.
+The delivery varies (email phishing, SMS "smishing", voice calls with
+cloned or convincing voices, QR codes, fake login pages), but the
+structure doesn't.
 
 ## The defenses that work
 
@@ -43,29 +43,29 @@ skeleton doesn't.
 never authenticate a contact through the channel it arrived on. Bank calls
 you? Hang up, call the number on your card. Email from your boss asks for a
 payment? Message them on the channel you already use. IT needs your code?
-IT doesn't need your code, real support never asks for MFA codes or
-passwords, full stop.
+IT doesn't need your code. Real support never asks for MFA codes or
+passwords.
 
 **Let urgency raise suspicion, not compliance.** Legitimate institutions
 almost never require irreversible action in minutes. The pressure to act
-*now* is the most reliable tell in the entire genre, treat manufactured
-urgency as the attack itself.
+*now* is the most reliable warning sign. Treat manufactured urgency as
+the attack itself.
 
 **Make the technology absorb what it can.** A
 [password manager](/accounts/password-managers/) refuses to autofill a
 lookalike domain; [phishing-resistant MFA](/accounts/passkeys/) produces
-nothing a fake page can use; call-screening quietly deletes the problem.
+nothing a fake page can use; call screening stops many scam calls before they ring.
 Every attack the tooling eats is one that never reaches the human.
 
 **Shrink the pretext material.** The attacker's script is assembled from
 what's findable about you: role, colleagues, vendors, travel, breach data.
-You can't zero it, but the difference between a generic phish and a
+You can't remove all of it, but the difference between a generic phish and a
 convincing spear-phish is exactly the information you've
 [left lying around](/data/data-minimization/).
 
-## If you got got
+## If it worked on you
 
-Speed matters more than composure. Change the exposed password (and
+Act fast. Change the exposed password (and
 [everywhere it was reused](/accounts/passwords/)), revoke active sessions,
 notify the bank while transactions are still reversible, warn the contacts
 whose names are now in the attacker's hands, and (in organizations) report

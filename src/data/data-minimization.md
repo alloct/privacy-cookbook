@@ -37,15 +37,15 @@ merchant a distinct, cancelable number.
 it; a one-time purchase doesn't need one.
 
 **App permissions are collection pipes.** Location, contacts, and microphone
-access feed databases, not just features. Deny by default, grant
-while-in-use, and audit quarterly, the phone platforms now make this easy
+access feed databases as well as features. Deny by default, grant
+while-in-use, and audit quarterly. The phone platforms now make this easy
 ([Devices](/devices/)).
 
 ## Shrink the stock
 
 Collection you can't prevent, you can often expire:
 
-- **Delete dormant accounts.** Each one is standing exposure, a future
+- **Delete dormant accounts.** Each one is a standing exposure: a future
   breach, a reusable identity, an [account-recovery](/accounts/account-recovery/)
   path you forgot you had. Directories like JustDeleteMe index the deletion
   procedures services prefer to hide.
@@ -55,11 +55,11 @@ Collection you can't prevent, you can often expire:
   A one-time setting beats a recurring chore.
 - **Prune your own archives.** Decades of email, chat exports, and cloud
   folders are a subpoena-able biography (see
-  [Backups](/data/backups/) for the tension with keeping what matters, the
-  resolution is deliberate keeping, not accidental hoarding).
+  [Backups](/data/backups/) on keeping what matters; the answer is
+  deliberate keeping, not accidental hoarding).
 - **Data-broker removal.** In the US, brokers republish what they scrape, so
-  removal is a subscription chore rather than a victory, services exist to
-  automate it, and minimizing what enters the pipeline upstream is the more
+  removal is an ongoing chore rather than a one-time fix. Services exist to
+  automate it, but minimizing what enters the pipeline upstream is the more
   durable fix.
 
 ## The design principle
@@ -68,4 +68,4 @@ When you have a choice between two ways to do anything, prefer the one that
 creates the smaller record: the messenger that
 [retains less](/communications/metadata/), the payment that shares less, the
 form with more blanks, the account not created. Minimization isn't a weekend
-project; it's a tiebreaker you apply for free, forever.
+project; it is a tiebreaker you apply every time, at no cost.
