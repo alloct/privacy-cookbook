@@ -54,7 +54,7 @@ witnesses and phone location data.[^reg] He pleaded guilty in
 
 Las Vegas police said the man who detonated a Cybertruck outside a hotel on
 1 January 2025 had used ChatGPT to research explosives, ammunition and
-fireworks laws, and the sheriff called it a "game-changer." The attacker
+fireworks laws, and the sheriff called it a "game-changer." The attacker <!-- style-ok -->
 died in the explosion; there was no prosecution.[^npr]
 
 ### The first known federal warrant to OpenAI (2025)

@@ -68,7 +68,7 @@ the terms it negotiated, or don't use AI for that task.
 
 The same instinct applies to friends and family: their messages, photos and
 medical details are theirs. Summarizing a group chat with a cloud AI shares
-everyone's words, not just yours.
+the words of everyone in it.
 
 ## What not to type into a hosted assistant
 

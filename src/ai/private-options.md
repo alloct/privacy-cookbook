@@ -1,6 +1,6 @@
 ---
 title: Private AI Services
-description: Hosted AI assistants built not to keep or read your conversations. What "private" can mean, how to check it, and the honest drawbacks of Duck.ai, Lumo, Confer, and Apple's Private Cloud Compute.
+description: Hosted AI assistants built not to keep or read your conversations. What "private" can mean, how to check it, and the drawbacks of Duck.ai, Lumo, Confer, and Apple's Private Cloud Compute.
 tags:
   - ai
   - tools
