@@ -14,8 +14,7 @@ protects the letter; metadata is the envelope, and envelopes are collected in
 bulk precisely because they don't require breaking any encryption.
 
 Former NSA and CIA director Michael Hayden put it plainly: "We kill people
-based on metadata."[^hayden] The point of quoting that is not drama, it's
-that the people best positioned to compare content and metadata consider
+based on metadata."[^hayden] The quote matters because the people best placed to compare content and metadata consider
 metadata the more operational of the two.
 
 [^hayden]: Michael Hayden, remarks at the Johns Hopkins Foreign Affairs Symposium, April 2014. Widely reported; see e.g. [The New York Review of Books, "We Kill People Based on Metadata"](https://www.nybooks.com/online/2014/05/10/we-kill-people-based-metadata/).
@@ -27,14 +26,14 @@ specialist's name, roughly why), a 2 a.m. call to a crisis line, daily calls
 to one number that stop abruptly, which colleagues you talk to outside work
 hours. Aggregated, the contact graph reconstructs your social network,
 routines, and relationships with a fidelity content rarely adds much to.
-Every hop in the graph implicates other people, collecting *your* metadata
-maps *their* lives too.
+Every link in the graph involves other people, so collecting *your*
+metadata maps *their* lives too.
 
 ## Where it accumulates
 
 - **Carriers:** every call, SMS, and data session, tied to a tower location,
   retained under whatever your jurisdiction's rules are.
-- **Messaging providers:** varies enormously, the comparison table in
+- **Messaging providers:** varies enormously. The comparison table in
   [Messaging](/communications/messaging/) is mostly a metadata table.
 - **Email providers:** full correspondence graphs going back years; PGP
   encrypts the body while headers stay readable.
@@ -52,17 +51,18 @@ Ranked by effect:
 2. **Move conversations off carrier channels.** Calls and SMS generate
    carrier records by design; the same conversation inside an E2EE messenger
    generates, at most, encrypted-traffic timing.
-3. **Shrink the retained history.** Disappearing messages limit not just
-   content exposure but the reconstructable record on both ends.
+3. **Shrink the retained history.** Disappearing messages limit both content
+   exposure and the record that can be reconstructed on either end.
 4. **Separate contexts.** Metadata links identities: one account that talks
    to both your family and your activist group joins the two graphs. This is
    the [compartmentalization](/opsec/compartmentalization/) problem in its
    purest form.
 5. **Network-layer cover** ([VPN](/network/vpns/), [Tor](/network/tor/))
-   hides *which services* you touch from network observers, one metadata
-   layer among several, not a solution to the provider-side layers above it.
+   hides *which services* you use from network observers. That is one
+   metadata layer among several and does nothing about the provider-side
+   layers above it.
 
-## The honest ceiling
+## The limit
 
 You cannot zero this out. Timing, message sizes, and traffic patterns leak
 information even from the best systems, and academic traffic-analysis

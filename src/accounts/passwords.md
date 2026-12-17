@@ -11,11 +11,11 @@ last_reviewed: 2026-08-24
 Two properties determine whether a password protects you: whether it is
 **unique**, and whether it is **hard to guess**. Uniqueness matters more.
 
-## Reuse is the real killer
+## Reuse is the main risk
 
 When a website is breached, its password database ends up in credential lists
-that attackers replay against every other major service, an automated
-technique called credential stuffing. A strong password reused on two sites is
+that attackers replay against every other major service. This automated
+technique is called credential stuffing. A strong password reused on two sites is
 only as safe as the weaker site's database. This is why "is my password
 strong?" is the wrong question. The right question is "does anything else use
 this password?"
@@ -26,7 +26,7 @@ is why the manager comes first and password advice second.
 
 ## What "strong" means
 
-Strength is resistance to guessing, measured in entropy, the number of
+Strength is resistance to guessing, measured in entropy: the number of
 possibilities an attacker must try. Length contributes far more than symbol
 substitutions. `Tr0ub4dor&3`-style passwords are hard for humans and easy for
 cracking rigs; a random six-word passphrase is the opposite.
@@ -35,20 +35,20 @@ For passwords a machine stores (the vast majority): let the password manager
 generate 20+ random characters. You never type them, so there is no reason to
 make them memorable.
 
-For the handful you must memorize, your manager's master password, your
-computer login, full-disk encryption, use a **diceware passphrase**: five to
+For the handful you must memorize (your manager's master password, your
+computer login, full-disk encryption), use a **diceware passphrase**: five to
 seven words selected randomly from a wordlist, using dice or a trusted
 generator. The EFF publishes wordlists designed for this.[^eff] A five-word
 passphrase from the EFF long list carries about 64 bits of entropy; seven
-words about 90. The words must be *randomly* selected, a sentence you made
-up is dramatically weaker than it looks, because humans choose predictable
+words about 90. The words must be *randomly* selected. A sentence you made
+up is much weaker than it looks, because humans choose predictable
 words in predictable orders.
 
 [^eff]: Electronic Frontier Foundation, [Dice-Generated Passphrases](https://www.eff.org/dice).
 
 ## Rules that no longer apply
 
-Current NIST guidance dropped two rituals that refuse to die:[^nist]
+Current NIST guidance dropped two old rules that are still widely enforced:[^nist]
 
 - **Scheduled password rotation.** Forced 90-day changes produce `Password1`,
   `Password2`, `Password3`. Change passwords when there is evidence of

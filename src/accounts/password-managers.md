@@ -11,8 +11,8 @@ last_reviewed: 2026-08-24
 
 A password manager is an encrypted database of credentials unlocked by one
 strong master passphrase. It is the highest-value security tool available to
-a normal person, because it makes unique passwords, the thing that actually
-prevents most account takeovers, effortless instead of impossible.
+a normal person, because it makes unique passwords effortless instead of impossible, and
+unique passwords are what prevent most account takeovers.
 
 ## The trust question
 
@@ -45,7 +45,7 @@ independent audit reports. If a product has neither, pass.
 
 Autofill from a browser-integrated manager also resists phishing: the
 extension fills credentials only on the domain they were saved for, so a
-lookalike domain gets nothing, a protection your eyes don't reliably provide.
+lookalike domain gets nothing. Your eyes do not reliably catch lookalikes.
 
 ## Cloud sync or local file?
 
@@ -71,8 +71,8 @@ cost. See our [specific recommendations](/recommendations/password-managers/).
    [Passwords](/accounts/passwords/)). Write it on paper and store it
    somewhere physically secure until it's memorized. This is the one password
    you can never reset.
-3. Save credentials as you log in to things, don't try to migrate everything
-   in one sitting.
+3. Save credentials as you log in to things. Don't try to migrate
+   everything in one sitting.
 4. When the vault has accumulated your real accounts, spend an hour replacing
    the reused passwords, starting with email, banking, and anything holding
    payment methods.
@@ -80,6 +80,6 @@ cost. See our [specific recommendations](/recommendations/password-managers/).
    it with your important documents. Test a restore once.
 
 ::: warning
-If the vault is protected by a weak master passphrase, everything above is
-theater. The master passphrase is the one place where effort is mandatory.
+If the vault is protected by a weak master passphrase, none of the above
+protects you. The master passphrase is the one place where effort is mandatory.
 :::

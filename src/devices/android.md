@@ -10,7 +10,7 @@ last_reviewed: 2026-08-24
 ---
 
 Android's privacy story is really two stories: the operating system, which
-has grown genuinely strong isolation and permission controls, and the Google
+has developed strong isolation and permission controls, and the Google
 services layered onto it, which are a comprehensive data-collection platform.
 Most "Android privacy" work is about narrowing the second while keeping the
 first.
@@ -20,21 +20,21 @@ first.
 1. **Settings > Security & privacy > Permission manager.** Audit Location,
    Camera, Microphone, and Contacts. Revoke anything without an obvious
    functional need; prefer "Ask every time" and "While using" over "Always."
-   Location deserves special suspicion, weather widgets and shopping apps
-   collecting "always" location are selling it.
+   Be especially suspicious about location: weather widgets and shopping
+   apps that collect it "always" are usually selling it.
 2. **Turn off the advertising ID** (Privacy > Ads > Delete advertising ID).
-   This single toggle degrades cross-app tracking meaningfully.
-3. **Google account, not just the phone:** myaccount.google.com > Data &
+   This one toggle makes cross-app tracking noticeably harder.
+3. **Your Google account, as well as the phone:** myaccount.google.com > Data &
    privacy. Set Web & App Activity, Location History (Timeline), and YouTube
-   History to off or auto-delete at the shortest interval. This is where the
-   real dossier lives.
+   History to off or auto-delete at the shortest interval. This is where
+   most of the data about you is kept.
 4. **Private DNS** (Network settings): a filtering resolver like Quad9 or
-   Mullvad covers every app on the device, see [DNS](/network/dns/).
+   Mullvad covers every app on the device. See [DNS](/network/dns/).
 5. **Notifications on the lock screen** leak message contents to anyone
    holding the phone; set sensitive apps to hide content.
 6. **Review "special app access":** device admin apps, usage access,
    accessibility services. Accessibility is the permission malware wants
-   most, nothing should be there you didn't knowingly put there.
+   most. Nothing should be there that you didn't knowingly put there.
 7. **Updates:** take them immediately, and treat the device's end-of-support
    date as a real deadline. An unpatched phone accumulates publicly known,
    actively exploited holes.
@@ -42,10 +42,9 @@ first.
 ## App hygiene
 
 Install from the Play Store or F-Droid, not sideloaded APKs from search
-results. Before installing anything, the question isn't "is this app
-malware", it's "does this app's business model require my data." A free
-flashlight-tier utility with network access and a location permission is
-answering that question honestly in its manifest. Fewer apps is the strongest
+results. Before installing anything, ask whether the app's business model requires your data, as well as
+whether it is malware. A free flashlight-style utility that asks for
+network access and location has answered that question in its manifest. Fewer apps is the strongest
 app-privacy policy; the browser version of a service almost always collects
 less than the app.
 
@@ -63,14 +62,16 @@ can't uninstall.
 Fully de-Googling stock Android isn't possible; Play Services runs with deep
 privileges and its collection is part of the deal. If your
 [threat model](/start-here/threat-modeling/) justifies more,
-[GrapheneOS](https://grapheneos.org/) (a hardened Android for Pixel devices) removes Google from the trusted base while (optionally) running Play
-Services as an unprivileged, sandboxed app. It's the credible version of the
-"private phone," with real costs: supported hardware only, some app
+[GrapheneOS](https://grapheneos.org/), a hardened Android for Pixel
+devices, removes Google from the trusted base and can optionally run Play
+Services as an unprivileged, sandboxed app. It is the most credible
+"private phone" option, and it has costs: supported hardware only, some app
 compatibility friction (payment and banking apps vary), and no Google device
 services. For most people the settings pass captures most of the value; for
-journalists, activists, and the seriously targeted, Graphene is the standard
-recommendation for a reason.
+journalists, activists, and the seriously targeted, GrapheneOS is the usual
+recommendation.
 
-One thing no OS fixes: the cellular network. Your carrier logs which towers
-your SIM touches, continuously, by design, that's a
-[metadata problem](/communications/metadata/) settings can't reach.
+One thing no OS fixes: the cellular network. Your carrier continuously logs which
+towers your SIM connects to. That is a
+[metadata problem](/communications/metadata/) that phone settings can't
+reach.

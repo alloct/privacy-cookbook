@@ -8,9 +8,9 @@ last_reviewed: 2026-08-24
 
 Every connection you make crosses networks run by someone else: your ISP,
 your employer, a coffee shop, a mobile carrier. Each operator sees something,
-and the tools in this section change *who* sees *what*, they never reduce it
-to nobody-sees-nothing.
+and the tools in this section change *who* sees *what*. None of them gets it
+down to nobody seeing anything.
 
 That framing matters, because most network privacy tools are sold as
-invisibility and are actually trust relocation. These pages spell out exactly
+invisibility when what they do is move trust from one party to another. These pages spell out exactly
 what moves where.

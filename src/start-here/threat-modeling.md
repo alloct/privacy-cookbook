@@ -8,9 +8,9 @@ status: published
 last_reviewed: 2026-08-24
 ---
 
-A threat model is a short, honest answer to five questions. Without one, you
-will copy someone else's precautions, usually someone with very different
-problems, and end up inconvenienced in ways that don't protect you.
+A threat model is a short, realistic answer to five questions. Without one,
+you will copy someone else's precautions (usually someone with very
+different problems) and end up inconvenienced in ways that don't protect you.
 
 ## The five questions
 
@@ -23,8 +23,8 @@ problems, and end up inconvenienced in ways that don't protect you.
    (for most people) not.
 4. **How bad are the consequences if I fail?** Annoyance, financial loss,
    unemployment, physical danger. Rank them.
-5. **How much trouble am I willing to go through?** Be honest. A measure you
-   abandon in three weeks protects nothing.
+5. **How much trouble am I willing to go through?** Answer realistically. A
+   measure you abandon in three weeks protects nothing.
 
 This framework is adapted from the Electronic Frontier Foundation's
 [Surveillance Self-Defense](https://ssd.eff.org/module/your-security-plan)
@@ -40,7 +40,7 @@ The defenses that work against one adversary can be useless (or harmful) against
 | Opportunistic criminals | [Password manager](/accounts/password-managers/), [MFA](/accounts/multi-factor-authentication/), updates, [backups](/data/backups/) | Exotic anonymity tools |
 | Someone with access to your device | Device encryption, strong screen lock, separate accounts | Network-level tools; they're already past the network |
 | Your ISP or network operator | [Encrypted DNS](/network/dns/), HTTPS, [VPN](/network/vpns/) or [Tor](/network/tor/) | Blocking cookies |
-| A motivated government | Strict [compartmentalization](/opsec/compartmentalization/), Tor, minimal digital footprint, and honest assessment of whether technology helps at all | A consumer VPN and wishful thinking |
+| A motivated government | Strict [compartmentalization](/opsec/compartmentalization/), Tor, minimal digital footprint, and a clear view of whether technology helps at all | A consumer VPN and wishful thinking |
 
 ## Common failure modes
 
@@ -61,7 +61,7 @@ and laws. Reread yours when your life changes.
 
 ## Write it down
 
-Actually write the answers down, a few sentences is enough. The rest of this
+Write the answers down. A few sentences is enough. The rest of this
 site constantly refers back to threat models, because almost every
 recommendation is conditional on one. When a guide here says "if your
 adversary is X," that is your cue to check the notes you made today.

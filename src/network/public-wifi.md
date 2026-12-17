@@ -13,12 +13,12 @@ your email and hijack your sessions with off-the-shelf tools, because most
 sites ran plain HTTP. Today HTTPS covers the overwhelming majority of web
 traffic, and the classic coffee-shop attack reads mostly ciphertext.
 
-The real exposures are narrower and worth stating precisely.
+The remaining exposures are narrower, and this page states them precisely.
 
 ## What a hostile network sees today
 
 - **Which sites you contact.** Via [DNS](/network/dns/) queries, SNI in the
-  TLS handshake, and destination IPs. Contents, no; destinations, yes.
+  TLS handshake, and destination IPs. The network sees where you connect, not what you send.
 - **Your device's MAC address**, historically usable to recognize the same
   device across visits and locations. Modern iOS, Android, and Windows
   default to per-network MAC randomization, which blunts this; verify it's
@@ -30,8 +30,8 @@ The real exposures are narrower and worth stating precisely.
 
 An active attacker (a fake access point with the same name, or a compromised
 router) can additionally attempt HTTPS downgrades and serve malicious captive
-pages. Browsers have gotten hard to downgrade. HSTS and HTTPS-only mode
-exist for exactly this, but "hard" isn't "impossible," and non-browser
+pages. Browsers have become hard to downgrade (HSTS and HTTPS-only mode
+exist for exactly this), but hard is not impossible, and non-browser
 traffic varies.
 
 ## Settings that matter
@@ -53,14 +53,14 @@ traffic varies.
 
 ## Where a VPN fits
 
-A [VPN](/network/vpns/) collapses the remaining exposures, visible
-destinations, portal snooping, active-attack surface, into one encrypted
+A [VPN](/network/vpns/) folds the remaining exposures (visible
+destinations, portal snooping, active attacks) into one encrypted
 tunnel to a provider you chose in advance. On networks you have specific
 reason to distrust (hotel networks abroad, conference Wi-Fi, anywhere you're
-a plausible target), that's a clean win. On the average café network, it's a
-modest improvement rather than a rescue: your phone's LTE hotspot is often
-the simpler answer when something genuinely sensitive can't wait.
+a plausible target), that is a clear improvement. On the average café network, it is a
+modest one. Your phone's mobile hotspot is often the simpler answer when
+something sensitive can't wait.
 
-The summary nobody sells: public Wi-Fi in 2026 is mostly a *metadata* leak
+In summary, public Wi-Fi in 2026 is mostly a *metadata* leak
 and an *edge-case* attack surface. Fix the settings above once, and stop
 rerouting your life around airport lounges.

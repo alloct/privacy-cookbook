@@ -34,8 +34,8 @@ mode, cookie clearing, and VPNs. A VPN changes your IP, not your GPU.
 ## The counterintuitive part
 
 You cannot fight fingerprinting by customizing your browser to be "more
-private" one tweak at a time. Each unusual setting, a spoofed user agent, a
-disabled API, a rare extension leaking its presence, makes your fingerprint
+private" one tweak at a time. Each unusual setting (a spoofed user agent, a
+disabled API, a rare extension leaking its presence) makes your fingerprint
 *more* distinctive. Fingerprinting resistance is a crowd property: you are
 protected when your browser is indistinguishable from many other people's,
 which is precisely what casual tweaking destroys.
@@ -46,7 +46,7 @@ There are two coherent strategies:
 every user present nearly identical values: standardized window sizes, fonts,
 time zone handling, and blocked or normalized APIs. Your fingerprint matches
 thousands of other users, so it identifies nobody. The cost is breakage and
-inconvenience, a price worth paying when the
+inconvenience, which is worth paying when the
 [threat model](/start-here/threat-modeling/) calls for it.
 
 **Reduce and randomize (pragmatic).** Firefox's fingerprinting protections
@@ -57,7 +57,7 @@ determined adversary and isn't designed to.
 
 For most people: use a browser with built-in fingerprinting defenses (Brave,
 Firefox with strict protections), block the tracking scripts outright with
-uBlock Origin (a fingerprinting script that never loads learns nothing) and
+uBlock Origin (a fingerprinting script that never loads learns nothing), and
 resist the urge to install five anti-fingerprinting extensions. For
 anonymity-grade needs, only the crowd strategy is credible.
 
@@ -71,7 +71,7 @@ Use them to understand which properties leak, not as a pass/fail exam.
 ## Where this fits
 
 Fingerprinting is one linkage channel among several. If you log in to a site,
-the fingerprint is moot, you identified yourself. The realistic goals are:
+the fingerprint does not matter: you identified yourself. The realistic goals are:
 deny cheap cross-site tracking (achievable with the pragmatic strategy), or
 deny linkage between separated identities (requires the crowd strategy plus
 the discipline described in

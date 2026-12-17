@@ -10,8 +10,8 @@ last_reviewed: 2026-08-24
 ---
 
 Apple's business model doesn't depend on advertising against your data,
-which shows up as stronger defaults than stock Android. App Tracking
-Transparency, on-device processing, per-app privacy labels. That's a real
+which shows in stronger defaults than stock Android: App Tracking
+Transparency, on-device processing, and per-app privacy labels. That is a
 head start, not a finish line: iCloud custody, Apple's own data collection,
 and lock-screen leaks all remain your decisions to make.
 
@@ -33,21 +33,21 @@ and lock-screen leaks all remain your decisions to make.
    formality against extraction tooling.
 5. **Lock screen:** Settings > Notifications > Show Previews > When
    Unlocked. Also review what's reachable from the locked phone (Control
-   Center, Wallet, Reply), each is a function someone who picks up your
+   Center, Wallet, Reply). Each one is something a person who picks up your
    phone can use.
 6. **Safari:** or install a [browser you chose](/browsing/browsers/); either
    way set a non-profiling [search engine](/browsing/search-engines/) and
    confirm "Prevent Cross-Site Tracking" is on.
 7. **Mail > Privacy Protection on.** Blocks read-receipt tracking pixels.
 
-## iCloud is the real decision
+## iCloud is the main decision
 
 The phone encrypts everything locally by default; the question is what
 leaves it. Each iCloud category (Photos, Drive, Messages, Backup) moves data
 into Apple custody, where standard protection means Apple holds decryption
-keys and can produce content under legal process, the mechanism that
-quietly undermines Messages' end-to-end encryption for most users, since
-backed-up conversations are only as private as the backup
+keys and can produce content under legal process. This is what undermines
+Messages' end-to-end encryption for most users: backed-up conversations
+are only as private as the backup
 ([Messaging](/communications/messaging/)).
 
 **Advanced Data Protection (ADP)** converts iCloud Backup, Photos, Drive,
@@ -63,20 +63,21 @@ remain outside E2EE for protocol-compatibility reasons; know that boundary.
 Apple's rules constrain *cross-app tracking*, not what an app observes about
 you inside itself. A social or shopping app with your account, contacts
 upload, and in-app activity builds the same profile it builds anywhere.
-App Tracking Transparency is not a reason to install things freely, the
-[fewer-apps principle](/devices/android/) applies identically, and privacy
+App Tracking Transparency is not a reason to install things freely. The
+[fewer-apps principle](/devices/android/) applies here too, and privacy
 "nutrition labels" on the App Store are self-reported.
 
 ## Lockdown Mode
 
-For people who may be individually targeted with commercial spyware (journalists, activists, dissidents, executives) **Lockdown Mode** trades
+For people who may be individually targeted with commercial spyware
+(journalists, activists, dissidents, executives), **Lockdown Mode** trades
 functionality (message attachments, complex web tech, unknown FaceTime
 calls) for a drastically reduced attack surface against exploit chains of
 the Pegasus class. It is deliberately heavy-handed and most people don't
 need it; if your [threat model](/start-here/threat-modeling/) includes
-state-grade attention, it's one switch and worth every inconvenience.
+state-level attention, it is one switch and worth the inconvenience.
 
 As with Android, the cellular layer is out of the OS's hands: carrier
 records, tower locations, and SIM identifiers accumulate regardless of
-settings, the boundary where device privacy hands off to
+settings. Beyond that point, see
 [network privacy](/network/) and [metadata](/communications/metadata/).

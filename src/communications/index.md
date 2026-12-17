@@ -12,5 +12,5 @@ largely solved the first layer for anyone willing to choose the right tools.
 The second layer (metadata) is harder, less discussed, and in many
 investigations more valuable than content.
 
-These pages cover both, and are blunt about where email in particular cannot
-be fixed.
+These pages cover both, including the limits of what can be done about
+email.

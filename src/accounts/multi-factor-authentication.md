@@ -30,7 +30,7 @@ custody tradeoffs, covered separately in [Passkeys](/accounts/passkeys/).
 generate six-digit codes from a shared secret. Nothing travels over the phone
 network, so SIM-based attacks are irrelevant. The weakness: a convincing
 phishing page can ask for the current code and replay it within its ~30-second
-window. TOTP stops password-only attacks cold, but it does not stop
+window. TOTP stops password-only attacks, but it does not stop
 live phishing.
 
 **4. Push notifications: mixed.** Tapping "Approve" is convenient and
@@ -61,8 +61,8 @@ on them. Email MFA is the single highest-value switch you can flip.
 Every service that offers MFA offers one-time backup codes. Save them in your
 password manager, or print them, if the vault itself is what the codes
 recover. Skipping this step converts "lost phone" into "lost account";
-account-recovery support queues are where MFA's security either survives or
-quietly dies, as covered in [Account Recovery](/accounts/account-recovery/).
+account recovery is where MFA's protection either holds or
+fails, as covered in [Account Recovery](/accounts/account-recovery/).
 
 ## Privacy note
 

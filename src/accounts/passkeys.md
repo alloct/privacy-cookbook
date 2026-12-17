@@ -30,7 +30,7 @@ nothing to crack, stuff, or replay.
 
 - **Device and account custody becomes everything.** Whoever can unlock your
   device or your platform account can use your passkeys. A strong device
-  passcode and a locked-down platform account are now load-bearing.
+  passcode and a locked-down platform account now carry all the weight.
 - **Recovery moves the problem.** If passkeys are gated by your Apple or
   Google account, the security of every passkey collapses to the security of
   that account's recovery flow.
@@ -66,8 +66,8 @@ more than one ecosystem on accounts that matter.
 ## Passkeys or hardware keys?
 
 Both are phishing-resistant WebAuthn. Hardware keys bind credentials to a
-physical object that never leaves your control, better custody, worse
-convenience, real cost. Synced passkeys trade some custody assurance for
-zero-friction availability on all your devices. For most people, synced
+physical object that never leaves your control: better custody, less
+convenience, and a purchase price. Synced passkeys give up some of that
+control in exchange for being available on all your devices. For most people, synced
 passkeys on important accounts plus a pair of hardware keys on email and
 finances is a sensible ceiling.

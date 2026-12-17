@@ -10,8 +10,9 @@ last_reviewed: 2026-08-24
 
 Every time you visit a website, your device first asks a DNS resolver to
 translate the domain name into an IP address. Traditionally those queries
-travel unencrypted, which means whoever runs your network (and your ISP) gets a complete, timestamped list of every domain you contact, even when all
-your actual traffic is HTTPS.
+travel unencrypted, which means whoever runs your network (and your ISP) gets a complete,
+timestamped list of every domain you contact, even when all your actual
+traffic is HTTPS.
 
 ## Encrypted DNS
 
@@ -29,7 +30,7 @@ operating systems support one or both natively:
 ## What it does and doesn't hide
 
 Encrypted DNS hides queries from the *network path*. It does not hide them
-from the resolver you choose, you have moved the complete domain list from
+from the resolver you choose. You have moved the complete domain list from
 your ISP to that provider. Pick one whose policies and business model you've
 actually looked at:
 
@@ -41,19 +42,19 @@ actually looked at:
 | NextDNS | Freemium | Configurable filtering; you create a profile, so consider what you link to it |
 | Your ISP | Whatever your contract says | In some countries, legally free to sell the data |
 
-A caveat that keeps this honest: even with encrypted DNS, the sites you visit
+A caveat: even with encrypted DNS, the sites you visit
 are often still visible to the network through the TLS handshake (the SNI
 field) and the destination IP itself. Encrypted Client Hello (ECH) is closing
 the SNI gap but isn't universal. Treat encrypted DNS as removing a gratuitous
-leak, not as hiding your browsing, hiding browsing from the network is
-[VPN](/network/vpns/) or [Tor](/network/tor/) territory.
+leak, not as hiding your browsing. Hiding browsing from the network takes
+a [VPN](/network/vpns/) or [Tor](/network/tor/).
 
 ## Filtering as a bonus
 
 Because the resolver answers every lookup, it can decline to resolve ad and
 tracker domains. Quad9 focuses on malware; Mullvad, NextDNS, and AdGuard DNS
-offer tracker blocking. DNS filtering covers every app on the device, not
-just the browser, useful on phones, where in-app trackers outnumber web
+offer tracker blocking. DNS filtering covers every app on the device as well as
+the browser. This is useful on phones, where in-app trackers outnumber web
 ones. It's cruder than [uBlock Origin](/browsing/browser-hardening/) (it
 can't block a tracker served from a first-party domain) and complements
 rather than replaces it.
@@ -68,4 +69,5 @@ rather than replaces it.
    caveat that devices can hardcode their own resolvers; a firewall rule
    forcing port 53 through your resolver closes most of that.
 
-If you use a [VPN](/network/vpns/), use its resolvers while connected, sending DNS outside the tunnel recreates the leak the tunnel exists to close.
+If you use a [VPN](/network/vpns/), use its resolvers while connected. Sending DNS outside the tunnel
+recreates the leak the tunnel exists to close.

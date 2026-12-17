@@ -9,10 +9,10 @@ last_reviewed: 2026-08-24
 ---
 
 Attackers rarely fight their way through a strong front door when the side
-entrance is propped open. Recovery flows. "forgot password," security
-questions, SMS resets, support tickets, authenticate people who *can't*
-prove who they are, which makes them structurally the weakest point of any
-account. Your security is the security of your weakest enabled recovery path.
+entrance is propped open. Recovery flows ("forgot password," security
+questions, SMS resets, support tickets) exist to let in people who *can't*
+prove who they are, which makes them the weakest point of any account by
+design. Your security is the security of your weakest enabled recovery path.
 
 ## Audit the paths that exist
 
@@ -30,10 +30,10 @@ The goal is no path an attacker can use and at least one path you can.
 ## The usual weak links
 
 **Recovery phone numbers.** SIM swapping turns "text me a reset code" into
-full takeover, and it happens to ordinary people, not just executives (see
+full takeover, and it happens to ordinary people as well as executives (see
 [MFA](/accounts/multi-factor-authentication/)). Remove your phone number as a
 recovery method anywhere a better option exists. If a service insists on a
-number, some carriers offer port-out PINs, set one.
+number, some carriers offer port-out PINs. Set one.
 
 **Stale recovery email.** A recovery address you stopped checking, or worse,
 an expired domain or a recycled university address, is a standing invitation.
@@ -64,13 +64,13 @@ somewhere physically secure:
   encrypted backups): those recovery phrases, clearly labeled.
 
 Test the plan once: pretend your phone is gone and walk through regaining
-email access using only the kit. Ten minutes now versus a support-ticket
-purgatory later.
+email access using only the kit. Ten minutes now saves weeks of support
+tickets later.
 
 ## For the highest-stakes accounts
 
 Some providers offer hardened modes. Google's Advanced Protection Program,
 for example, requires hardware keys and deliberately makes recovery slow and
-difficult. That tradeoff is the point: convenient recovery for you is
-convenient recovery for an impersonator. Choose which side of that tradeoff
-each account belongs on, deliberately.
+difficult. That is intentional: recovery that is convenient for you is
+convenient for an impersonator too. Decide which side of that tradeoff
+each account belongs on.

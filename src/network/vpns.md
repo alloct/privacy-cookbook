@@ -13,8 +13,8 @@ then forwards it to its destination. Two things change: your local network
 and ISP see only an encrypted tunnel, and websites see the VPN server's IP
 address instead of yours.
 
-That is the entire product. Everything else in VPN marketing is elaboration
-or fiction.
+That is the entire product. Anything else in VPN marketing is
+exaggeration or false.
 
 ## What a VPN does
 
@@ -41,12 +41,12 @@ or fiction.
   correlation is outside a VPN's threat model; that's [Tor](/network/tor/)
   territory, with caveats even there.
 
-The honest one-sentence summary: **a VPN moves trust from your ISP to your
+In one sentence: **a VPN moves trust from your ISP to your
 VPN provider.** Whether that's an upgrade depends entirely on the two
 parties. In countries where ISPs legally sell browsing data, it usually is.
 On a network you distrust more than usual, it clearly is. If the VPN company
 is an anonymous entity with a free product and aggressive YouTube
-sponsorships, it emphatically is not: free VPNs have been caught logging and
+sponsorships, it is not: free VPNs have been caught logging and
 selling exactly the data they promised to protect.
 
 ## Evaluating a provider
@@ -61,15 +61,15 @@ selling exactly the data they promised to protect.
   identity matters to your threat model.
 - **Diskless/RAM-only servers** and minimal account data at signup.
 - **A kill switch** that blocks traffic when the tunnel drops, so a
-  disconnection doesn't silently expose your real IP, the exact failure in
-  our [Guccifer 2.0 Darwin Award](/darwin-awards/guccifer-2/).
+  disconnection doesn't silently expose your real IP. That is the exact
+  failure in our [Guccifer 2.0 Darwin Award](/darwin-awards/guccifer-2/).
 
 ## Do you need one?
 
 If your concern is your ISP or local network learning your browsing habits:
 yes, a reputable paid VPN helps directly. If your concern is advertising
-surveillance: browser and account hygiene matter far more, trackers
-identify you above the network layer. If your concern is anonymity from a
+surveillance: browser and account hygiene matter far more, because
+trackers identify you above the network layer. If your concern is anonymity from a
 capable adversary: a VPN is insufficient by design; read
 [Tor](/network/tor/) and [Compartmentalization](/opsec/compartmentalization/)
 instead.

@@ -44,14 +44,13 @@ receive or have access to those logs. See
 [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
 and [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
 
-It would be dishonest to claim "no data is processed." No website can
-claim that. What we can claim: nothing beyond that unavoidable hosting
+No website can truthfully claim that "no data is processed." What we can claim: nothing beyond that unavoidable hosting
 layer, and nothing under our control, observes your visit.
 
 If GitHub's necessary logging is itself a concern under your threat model,
 read this site through [Tor](/network/tor/). It works fine there.
 
-## Security headers, honestly
+## Security headers
 
 GitHub Pages does not allow sites to set custom HTTP response headers.
 Within that constraint:
@@ -74,8 +73,9 @@ Within that constraint:
 
 ## Verifiability
 
-The entire site (content, templates, styles, scripts, and build process) is in the [public repository](https://github.com/alloct/privacy-cookbook).
+The entire site (content, templates, styles, scripts, and build process)
+is in the [public repository](https://github.com/alloct/privacy-cookbook).
 The deployed site is built from it by a GitHub Actions workflow that is
 also in the repository. You don't have to take this page's word for
 anything: view source, or check the network panel in your browser's
-developer tools. The request list is the whole story.
+developer tools. Every request the page makes is listed there.

@@ -19,8 +19,8 @@ and pledging not to look.
 ## Tor Browser is half the system
 
 Anonymous routing is useless if the browser identifies you anyway, so Tor
-Browser standardizes what websites can measure, window dimensions, fonts,
-time zone, APIs, to make users [look alike](/browsing/fingerprinting/)
+Browser standardizes what websites can measure (window dimensions, fonts,
+time zone, APIs) to make users [look alike](/browsing/fingerprinting/)
 rather than merely unlogged. Use Tor through Tor Browser (or an integration
 like Tails or Whonix that inherits this work). Routing a normal browser
 through the Tor network preserves your fingerprint and defeats the point.
@@ -38,12 +38,11 @@ the crowd, and the crowd is the protection.
 - Being one more ordinary user whose traffic makes the crowd bigger for the
   people whose lives depend on it.
 
-## Honest limitations
+## Limitations
 
 - **Your ISP can see that you use Tor** (not what for). In some environments
-  that alone draws attention, the correlation that identified the
-  [Harvard bomb-threat sender](/darwin-awards/harvard-bomb-threat/) was
-  exactly this. Bridges obscure Tor use where necessary.
+  that alone draws attention. That correlation is what identified the
+  [Harvard bomb-threat sender](/darwin-awards/harvard-bomb-threat/). Bridges obscure Tor use where necessary.
 - **Exit relays see plaintext for non-HTTPS traffic.** HTTPS handles this
   for nearly all modern sites; onion services avoid exits entirely.
 - **A global adversary correlating both ends** remains Tor's acknowledged
@@ -59,7 +58,7 @@ the crowd, and the crowd is the protection.
 Tor's engineering is excellent; the historical failures are almost all human.
 Reusing a username from your real life, mentioning identifying details,
 uploading a photo with [EXIF data](/data/file-metadata/), or connecting one
-time without Tor, each has unmasked people whose network-layer anonymity was
+time without Tor: each of these has unmasked people whose network-layer anonymity was
 flawless. The [Darwin Awards](/darwin-awards/) section is a museum of these.
 Tor is a component of anonymity, not a synonym for it; the rest is
 [compartmentalization](/opsec/compartmentalization/).

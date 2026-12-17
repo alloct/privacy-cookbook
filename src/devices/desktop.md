@@ -1,6 +1,6 @@
 ---
 title: "Desktop: Windows, macOS, Linux"
-description: Telemetry, disk encryption, and account hygiene on the three desktop platforms, with honest notes on what each vendor collects.
+description: Telemetry, disk encryption, and account hygiene on the three desktop platforms, with notes on what each vendor collects.
 tags:
   - windows
   - macos
@@ -29,12 +29,12 @@ Windows ships with the most telemetry and the most levers to pull.
 - **Use a local account** if you can live without the Microsoft-account
   integrations; setup hides the option but it persists. A Microsoft account
   ties activity, search, and (by default) your BitLocker recovery key to one
-  cloud identity, the key escrow being the detail most people would want to
-  have chosen consciously.
+  cloud identity. Most people would want to choose the key escrow
+  knowingly.
 - **Settings > Privacy & Security:** set Diagnostic data to the minimum,
   turn off the advertising ID, "tailored experiences," and app access to
   location/microphone/camera for anything that doesn't need it. Review the
-  "General" page, most toggles there exist for Microsoft, not for you.
+  "General" page too; most toggles there serve Microsoft rather than you.
 - **Turn off Copilot/Recall-class features** if present on your build;
   anything that screenshots or indexes your activity for AI features is a
   new data store with your whole life in it. Judge each by where the data is
@@ -48,13 +48,13 @@ Windows ships with the most telemetry and the most levers to pull.
 
 ## macOS
 
-Apple collects notably less by business model, but "less" isn't "none," and
+Apple's business model leads it to collect less, but less is not none, and
 recent versions phone home for services ranging from notarization checks to
 Siri suggestions.
 
 - **System Settings > Privacy & Security:** review Analytics (off),
   personalized ads (off), and the per-app permission lists, the same audit
-  you'd do on an iPhone.
+  you would do on an iPhone.
 - **FileVault on**; store the recovery key yourself rather than escrowing to
   iCloud if custody matters to your threat model.
 - **iCloud is a decision, not a default.** Each synced category (Photos,
@@ -66,8 +66,8 @@ Siri suggestions.
 
 ## Linux
 
-Linux distributions collect little to nothing by default, the privacy work
-is mostly at install time.
+Linux distributions collect little or nothing by default, so most of the
+privacy work happens at install time.
 
 - **Enable LUKS full-disk encryption in the installer.** Retrofitting is
   painful enough to count as reinstalling.
@@ -78,12 +78,13 @@ is mostly at install time.
   packages. Prefer your distribution's repositories and Flatpaks from
   upstream developers, and apply updates promptly like anywhere else.
 - Desktop Linux's security architecture (sandboxing, verified boot) lags the
-  commercial platforms, a tradeoff you're making for transparency and
-  control. Know that it *is* a tradeoff.
+  commercial platforms. That is the price of transparency and control, and
+  you should make that choice knowingly.
 
 ## Shared accounts and disk disposal
 
-A "family computer" account is shared custody of everyone's browsing, separate OS accounts cost nothing. And when a machine leaves your hands,
-encrypted disks make disposal trivial (destroy the key, the data is gone);
-unencrypted disks need actual wiping, not deletion, one more argument for
-having turned encryption on the day you got it.
+A shared "family computer" account means everyone can see everyone's
+browsing, and separate OS accounts cost nothing. When a machine leaves your
+hands, an encrypted disk is easy to dispose of: destroy the key and the
+data is gone. An unencrypted disk needs proper wiping, not deletion, which
+is another reason to turn encryption on the day you get the machine.

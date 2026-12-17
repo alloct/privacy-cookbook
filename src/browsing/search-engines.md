@@ -31,7 +31,7 @@ sees aggregate queries, not you.
 | Engine | Results from | Model | Notes |
 | --- | --- | --- | --- |
 | DuckDuckGo | Bing + own crawler | Non-tracking ads | The mainstream option; no query logs tied to users |
-| Startpage | Google | Non-tracking ads | Google results without a Google login; owned by System1, an ad-tech firm, its no-logging policy has held up but the ownership is worth knowing |
+| Startpage | Google | Non-tracking ads | Google results without a Google login; owned by System1, an ad-tech firm; its no-logging policy has held up, but know who owns it |
 | Brave Search | Own index | Ads / paid tier | Independent index, no upstream dependency |
 | Mojeek | Own index | Ads | Fully independent crawler; results are weaker, transparency is excellent |
 | SearXNG | Aggregates many | Self-hosted / public instances | Open-source metasearch; you trust the instance operator instead |
@@ -44,7 +44,7 @@ structural improvement over one whose revenue does.
 ## Setup that makes it stick
 
 1. Change the default engine in your browser settings, on desktop *and*
-   phone, which everyone forgets.
+   phone. The phone is easy to forget.
 2. Disable "search suggestions" from the network so keystrokes aren't
    streamed to the provider as you type
    (see [Browser Hardening](/browsing/browser-hardening/)).
@@ -56,6 +56,6 @@ structural improvement over one whose revenue does.
 ## Logged-out Google is not private
 
 Searching Google without an account still ties queries to your IP address and
-fingerprint, and consent banners notwithstanding, still feeds the profile
+fingerprint and, whatever the consent banner says, still feeds the profile
 attached to your browser. If you need Google's results, Startpage gets you
 most of them without the profiling.

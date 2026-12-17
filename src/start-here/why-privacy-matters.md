@@ -45,7 +45,7 @@ only defense that works retroactively.
 Even if you personally accept surveillance, your contacts did not. Uploading
 your address book exposes people who never agreed to it. Using
 end-to-end-encrypted messaging protects the person on the other end of the
-conversation, not just you. Normalizing encryption also protects the people
+conversation as well as you. Normalizing encryption also protects the people
 who need it most (journalists, abuse survivors, activists) because tools
 used only by people with "something to hide" paint a target on them.
 

@@ -21,13 +21,13 @@ your browsing, and an unusual pile of them makes your browser more
 - **Disable search and URL-bar suggestions from the network.** Otherwise
   every keystroke in the address bar is sent to your search provider as you
   type.
-- **Set the default search engine** to one that doesn't profile you, see
+- **Set the default search engine** to one that doesn't profile you. See
   [Search Engines](/browsing/search-engines/).
 - **Block third-party cookies** if the browser doesn't already isolate them.
   Firefox's Total Cookie Protection and Brave's defaults handle this.
 - **Turn off password saving** in the browser if you use a
-  [password manager](/accounts/password-managers/), one credential store,
-  not two.
+  [password manager](/accounts/password-managers/). One credential store
+  is enough.
 - **Review "enhanced" features** that phone home: shopping assistants,
   sponsored new-tab tiles, cloud-sync of history. Off unless you need them.
 - **HTTPS-only mode.** Every mainstream browser has it now; it should be on.
@@ -40,7 +40,7 @@ Mode, and disable telemetry under Settings > Privacy & Security. Strict mode
 breaks few sites in practice, and the shield icon lets you relax it per-site.
 
 If you want a maintained, opinionated preference set beyond that, the
-Arkenfox user.js project documents every override it makes, read what it
+Arkenfox user.js project documents every override it makes. Read what it
 changes rather than pasting configs from forum posts.[^arkenfox]
 
 [^arkenfox]: [Arkenfox user.js](https://github.com/arkenfox/user.js), a documented Firefox hardening template.
@@ -51,8 +51,7 @@ changes rather than pasting configs from forum posts.[^arkenfox]
 open source, and has earned more trust than any other extension in this
 space. On Chromium-based browsers, use uBlock Origin Lite (Manifest V3
 limits the full version there); on Firefox, the full version works. Default
-filter lists are fine, piling on extra lists yields diminishing returns and
-occasional breakage.
+filter lists are fine. Extra lists add little and occasionally break sites.
 
 Skip the rest of the "privacy extension" category. Anti-fingerprinting
 add-ons routinely make you *more* distinctive, and functionality overlapping
@@ -72,12 +71,13 @@ uBlock adds attack surface without adding protection.
 
 - **Spoofing your user agent.** Contradictions between the claimed and actual
   browser make you more fingerprintable.
-- **Disabling WebRTC, canvas, WebGL globally** via random extensions, breakage plus distinctiveness. If your threat model justifies this, use
+- **Disabling WebRTC, canvas, WebGL globally** through assorted extensions. You get broken sites and a more distinctive
+  fingerprint. If your threat model justifies this, use
   [Mullvad Browser or Tor Browser](/browsing/fingerprinting/), which do it
   coherently for a whole crowd of users.
 - **VPN browser extensions.** These are proxies for browser traffic only,
   and frequently belong to businesses whose product is your data. If you need
-  a VPN, use a real one, see [VPNs](/network/vpns/).
+  a VPN, use a full one. See [VPNs](/network/vpns/).
 
 ## Maintenance
 
