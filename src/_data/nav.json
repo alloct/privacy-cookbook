@@ -124,5 +124,12 @@
       { "title": "United Kingdom", "url": "/flock-off/united-kingdom/" },
       { "title": "Everywhere Else", "url": "/flock-off/other-countries/" }
     ]
+  },
+  {
+    "title": "Bill Watch",
+    "url": "/bills/",
+    "items": [
+      { "title": "Canada: Bill C-22, Lawful Access Act", "url": "/bills/canada-c-22-lawful-access/" }
+    ]
   }
 ]

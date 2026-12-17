@@ -1,0 +1,5 @@
+{
+  "section": "Bill Watch",
+  "layout": "layouts/article.njk",
+  "sectionUrl": "/bills/"
+}
