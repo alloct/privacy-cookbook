@@ -4,8 +4,8 @@ description: Why AI chats have no legal privilege, what that means for health, l
 tags:
   - ai
   - minimization
-status: draft
-last_reviewed: 2026-12-08
+status: published
+last_reviewed: 2026-12-17
 ---
 
 The way people use AI assistants (as a therapist, a lawyer, a doctor, a
@@ -30,7 +30,7 @@ privacy policy told him inputs could be used for training and disclosed to
 third parties, including government authorities, so there was no reasonable
 expectation of confidentiality.[^heppner]
 
-Two consequences follow:
+In practice that means:
 
 - **Talking to an AI about your legal problem can create evidence against
   you** that wouldn't exist if you'd only spoken to your lawyer. If you're in

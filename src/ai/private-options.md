@@ -5,8 +5,8 @@ tags:
   - ai
   - tools
   - recommendations
-status: draft
-last_reviewed: 2026-12-08
+status: published
+last_reviewed: 2026-12-17
 ---
 
 Background: [How AI Services Use Your Data](/ai/how-your-data-is-used/)
@@ -58,16 +58,17 @@ CSAM.[^duck] Anything identifying you *in* the prompt identifies you.
 **What it is:** Proton's AI assistant, run on Proton's European
 infrastructure.
 
-**Why:** Proton says Lumo never logs conversations, doesn't train on them,
-and stores history, memory and uploads with zero-access encryption. Proton
-describes Lumo as open source.[^lumo]
+**Why:** Proton says Lumo keeps no logs, doesn't train on your chats
+(except anonymized feedback you choose to give), and stores history with
+zero-access encryption. Prompts are encrypted so that only Lumo's GPU
+servers can decrypt them, and the models (open-weight ones such as GLM 5.3
+and Apertus 1.5) run only on servers Proton controls.[^lumo][^lumo-privacy]
 
-**Drawbacks:** mostly tier 1. Zero-access encryption protects *stored*
-history. Proton's announcement doesn't explain how prompts are protected
-while the model is processing them, which almost certainly happens in
-plaintext on Proton's servers. *(Our inference; we couldn't confirm it.)*
-The announcement doesn't name the underlying models or link the source
-repository. Requires a Proton account for history.
+**Drawbacks:** tier 1. The GPU servers decrypt your prompt to process it,
+so the protection while the model runs is Proton's no-logs policy, not
+hardware attestation. Proton says Lumo's code is open source, but its
+privacy page doesn't link a repository.[^lumo-privacy] Saved history needs
+a Proton account.
 
 ## Confer: confidential computing from Signal's founder
 
@@ -81,8 +82,9 @@ for the operator never having access to conversations.[^confer]
 **Drawbacks:** young service with a small track record. Free tier limited to
 20 messages a day and five active chats; unlimited use costs $35 a
 month.[^confer] Passkey support is smoothest on phones and recent Macs.
-*Unverified:* whether Confer's own code is open source and whether it has
-been independently audited.
+Confer says it publishes its full software stack and signs every release,
+so the attested code can be checked,[^confer-tr] but we found no
+independent audit.
 
 ## Apple Intelligence and Private Cloud Compute
 
@@ -110,6 +112,8 @@ one with no operator at all: [self-hosting](/ai/self-hosting/).
 
 [^duck]: DuckDuckGo Help, [Duck.ai privacy](https://duckduckgo.com/duckduckgo-help-pages/duckai/ai-chat-privacy).
 [^lumo]: Proton, [Lumo 2 announcement](https://proton.me/blog/lumo-2) (30 June 2026).
+[^lumo-privacy]: Proton Support, [Lumo privacy](https://proton.me/support/lumo-privacy).
 [^confer]: TechCrunch, [report on Confer's launch](https://techcrunch.com/2026/01/18/moxie-marlinspike-has-a-privacy-conscious-alternative-to-chatgpt) (18 January 2026).
+[^confer-tr]: TechRadar, [Signal's founder is taking on ChatGPT](https://www.techradar.com/ai-platforms-assistants/signals-founder-is-taking-on-chatgpt-heres-why-the-truly-private-ai-cant-leak-your-chats).
 [^pcc]: Apple Security Research, [Private Cloud Compute: A new frontier for AI privacy in the cloud](https://security.apple.com/blog/private-cloud-compute/).
 [^pcc-google]: MacRumors, [Apple's Private AI Will Run on Google's Servers](https://macrumors.com/2026/06/08/apple-private-cloud-compute-google) (8 June 2026).

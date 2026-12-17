@@ -5,8 +5,8 @@ tags:
   - ai
   - self-hosting
   - tools
-status: draft
-last_reviewed: 2026-12-08
+status: published
+last_reviewed: 2026-12-17
 ---
 
 A model running on your own computer has no provider, so it has no retention
@@ -80,9 +80,10 @@ laptop is the more common route to chat logs than a provider is.
 ## Where the models come from
 
 Open-weight models are files you download, mostly from Hugging Face or a
-tool's own catalogue. Prefer the model publisher's official release or a
+tool's own catalog. Prefer the model publisher's official release or a
 well-known quantizer, and prefer the `safetensors` and GGUF formats, which
-are data formats, over older pickle-based formats that can run code when loaded.[^pickle] A model
+are data formats, over older pickle-based formats that can run code when
+loaded.[^pickle] A model
 also carries the biases and refusals its maker trained into it. Running it
 locally changes who sees your prompts, not what the model believes.
 

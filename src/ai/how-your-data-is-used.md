@@ -4,13 +4,13 @@ description: Training, human review, retention, legal holds, advertising, and pu
 tags:
   - ai
   - retention
-status: draft
-last_reviewed: 2026-12-08
+status: published
+last_reviewed: 2026-12-17
 ---
 
-"Is my chat used for training?" is the question everyone asks, and it's the
-least important one. Training is one of at least six things that can happen
-to a conversation, and the only one most settings control.
+Most people ask whether their chats are used for training. Training is only
+one of at least six things that can happen to a conversation, and it's the
+only one most settings control.
 
 ## 1. Training
 
@@ -21,13 +21,18 @@ training on to five years.[^anthropic-terms] Google's Gemini made the same
 split in November 2026: a new "Chat content including text & attachments"
 training toggle is on by default, separate from your chat history.[^gemini-split]
 
-Two details matter more than the headline toggle:
+Two details the training toggle doesn't cover:
 
-- **Feedback overrides your opt-out.** On ChatGPT, a thumbs up or down on a
-  conversation after opting out means "the entire associated conversation"
-  may be used for training.[^oai-controls] Claude keeps feedback for five
-  years.[^claude-retention] Grok's FAQ says voluntarily submitted feedback
-  may still be used.[^xai-faq] Don't rate responses in conversations you
+- **Feedback and flags override your opt-out.** On ChatGPT, if you give
+  feedback after opting out, "the entire conversation associated with that
+  feedback may be used to train our models."[^oai-improve] Anthropic keeps
+  feedback for five years and may store the whole conversation with
+  it.[^claude-retention][^anthropic-privacy] Gemini doesn't train on chats
+  with history off unless you submit feedback.[^gemini-hub] Grok's FAQ says
+  voluntarily submitted feedback may still be used.[^xai-faq] Anthropic's
+  privacy policy (in force from 10 December 2026) also says that even if you
+  opt out, conversations flagged for safety review are used for model
+  improvement.[^anthropic-privacy] Don't rate responses in conversations you
   care about.
 - **Opting out isn't retroactive.** Anthropic states that data already in
   training runs or trained models stays there when you turn training
@@ -44,6 +49,8 @@ imminent threat of serious physical harm to others, refer the case to law
 enforcement; it says it does not refer self-harm cases.[^oai-safety]
 Anthropic keeps inputs and outputs flagged by its safety classifiers for up
 to two years, and the classification scores for up to seven.[^claude-retention]
+Its December 2026 privacy policy adds that it "may use automated systems,
+including AI models, to review activity across your conversations."[^anthropic-privacy]
 
 ## 3. Retention after you "turn it off" or delete
 
@@ -52,7 +59,7 @@ doesn't eliminate it:
 
 | Service | Temporary / history-off chats kept | Deleted chats removed |
 |---|---|---|
-| ChatGPT | up to 30 days (Temporary Chat)[^oai-controls] | within 30 days[^oai-nyt] |
+| ChatGPT | deleted within 30 days (Temporary Chat)[^oai-controls] | within 30 days[^oai-nyt] |
 | Claude | 30 days by default (incognito)[^tc-gemini] | within 30 days[^claude-retention] |
 | Gemini | about two months, up from 72 hours (Nov 2026)[^gemini-hub] | per auto-delete; reviewed chats up to 3 years[^gemini-hub] |
 | Grok | Private Chat deleted within 30 days[^xai-faq] | within 30 days[^xai-faq] |
@@ -72,13 +79,13 @@ OpenAI to hand the plaintiffs 20 million de-identified ChatGPT logs, finding
 that the magistrate had "adequately balanced ChatGPT users' privacy interests
 against the relevance of the documents."[^aba-20m]
 
-The lesson isn't about OpenAI specifically. A provider's published retention
-period describes its normal practice, and a lawsuit you're not party to can
+This isn't specific to OpenAI. A provider's published retention period
+describes its normal practice, and a lawsuit you're not a party to can
 suspend it.
 
 ## 5. Advertising
 
-Ads have arrived in AI chat. Meta began using conversations with Meta AI to
+Meta began using conversations with Meta AI to
 personalize ads and content across its apps from 16 December 2025, with no
 opt-out, except in the EU, UK and South Korea; Meta says chats about health,
 religion, politics, sexual orientation and similar topics are
@@ -98,7 +105,7 @@ turned up in search engines.[^grok-index] Anyone with a share link can read
 it. Grok lets you revoke yours at grok.com/share-links;[^xai-faq] other
 services have equivalent pages under their settings.
 
-## What this adds up to
+## Summary
 
 Assume that a hosted AI conversation is a document stored by a company for
 at least 30 days, possibly years, readable by its staff when flagged,
@@ -110,9 +117,11 @@ producible in court, and potentially feeding the ads you see. The
 [^anthropic-terms]: Anthropic, [announcement of updated consumer terms](https://www.anthropic.com/news/updates-to-our-consumer-terms) (28 August 2025). Covers Free, Pro and Max including Claude Code; excludes Team, Enterprise, Education, Government and API use.
 [^gemini-split]: 9to5Google, [New Gemini setting lets you keep chat history, but turn off AI training](https://9to5google.com/2026/11/24/gemini-history-ai-training/) (24 November 2026).
 [^oai-controls]: OpenAI Help Center, [Data controls FAQ](https://help.openai.com/en/articles/7730893-data-controls-faq).
+[^oai-improve]: OpenAI Help Center, [How your data is used to improve model performance](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance).
+[^anthropic-privacy]: Anthropic, [Privacy Policy](https://www.anthropic.com/legal/privacy) (effective 10 December 2026).
 [^claude-retention]: Anthropic Privacy Center, [How long do you store my data?](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)
 [^xai-faq]: xAI, [Consumer FAQs](https://x.ai/legal/faq).
-[^gemini-hub]: Google, [Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961?hl=en) (updated 2 December 2026).
+[^gemini-hub]: Google, [Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961?hl=en) (updated 14 December 2026).
 [^oai-safety]: OpenAI, [Helping people when they need it most](https://openai.com/index/helping-people-when-they-need-it-most/) (26 August 2025).
 [^oai-nyt]: OpenAI, [response to the New York Times' data demands](https://openai.com/index/response-to-nyt-data-demands/) (updated 22 October 2025).
 [^tc-gemini]: TechCrunch, [report on Gemini's longer retention for history-off chats](https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off) (17 November 2026), citing Anthropic's incognito default.

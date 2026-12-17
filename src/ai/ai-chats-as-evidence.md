@@ -5,8 +5,8 @@ tags:
   - ai
   - legal-process
   - case-studies
-status: draft
-last_reviewed: 2026-12-08
+status: published
+last_reviewed: 2026-12-17
 ---
 
 ::: note Allegations and outcomes
@@ -34,8 +34,8 @@ started by their cigarettes.[^axios] Prosecutors presented the ChatGPT
 material at trial alongside phone location data, video and witness
 testimony. The first trial ended in a mistrial on 26 June 2026, with jurors
 deadlocked 10–2 for acquittal.[^mistrial] At a retrial he was convicted on 20
-November 2026 of two federal arson counts; sentencing is set for March
-2027.[^verdict]
+November 2026 of two federal arson counts; sentencing is set for 17 March
+2027.[^verdict][^doj-case]
 
 *Not established in the sources we checked:* whether the ChatGPT records
 came from OpenAI or from his phone, and how much weight they carried at the
@@ -115,13 +115,14 @@ enforcement.[^oai-safety]
 - **Your account ties the chat to you.** Every warrant above targeted an
   account. The provider knows the email, payment method and IP address
   behind it.
-- **People treat AI like a diary.** The chats in these cases weren't
-  operational plans. They were people thinking out loud. That's the
-  behaviour to watch in yourself.
+- **People treat AI like a diary.** In most of these cases the chats
+  weren't plans. They were people thinking out loud, and that habit is
+  worth watching in yourself.
 
 [^axios]: Axios, [report on the ChatGPT material in the Palisades Fire complaint](https://www.axios.com/2025/10/08/jonathan-rinderknecht-palisades-fire-chatgpt) (8 October 2025). See also US Attorney's Office, C.D. Cal., [press release on the arrest](https://www.justice.gov/usao-cdca/pr/florida-man-arrested-federal-criminal-complaint-alleging-he-maliciously-started-what) (8 October 2025).
 [^mistrial]: TechDogs, [report on the ChatGPT logs and the mistrial](https://www.techdogs.com/tech-news/td-newsdesk/prosecutors-used-chatgpt-logs-as-evidence-in-palisades-fire-trial-but-jury-wasnt-convinced) (29 June 2026), citing The Verge and Reuters. *We could not reach a primary source for the 10–2 split.*
 [^verdict]: ABC News, [report on the retrial verdict](https://abcnews.com/US/man-accused-starting-blaze-palisades-fire-found-guilty/story?id=138333631) (20 November 2026).
+[^doj-case]: US Attorney's Office, C.D. Cal., [United States v. Jonathan Rinderknecht](https://www.justice.gov/usao-cdca/united-states-v-jonathan-rinderknecht) (case page, updated 25 November 2026).
 [^reg]: The Register, [report on the ChatGPT conversation in the vandalism case](https://www.theregister.com/2025/10/02/chatgpt_vandalism_spree/) (2 October 2025).
 [^plea]: Dexerto, [report on the guilty plea](https://www.dexerto.com/entertainment/student-pleads-guilty-to-smashing-up-cars-after-he-admitted-it-all-to-chatgpt-3365258/) (15 May 2026). *Secondary source; we couldn't find court records online.*
 [^npr]: NPR, [report on the Cybertruck investigation](https://npr.org/2025/01/07/nx-s1-5251611/cybertruck-explosion-las-vegas-chatgpt-ai) (7 January 2025).
