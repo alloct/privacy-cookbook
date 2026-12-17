@@ -22,8 +22,8 @@ The threats arrived through Guerrilla Mail, sent over Tor, neither of
 which revealed the sender. But Kim had connected to Tor **through Harvard's
 campus wireless network**, which authenticates users. Per the FBI
 affidavit, the university simply checked who had accessed Tor on its
-network in the hours before the emails arrived. That shortlist was small;
-Kim was on it; interviewed that evening, he confessed.
+network in the hours before the emails arrived. The list was short,
+Kim was on it, and when interviewed that evening he confessed.
 
 ## The OPSEC mistake
 
@@ -35,25 +35,26 @@ itself the identifying signal.
 
 ## Why it mattered
 
-Anonymity is a crowd property. Tor's protection presumes an observer can't
-narrow the user set; an authenticated network with a handful of Tor users
+Anonymity is a crowd property. Tor's protection assumes an observer can't
+narrow down the set of users; an authenticated network with a handful of Tor users
 at 8:30 a.m. reduces "anonymous" to a very short list of names. No
 cryptography was broken. As Bruce Schneier noted at the time, the FBI
 used ordinary police work on the list and got a confession.
 
 ## How it could have been avoided
 
-Not committing the crime. This catalog is unsympathetic on that point.
-Technically, the failure generalizes: an anonymity tool used from an
+By not committing the crime. Technically, the failure applies more
+widely: an anonymity tool used from an
 identifying network defeats itself; whoever operates your network can see
 which distinctive protocols you use and when, and can correlate that
 timing with public events.
 
 ## Defensive lesson
 
-For legitimate anonymity needs (sources, whistleblowers, researchers), the network you start from is part of the threat model. The observer who
+For legitimate anonymity needs (sources, whistleblowers, researchers),
+the network you start from is part of the threat model. The observer who
 can't read [Tor](/network/tor/) traffic can still see *that* you use Tor,
-and timing correlation against a small user population is devastating.
+and timing correlation against a small user population is very effective.
 Bridges reduce the visibility; being one of many users, or not using an
 authenticated network tied to your name, addresses the crowd problem.
 Rare tools make you memorable. That theme recurs in

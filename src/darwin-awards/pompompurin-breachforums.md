@@ -64,7 +64,7 @@ seized, which handed investigators years of private messages to read at
 leisure, with the confidence that comes from records the author assumed were
 gone. A message written in 2020 became evidence in 2023.
 
-The search term made it worse. He did not just mention an address, he supplied
+The search term made it worse. He did more than mention an address. He supplied
 the exact string an investigator would need and explained that he had searched
 for it. A generic query would have been noise. A unique surname plus a first
 name is a fingerprint, and he provided it along with his reason for caring.

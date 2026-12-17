@@ -85,8 +85,8 @@ fundamentally: an identity-verified exchange account and a pseudonymous wallet
 should never share a funding path, because on a public ledger that connection
 is permanent and one-directional in nobody's favour.
 
-The timing correlation required separating not just accounts but sessions and
-machines, so that personal browsing and persona activity never happen in the
+Defeating the timing correlation required separating sessions and machines
+as well as accounts, so that personal browsing and persona activity never happen in the
 same place at the same time.
 
 ## Defensive lesson

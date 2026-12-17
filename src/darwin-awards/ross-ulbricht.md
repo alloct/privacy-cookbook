@@ -18,7 +18,7 @@ to life in prison.
 
 In January 2011, days after Silk Road launched, a user named **altoid**
 posted on the Shroomery mushroom forum and on Bitcointalk, casually "asking"
-about this new site, early-stage marketing posing as word of mouth. Eight
+about this new site. It was early marketing posing as word of mouth. Eight
 months later, the same altoid account posted a job listing on Bitcointalk
 for a "venture-backed bitcoin startup," telling applicants to contact
 **rossulbricht@gmail.com**.
@@ -34,14 +34,14 @@ library with his laptop open and logged into the site's admin panel.
 
 One account bridged two lives. The altoid handle belonged to the anonymous
 project; the Gmail address belonged to the real person; a single post
-connected them, permanently and publicly. Everything that followed (millions in security spending, Tor, encrypted servers) could not undo one
-forum post from before the operation mattered.
+connected them, permanently and publicly. Everything that followed (millions in security spending, Tor, encrypted
+servers) could not undo one forum post from before the operation mattered.
 
 ## Why it mattered
 
 Anonymity failures are retroactive. The post sat in public view for two
-years; it only needed to be found once. Early-stage sloppiness, from before
-a project seems worth protecting, is indexed, archived, and waiting.
+years; it only needed to be found once. Carelessness from before a project seems
+worth protecting stays indexed and archived.
 
 ## How it could have been avoided
 
@@ -52,8 +52,8 @@ something is worth protecting, its history already exists.
 
 ## Defensive lesson
 
-Whatever you may someday want unlinked from you, a pseudonymous blog, an
-activist account, a business venture, build the separation **before** the
+For anything you may someday want unlinked from you (a pseudonymous blog,
+an activist account, a business venture), build the separation **before** the
 first post, not after the project succeeds. Old posts don't expire; search
 only gets better. See
 [Identity Compartmentalization](/opsec/compartmentalization/).

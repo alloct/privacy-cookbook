@@ -28,8 +28,8 @@ belonging to universities to targeting government systems in the Gulf and the
 Caribbean, then private companies. He was a founding member of the Hellcat
 extortion group, wrote technical guides for a Russian-language forum, and
 designed a server-side stealer that held collected data for retrieval over Tor
-rather than beaconing it out to a server, an approach that produces very little
-outbound network noise on the victim's side. He also gave interviews, on the
+rather than sending it out to a server. That approach produces very little
+outbound network traffic on the victim's side. He also gave interviews, on the
 record, to researchers and to the press.
 
 In March 2025 the threat intelligence firm KELA published research claiming to

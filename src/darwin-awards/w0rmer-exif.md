@@ -32,7 +32,8 @@ photo's location. The taunt was the evidence.
 ## The OPSEC mistake
 
 Publishing a file without knowing what was in it. The image was cropped to
-hide the subject's face (conscious anonymization of the *visible* content) while the invisible metadata carried precise coordinates. A secondary
+hide the subject's face (deliberate anonymization of the *visible*
+content) while the invisible metadata carried precise coordinates. A secondary
 mistake compounded it: the handle "w0rmer" had a searchable history
 already attached to his real name, and his public social media supplied
 the final join.
@@ -41,7 +42,7 @@ the final join.
 
 EXIF metadata is embedded by default by every smartphone with location
 enabled, survives most casual copying, and is readable by anyone with the
-file. The photo didn't just deanonymize Ochoa. It exposed a third party
+file. The photo deanonymized Ochoa, and it also exposed a third party
 (his girlfriend) who hadn't taken any operational risk herself. Metadata
 leaks routinely implicate people around the leaker.
 
@@ -54,10 +55,10 @@ a mandatory pre-publication question.
 
 ## Defensive lesson
 
-You don't need to be taunting the FBI for this to bite: photos posted to
+You don't need to be taunting the FBI for this to matter: photos posted to
 marketplaces, forums, and dating apps have walked strangers to people's
 front doors. Check your phone's camera location setting today, and strip
-metadata from anything shared outside your trust circle, tools and
+metadata from anything shared outside your trust circle. Tools and
 platform behaviors are covered in [File Metadata](/data/file-metadata/).
 
 ## Sources

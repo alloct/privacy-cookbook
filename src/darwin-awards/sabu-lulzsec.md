@@ -18,10 +18,10 @@ which he worked as an informant; the case became public in March 2012.
 ## What happened
 
 Monsegur routinely connected to Anonymous IRC servers through Tor. At least
-once, he didn't, joining from his own home IP address, which was logged
+once, he didn't. He joined from his own home IP address, which was logged
 and gave the FBI his location.
 
-Rival researchers had already gotten close without government powers. His
+Rival researchers had already come close without government powers. His
 domain `prvt.org` was registered behind a WHOIS privacy proxy, but when the
 renewal was processed in June 2011 it went through the parent registrar,
 which published his real name, address, and phone number in WHOIS for a
@@ -40,10 +40,9 @@ renewal handling) to maintain his anonymity for him.
 
 IRC servers and the services around them keep connection logs. A single
 unprotected connection wrote a permanent record joining the persona to a
-physical address, the kind of record that cannot be un-created and that
-investigators only need once. Meanwhile the WHOIS slip shows a second
-failure class: anonymity that depends on a vendor's back office working
-perfectly, forever.
+physical address. A record like that cannot be deleted, and investigators
+only need it once. The WHOIS slip shows a second kind of failure: anonymity
+that depends on a vendor's back office working perfectly, forever.
 
 ## How it could have been avoided
 
@@ -55,7 +54,8 @@ the real identity.
 
 ## Defensive lesson
 
-Protection that depends on remembering will eventually be forgotten, design so the unsafe path doesn't exist. This is why
+Protection that depends on remembering will eventually be forgotten, so
+design your setup so the unsafe path doesn't exist. This is why
 [OPSEC Fundamentals](/opsec/fundamentals/) insists that consistency beats
 intensity, and why a [VPN kill switch](/network/vpns/) or Tor-only gateway
 matters more than any advanced setting. Also: any third party that holds

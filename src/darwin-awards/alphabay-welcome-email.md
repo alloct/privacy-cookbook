@@ -55,8 +55,8 @@ error messages) to everyone it touches.
 
 ## Defensive lesson
 
-Automated systems are honest: email headers, metadata, and error output
-faithfully report how things are actually configured, not how you intended
+Automated systems don't keep secrets: email headers, metadata, and error
+output report how things are actually configured, not how you intended
 them. When you set up anything that sends messages on your behalf
 (newsletters, forms, servers), audit what it discloses. And a
 [compartment](/opsec/compartmentalization/) that reuses an old handle
