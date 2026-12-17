@@ -13,8 +13,32 @@ Background: [Choosing a Browser](/browsing/browsers/) explains what actually
 differs between browsers; [Browser Hardening](/browsing/browser-hardening/)
 covers configuration. This page names picks.
 
-Browsers are not interchangeable tools but different tools for different
-jobs, so this page recommends by role rather than ranking one winner.
+Different browsers suit different jobs, so this page recommends one for
+each role instead of ranking a single winner. Most people need two: one
+for logged-in accounts and one for everything else.
+
+## Criteria
+
+To appear on this page, a browser must:
+
+- **Ship security fixes fast.** The engine is exposed to every site you
+  visit. The organization behind it must have a record of releasing
+  patches for disclosed vulnerabilities within days, on every platform it
+  supports.
+- **Limit tracking by default.** Third-party cookies and storage are
+  blocked or partitioned without the user installing anything.
+- **Support content blocking.** Either uBlock Origin with its full
+  filtering ability, or equivalent blocking built into the browser.
+- **Not profit from your browsing.** The developer's business must not
+  depend on collecting or profiling browsing data, and any telemetry must
+  be possible to switch off.
+- **Be open source,** so its privacy claims can be checked.
+- **Have a team large enough to keep it maintained,** which rules out most
+  small forks however good their defaults.
+
+Fingerprinting resistance is a bonus for an everyday browser and a
+requirement for the anonymity role (see
+[Fingerprinting](/browsing/fingerprinting/)).
 
 ## Firefox: daily driver
 
@@ -36,19 +60,19 @@ sandboxing on Android trails Chromium-based browsers.
 
 **Licensing:** open source (MPL).
 
-## Brave: Chromium without the surveillance
+## Brave: Chromium with tracking protection
 
 **Who it's for:** people who need Chromium compatibility (some sites, some
 enterprise tooling) or who want strong defaults with zero configuration;
 also the strongest realistic pick on Android and iOS.
 
 **Why:** tracker and ad blocking built into the engine (unaffected by
-Manifest V3 extension limits); genuine
-[fingerprinting randomization](/browsing/fingerprinting/); aggressive
-default protections that survive updates.
+Manifest V3 extension limits);
+[fingerprinting randomization](/browsing/fingerprinting/) on by default;
+strong default protections that survive updates.
 
 **Setup that matters:** disable Rewards, Wallet, and news/sponsored content
-in settings, five minutes of decluttering.
+in settings. It takes about five minutes.
 
 **Drawbacks:** the crypto features are noise for most users and erode trust
 for some; still Chromium under the hood, so engine-level decisions

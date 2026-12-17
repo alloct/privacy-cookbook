@@ -11,7 +11,8 @@ revision.
 3. Preview locally: `npm run serve`, then open http://localhost:8080/
    in your browser. On Windows you can also double-click `preview.cmd`,
    which starts the server and opens the browser for you.
-4. Write or edit Markdown under `src/`.
+4. Write or edit Markdown under `src/`. For a new page, run
+   `npm run new` (see [Adding a page](#adding-a-page)).
 5. `npm test` runs exactly what CI runs, so if it passes locally your
    pull request will be green.
 6. Commit and open a pull request.
@@ -29,37 +30,118 @@ Search does not work on the live-reload server. To try search, run
 - **New articles.** Open an issue first for anything substantial so we can
   agree on scope before you write.
 - **Darwin Awards.** New entries need public sources: court records,
-  official releases, established reporting. Follow the structure of an
-  existing entry in `src/darwin-awards/`.
+  official releases, established reporting. See
+  [Adding a Darwin Awards entry](#adding-a-darwin-awards-entry).
+
+## How the site is put together
+
+| What | Where |
+|---|---|
+| Pages | Markdown in `src/<section>/` |
+| The menu (sections and page order) | `src/_data/nav.json` |
+| A section's name and layout | `src/<section>/<section>.11tydata.json` |
+| Page types and their required structure | `scripts/content-types.mjs` |
+| Starting text for each page type | `templates/` |
+| House style rules | `scripts/style-rules.mjs` |
+| Layouts and styles | `src/_includes/`, `src/assets/` |
+
+`npm run validate` (part of `npm test`, and of CI) checks all of it: every
+page has the right frontmatter and structure for its type, every page is in
+the menu and every menu entry has a page, each section's data file matches
+the menu, and the copy follows the house style. Error messages name the
+file, the line, and the template to compare against.
 
 ## Adding a page
 
-A page is a Markdown file in a section directory plus one navigation
-entry. No application code involved.
+Use the generator. It copies the right template, fills in the date, and adds
+the page to the menu:
 
-1. Create `src/<section>/your-page.md` with this frontmatter:
+```sh
+npm run new -- browsing/extensions "Browser Extensions"
+```
 
-   ```yaml
-   ---
-   title: Your Page Title
-   description: One sentence shown in search results and section indexes.
-   tags:
-     - example
-   status: draft
-   last_reviewed: 2026-08-25
-   ---
-   ```
+Then write the page, preview it with `npm run serve`, and run `npm test`.
+New pages start as `status: draft`, which builds and shows a "draft" badge.
+Set `status: published` when the page is ready. To move a page in the menu,
+move its line in `src/_data/nav.json`.
 
-2. Add the page to `src/_data/nav.json` under its section.
-3. Set `status: published` when it is ready; drafts are excluded from the
-   built site.
+Every page needs this frontmatter (the generator writes it for you):
 
-For a new section, copy an existing section directory's
-`<section>.11tydata.json` and index page, then add the section to
-`nav.json`. Existing pages are the best templates: recommendation pages
-follow a fixed structure (criteria, candidates, drawbacks), and Darwin
-Awards entries follow a fixed structure (incident, mistake, lesson,
-sources).
+```yaml
+---
+title: Your Page Title
+description: One sentence shown in search results and section indexes.
+tags:
+  - example
+status: draft          # draft, review, published, needs-review, deprecated, archived
+last_reviewed: 2026-12-17
+---
+```
+
+## Adding a tool recommendation
+
+Recommendation pages live in `src/recommendations/` and follow
+`templates/recommendation.md`. The validator enforces the format:
+
+1. A `## Criteria` section comes first. It says what any tool must have to
+   be listed, so readers can test tools we have not reviewed.
+2. Each recommended tool gets its own `## Tool: role` section with
+   **Who it's for:**, **Why:**, **Drawbacks:** and **Licensing:**
+   (optionally **What it is:** and **Setup that matters:**).
+3. Tools we do not recommend go at the end under `## Not recommended`,
+   with the criterion each one fails.
+
+To add a tool to an existing page, copy one of its tool sections and fill
+it in. To start a new category:
+
+```sh
+npm run new -- recommendations/vpns "VPNs"
+```
+
+## Adding a Darwin Awards entry
+
+```sh
+npm run new -- darwin-awards/handle-mistake "Handle: The Mistake in a Few Words"
+```
+
+Entries use the seven sections in `templates/case-study.md`, and the
+validator checks they are all present and in order. Sources must be public:
+court records, official releases, established reporting. When an
+attribution comes only from a security vendor and nobody has been charged,
+add a warning callout saying it is vendor research, not a court record,
+and do not repeat the person's published real name or personal details.
+
+## Adding a section
+
+```sh
+npm run new -- section laws "Privacy Laws"
+```
+
+This creates `src/laws/` with its data file and index page and adds the
+section to the end of the menu. Move it in `nav.json` if it belongs
+elsewhere. The section page lists its pages automatically.
+
+## Adding a page type
+
+Add an entry to `scripts/content-types.mjs` (template path, required
+headings, any repeated entry format) and a template in `templates/`. The
+validator and the generator both pick it up from there.
+
+## House style
+
+Plain, specific, and short. The style check in `scripts/style-rules.mjs`
+flags the most common problems; the rest is judgment.
+
+- Write full sentences. Use a full stop, colon, or parentheses instead of a
+  dash.
+- Cut filler and stock phrases ("genuinely", "honestly", "it's worth
+  noting", "leverage", "not just X"). If a sentence still says something
+  without the word, drop the word.
+- Name the property, not the marketing: "end-to-end encrypted with the
+  Signal protocol", not "military-grade".
+- One idea per paragraph; short paragraphs.
+- If a flagged word is correct in one specific place (a quotation, a
+  product name), end that line with `<!-- style-ok -->`.
 
 ## Editorial ground rules
 

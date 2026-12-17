@@ -1,6 +1,6 @@
 ---
 title: "Recommendations: Password Managers"
-description: Bitwarden, KeePassXC, and 1Password evaluated against public criteria, audits, encryption model, licensing, and honest drawbacks.
+description: Bitwarden, KeePassXC, and 1Password evaluated against public criteria, audits, encryption model, licensing, and drawbacks.
 tags:
   - passwords
   - tools
@@ -14,11 +14,17 @@ Background on how these tools work and why you need one:
 
 ## Criteria
 
-To appear on this page, a password manager must have: client-side encryption
-(the provider never holds usable keys or plaintext), at least one published
-independent security audit, clients for all major platforms, working export,
-and a funding model that explains its own existence. Open source is strongly
-preferred.
+To appear on this page, a password manager must have:
+
+- **Client-side encryption.** The provider never holds usable keys or
+  plaintext.
+- **At least one published, independent security audit.**
+- **Clients for all major platforms,** including browser autofill.
+- **Working export** to an open format, so you can leave.
+- **A clear funding model.** You should be able to see how the project
+  pays for itself without your data.
+
+Open source is strongly preferred.
 
 ## Bitwarden: default recommendation
 
@@ -30,7 +36,7 @@ usability, and cost in the category.
 
 **Why:** end-to-end encrypted vault with the architecture documented
 publicly; open-source clients and server; repeated third-party audits with
-reports published;[^bw] a genuinely usable free tier and a cheap paid one;
+reports published;[^bw] a usable free tier and an inexpensive paid one;
 passkey storage; optional self-hosting (including the lighter Vaultwarden
 ecosystem, which is community-maintained, a distinct trust decision).
 
@@ -56,13 +62,15 @@ de-facto standard with a large ecosystem (KeePassDX and Keepass2Android on
 Android, Strongbox and KeePassium on iOS); audited;[^kpxc] browser extension
 with autofill; TOTP support built in.
 
-**Drawbacks:** sync between devices is your job (typically the database file
-in a cloud folder (safe, since the file is encrypted, but a moving part)) and so are backups: lose the file and the passphrase recovery is nobody.
-Mobile requires pairing with a separate ecosystem app.
+**Drawbacks:** syncing between devices is your job. The usual approach is
+to keep the database file in a cloud folder, which is safe because the file
+is encrypted, but it is one more thing to maintain. Backups are your job
+too: if you lose the file or the passphrase, nobody can recover it. On
+mobile you need a separate app from the KeePass ecosystem.
 
 **Licensing:** GPLv2/GPLv3, community-maintained, no company behind it.
 
-[^kpxc]: KeePassXC underwent an independent audit commissioned via Molly Rose Foundation/Cure53 in 2023; the report is linked from the [KeePassXC blog](https://keepassxc.org/blog/).
+[^kpxc]: Zaur Molotnikov, [KeePassXC security review](https://keepassxc.org/assets/pdf/KeePassXC-Review-V1-Molotnikov.pdf) (independent audit, published April 2023). In November 2025 KeePassXC also received a security visa from ANSSI, France's national cybersecurity agency, as [reported by Privacy Guides](https://www.privacyguides.org/news/2025/11/25/keepassxc-awarded-anssi-security-visa/).
 
 ## 1Password: paid, polished
 

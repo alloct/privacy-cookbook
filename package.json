@@ -13,7 +13,8 @@
     "validate": "node scripts/validate-content.mjs",
     "check-links": "node scripts/check-links.mjs",
     "find-stale": "node scripts/validate-content.mjs --stale",
-    "test": "npm run validate && npm run build && npm run check-links"
+    "test": "npm run validate && npm run build && npm run check-links",
+    "new": "node scripts/new-page.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.2",

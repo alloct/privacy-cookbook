@@ -1,0 +1,61 @@
+// The page types this site uses, in one place. Both the validator
+// (scripts/validate-content.mjs) and the page generator (scripts/new-page.mjs)
+// read this file, so a structural rule changes here and nowhere else.
+//
+// A page's type comes from its `type:` frontmatter if set, otherwise from
+// its location: a section's index.md is a "section", pages in a directory
+// listed under `directories` get that type, and everything else is an
+// "article".
+//
+// requiredHeadings: level-2 headings that must appear, in this order.
+// Other headings may appear between them.
+//
+// entries: for types made of repeated blocks (one per tool), every level-2
+// heading after `afterHeading` and before any heading matching `endAt` is an
+// entry and must contain each of the bold labels listed in `requiredLabels`.
+
+export const CONTENT_TYPES = {
+  article: {
+    template: "templates/article.md",
+    description: "A guide or explainer. Free structure.",
+  },
+  section: {
+    template: "templates/section-index.md",
+    description: "A section's landing page. Lists its pages automatically from nav.json.",
+  },
+  recommendation: {
+    template: "templates/recommendation.md",
+    description: "A page that names specific tools, judged against stated criteria.",
+    directories: ["recommendations"],
+    requiredHeadings: ["Criteria"],
+    entries: {
+      afterHeading: "Criteria",
+      endAt: /^(not recommended|notable non-recommendations|the ones people already use|also considered)/i,
+      requiredLabels: ["Who it's for", "Why", "Drawbacks", "Licensing"],
+    },
+  },
+  "case-study": {
+    template: "templates/case-study.md",
+    description: "A Darwin Awards entry: one sourced OPSEC failure.",
+    directories: ["darwin-awards"],
+    requiredHeadings: [
+      "Incident",
+      "What happened",
+      "The OPSEC mistake",
+      "Why it mattered",
+      "How it could have been avoided",
+      "Defensive lesson",
+      "Sources",
+    ],
+  },
+};
+
+export function typeOf(relPath, frontmatter) {
+  if (frontmatter.type) return frontmatter.type;
+  const parts = relPath.replace(/^src\//, "").split("/");
+  if (parts.length === 2 && parts[1] === "index.md") return "section";
+  for (const [name, def] of Object.entries(CONTENT_TYPES)) {
+    if (def.directories?.includes(parts[0])) return name;
+  }
+  return "article";
+}

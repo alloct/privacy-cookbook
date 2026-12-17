@@ -1,9 +1,16 @@
-// Validates frontmatter and content conventions for every Markdown page
-// under src/. Run directly (`npm run validate`) or with --stale to list
-// pages whose last_reviewed date is older than the review window.
-import { readFileSync, readdirSync, statSync } from "node:fs";
+// Validates every Markdown page under src/:
+//   - frontmatter (title, description, status, last_reviewed, tags)
+//   - structure for its page type (scripts/content-types.mjs)
+//   - house style (scripts/style-rules.mjs)
+//   - that src/_data/nav.json and the files on disk agree
+//   - that each section directory has a data file matching nav.json
+// Run directly (`npm run validate`) or with --stale to list pages whose
+// last_reviewed date is older than the review window.
+import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join, relative } from "node:path";
 import { load as parseYaml } from "js-yaml";
+import { CONTENT_TYPES, typeOf } from "./content-types.mjs";
+import { STYLE_RULES, ENFORCE_STYLE } from "./style-rules.mjs";
 
 const CONTENT_ROOT = "src";
 const VALID_STATUSES = [
@@ -15,15 +22,19 @@ const VALID_STATUSES = [
   "archived",
 ];
 const STALE_AFTER_DAYS = 365;
+// Sections that exist on disk but are linked from the sidebar footer rather
+// than listed in nav.json.
+const UNLISTED_SECTIONS = ["about"];
 const staleMode = process.argv.includes("--stale");
 
-function walk(dir, files = []) {
+function walk(dir, files = [], ext = ".md") {
   for (const entry of readdirSync(dir)) {
     const full = join(dir, entry);
     if (statSync(full).isDirectory()) {
-      if (entry === "_includes" || entry === "_data" || entry === "assets") continue;
-      walk(full, files);
-    } else if (entry.endsWith(".md")) {
+      if (entry === "_data" || entry === "assets") continue;
+      if (entry === "_includes" && ext === ".md") continue;
+      walk(full, files, ext);
+    } else if (entry.endsWith(ext)) {
       files.push(full);
     }
   }
@@ -39,9 +50,75 @@ function parseFrontmatter(raw, file) {
     return { error: "unterminated frontmatter block" };
   }
   try {
-    return { data: parseYaml(raw.slice(3, end)) || {} };
+    const bodyStart = raw.indexOf("\n", end + 1) + 1;
+    return {
+      data: parseYaml(raw.slice(3, end)) || {},
+      body: raw.slice(bodyStart),
+      bodyStartLine: raw.slice(0, bodyStart).split("\n").length,
+    };
   } catch (e) {
     return { error: `invalid YAML: ${e.message.split("\n")[0]}` };
+  }
+}
+
+// Blank out text that style rules should not see, keeping line numbers.
+function proseOnly(text) {
+  return text
+    .replace(/```[\s\S]*?```/g, (m) => m.replace(/[^\n]/g, " "))
+    .replace(/<!--[\s\S]*?-->/g, (m) => m.replace(/[^\n]/g, " "))
+    .replace(/`[^`\n]*`/g, (m) => " ".repeat(m.length))
+    .replace(/\]\([^)\s]*\)/g, (m) => " ".repeat(m.length))
+    .replace(/\b(href|src)="[^"]*"/g, (m) => " ".repeat(m.length));
+}
+
+function checkStyle(rel, text, firstLine = 1, where = null) {
+  const original = text.split("\n");
+  proseOnly(text)
+    .split("\n")
+    .forEach((line, i) => {
+      if (original[i].includes("<!-- style-ok -->")) return;
+      for (const rule of STYLE_RULES) {
+        const m = line.match(rule.pattern);
+        if (m) (ENFORCE_STYLE ? errors : warnings).push(`${rel}${where ?? `:${firstLine + i}`}: "${m[0]}": ${rule.message}`);
+      }
+    });
+}
+
+function h2s(body) {
+  return [...proseOnly(body).matchAll(/^## +(.+?)\s*$/gm)].map((m) => ({
+    title: m[1],
+    index: m.index,
+  }));
+}
+
+function checkStructure(rel, type, body) {
+  const def = CONTENT_TYPES[type];
+  if (!def) {
+    errors.push(`${rel}: unknown type "${type}" (expected one of: ${Object.keys(CONTENT_TYPES).join(", ")})`);
+    return;
+  }
+  const headings = h2s(body);
+  let from = 0;
+  for (const want of def.requiredHeadings || []) {
+    const at = headings.findIndex((h, i) => i >= from && h.title.toLowerCase() === want.toLowerCase());
+    if (at === -1) {
+      errors.push(`${rel}: ${type} pages need a "## ${want}" section${from ? " (after the ones before it in the template)" : ""}; see ${def.template}`);
+      return;
+    }
+    from = at + 1;
+  }
+  if (def.entries) {
+    const { afterHeading, endAt, requiredLabels } = def.entries;
+    const start = headings.findIndex((h) => h.title.toLowerCase() === afterHeading.toLowerCase());
+    for (let i = start + 1; i < headings.length; i++) {
+      const h = headings[i];
+      if (endAt.test(h.title)) break;
+      const section = body.slice(h.index, headings[i + 1]?.index ?? body.length);
+      const missing = requiredLabels.filter((l) => !section.includes(`**${l}:**`));
+      if (missing.length) {
+        errors.push(`${rel}: entry "${h.title}" is missing ${missing.map((l) => `**${l}:**`).join(", ")}; see ${def.template}`);
+      }
+    }
   }
 }
 
@@ -49,16 +126,24 @@ const errors = [];
 const warnings = [];
 const stale = [];
 const now = Date.now();
+const pageUrls = new Set();
 
 for (const file of walk(CONTENT_ROOT)) {
   const rel = relative(".", file).replaceAll("\\", "/");
   const raw = readFileSync(file, "utf8");
-  const { data, error } = parseFrontmatter(raw, file);
+  const { data, error, body, bodyStartLine } = parseFrontmatter(raw, file);
 
   if (error) {
     errors.push(`${rel}: ${error}`);
     continue;
   }
+
+  const url = "/" + rel.replace(/^src\//, "").replace(/(index)?\.md$/, "").replace(/([^/])$/, "$1/");
+  pageUrls.add(data.permalink || url);
+
+  checkStructure(rel, typeOf(rel, data), body);
+  checkStyle(rel, body, bodyStartLine);
+  checkStyle(rel, `${data.title ?? ""} ${data.description ?? ""}`, 1, " (title or description)");
 
   if (!data.title) errors.push(`${rel}: missing "title"`);
   if (!data.description) {
@@ -96,6 +181,55 @@ for (const file of walk(CONTENT_ROOT)) {
         }
       }
     }
+  }
+}
+
+// Templates and layouts carry visible copy too.
+for (const file of walk(CONTENT_ROOT, [], ".njk")) {
+  checkStyle(relative(".", file).replaceAll("\\", "/"), readFileSync(file, "utf8"));
+}
+
+// nav.json and the files on disk must agree, so a page is never orphaned
+// and a menu entry never 404s.
+const nav = JSON.parse(readFileSync(join(CONTENT_ROOT, "_data", "nav.json"), "utf8"));
+const navUrls = new Set();
+for (const section of nav) {
+  for (const key of ["title", "url"]) {
+    if (!section[key]) errors.push(`src/_data/nav.json: a section is missing "${key}"`);
+  }
+  if (!Array.isArray(section.items)) {
+    errors.push(`src/_data/nav.json: section "${section.title}" needs an "items" list`);
+    continue;
+  }
+  const dir = section.url.replace(/^\/|\/$/g, "");
+  const dataFile = join(CONTENT_ROOT, dir, `${dir}.11tydata.json`);
+  if (!existsSync(dataFile)) {
+    errors.push(`src/${dir}/: missing ${dir}.11tydata.json (run "npm run new -- section ${dir}" to scaffold a section)`);
+  } else {
+    const d = JSON.parse(readFileSync(dataFile, "utf8"));
+    if (d.section !== section.title) {
+      errors.push(`${dataFile}: "section" is "${d.section}" but nav.json calls it "${section.title}"`);
+    }
+    if (d.sectionUrl !== section.url) {
+      errors.push(`${dataFile}: "sectionUrl" is "${d.sectionUrl}" but nav.json uses "${section.url}"`);
+    }
+  }
+  for (const item of [section, ...section.items]) {
+    if (navUrls.has(item.url)) errors.push(`src/_data/nav.json: "${item.url}" is listed twice`);
+    navUrls.add(item.url);
+    if (!pageUrls.has(item.url)) {
+      errors.push(`src/_data/nav.json: "${item.title}" points to ${item.url}, but no page exists there`);
+    }
+    if (item !== section && !item.url.startsWith(section.url)) {
+      errors.push(`src/_data/nav.json: "${item.title}" (${item.url}) is listed under "${section.title}" but lives outside ${section.url}`);
+    }
+  }
+}
+for (const url of pageUrls) {
+  const top = url.split("/")[1];
+  if (!url.endsWith("/") || UNLISTED_SECTIONS.includes(top)) continue;
+  if (!navUrls.has(url)) {
+    errors.push(`src${url}: page is not in src/_data/nav.json, so readers cannot reach it from the menu`);
   }
 }
 

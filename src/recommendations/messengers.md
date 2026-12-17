@@ -1,6 +1,6 @@
 ---
 title: "Recommendations: Messengers"
-description: Signal as the default, SimpleX for metadata-critical cases, and honest notes on WhatsApp, Telegram, and iMessage.
+description: Signal as the default, SimpleX for metadata-critical cases, and notes on WhatsApp, Telegram, and iMessage.
 tags:
   - messaging
   - tools
@@ -14,18 +14,39 @@ encryption and the settings that matter;
 [Communication Metadata](/communications/metadata/) explains why "encrypted"
 is only half the question.
 
+## Criteria
+
+To appear on this page as a recommendation, a messenger must have:
+
+- **End-to-end encryption on by default** for one-to-one chats, groups,
+  and calls, with no unencrypted mode a user can pick by mistake.
+- **A published protocol with independent review:** a security audit or
+  formal analysis by people the developer does not employ.
+- **Open-source clients,** so the encryption claim can be checked against
+  what the app actually does.
+- **Limited metadata.** The design should keep the server from learning
+  who talks to whom, and the operator's record when legally compelled
+  (published subpoena responses, court cases) should match its claims.
+- **A funding model that does not depend on user data.**
+- **Enough usability to keep your contacts on it:** mobile and desktop
+  clients, groups, calls, and multi-device support.
+
+Apps that fail one of these but that many people already use are covered
+at the end of the page, with what they do and do not protect.
+
 ## Signal: default recommendation
 
 **What it is:** an open-source, end-to-end-encrypted messenger run by a
 nonprofit, whose protocol is the industry reference implementation.
 
-**Who it's for:** everyone, for everything, the point of a messenger is
-the people on it, and Signal is the strong option with mainstream reach.
+**Who it's for:** everyone, for everyday conversations. A messenger is only
+useful if the people you talk to are on it, and Signal is the strongest
+option that most of them will install.
 
 **Why:** E2EE always on for messages, calls, and groups with no unencrypted
 mode to mis-select; metadata retention demonstrated to be near-zero by its
 published responses to actual subpoenas;[^sig] sealed sender and private
-contact discovery reduce what the server can learn structurally; usernames
+contact discovery limit by design what the server can learn; usernames
 now allow hiding your phone number from contacts; disappearing messages,
 safety-number verification, encrypted local backups.
 
@@ -42,8 +63,8 @@ Foundation.
 ## SimpleX Chat: when metadata is the threat
 
 **What it is:** an open-source messenger with no user identifiers at the
-protocol level, no phone number, no username, not even a persistent ID
-connecting your conversations to each other.
+protocol level: no phone number, no username, and no persistent ID
+linking your conversations to each other.
 
 **Who it's for:** contacts between compartmentalized identities; people for
 whom the *contact graph* (who talks to whom) is itself the sensitive
@@ -53,7 +74,8 @@ datum.
 are unidirectional and per-contact, so the servers can't assemble a graph;
 self-hostable relays; audited.[^sx]
 
-**Drawbacks:** small network, you'll be inviting people, not finding them;
+**Drawbacks:** small network, so you will be inviting people rather than
+finding them;
 multi-device support and polish behind Signal; newer cryptographic and
 operational track record; usability tradeoffs that are the direct price of
 the metadata properties.
@@ -64,16 +86,17 @@ the metadata properties.
 
 ## The ones people already use
 
-**WhatsApp.** Content is genuinely E2EE (Signal protocol) and that matters;
+**WhatsApp.** Content is end-to-end encrypted (Signal protocol) and that matters;
 Meta's collection of the contact graph, group memberships, and behavioral
 metadata is the price. If it's where your family is: turn on encrypted
-backups, and treat it as content-private, metadata-shared, better than SMS, not a Signal substitute.
+backups, and treat it as private in content but not in metadata. It is better than SMS
+and is not a substitute for Signal.
 
 **iMessage.** Solid E2EE between Apple devices *if* backups are handled:
 without Advanced Data Protection, iCloud Backup gives Apple the keys to your
 history. Falls back silently to carrier SMS/RCS with green-bubble contacts.
 
-**Telegram.** **not recommended as a private messenger.** Default chats
+**Telegram.** Not recommended as a private messenger. Default chats
 and all groups are server-readable; E2EE requires manually starting a
 "Secret Chat," which nobody does; the operator holds message content at
 scale, whatever its moderation posture in any given year. Fine as a social
@@ -82,7 +105,7 @@ platform; wrong tool for confidentiality.
 ## Not recommended
 
 Carrier **SMS/MMS** for anything sensitive (no encryption, full carrier
-records), and boutique "military-grade encrypted" apps without published
-protocols, audits, or a reason to exist, the graveyard of seized "secure
-phone" companies (EncroChat, Sky ECC, and the FBI-run ANOM) is a reminder
-that unverifiable privacy claims are worse than none.
+records). Also boutique encrypted-messaging apps without published
+protocols or audits. The seized "secure phone" companies (EncroChat, Sky
+ECC, and the FBI-run ANOM) show that privacy claims nobody can verify are
+worse than none.
