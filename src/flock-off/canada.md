@@ -5,7 +5,7 @@ tags:
   - flock-off
   - canada
 status: published
-last_reviewed: 2026-08-25
+last_reviewed: 2026-12-17
 ---
 
 ::: note
@@ -41,8 +41,10 @@ in writing for your own area.
 ## Where they are mapped
 
 [Panopti.ca](https://panopti.ca) is the Canadian counterpart to DeFlock, started
-in 2025, with several hundred cameras plotted so far and most of them in Ontario.
-Coverage is early, which means contributions are unusually valuable right now.
+in 2025 and built on the same OpenStreetMap data, with most of its cameras in
+Ontario. DeFlock counted about 950 Canadian plate readers in October 2026,
+against roughly 144,000 in the United States. Coverage is early, which means
+contributions are unusually valuable right now.
 
 [DeFlock](https://deflock.org) renders from OpenStreetMap, so Canadian cameras
 tagged in [OpenStreetMap](https://www.openstreetmap.org) appear there too. The
@@ -68,6 +70,19 @@ Canada has no single access statute:
   from a request. Ontario's
   [Information and Privacy Commissioner](https://www.ipc.on.ca/) is the most
   active on surveillance technology.
+
+Regulators have already said what good practice looks like, which gives you
+a standard to measure your local programme against. In 2012 the British
+Columbia commissioner investigated Victoria Police's plate readers
+(Investigation Report F12-04) and found that plate data is personal
+information, that reads which match nothing should be deleted immediately after
+comparison, and that passing that data to the RCMP was not authorised. Ontario's
+commissioner updated its guidance in December 2024 and takes the same line:
+non-hit data should be used only briefly and deleted as soon as is technically
+feasible. Toronto Police say they keep non-hit reads for seven days. A
+[Canadian privacy lawyer's analysis](https://blog.privacylawyer.ca/2026/10/would-flock-type-surveillance-network.html)
+from October 2026 walks through these findings and argues that an American style
+pooled network would be very hard to justify under Canadian law.
 
 Police services boards and municipal councils meet in public and publish
 agendas. In practice that is where plate reader programmes are approved,

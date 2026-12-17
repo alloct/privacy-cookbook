@@ -5,7 +5,7 @@ tags:
   - flock-off
   - united-states
 status: published
-last_reviewed: 2026-08-25
+last_reviewed: 2026-12-17
 ---
 
 ::: note
@@ -14,10 +14,13 @@ anything here.
 :::
 
 The United States is where Flock Safety actually operates, and it is the only
-country with a mature ecosystem of tools for tracking it. Flock says its
-cameras are used by roughly 5,000 law enforcement agencies and 1,000
-businesses, and volunteer mappers have logged well over 100,000 plate readers
-nationwide.
+country with a mature ecosystem of tools for tracking it. Flock said in
+2026 that it operates more than 120,000 cameras, used by thousands of law
+enforcement agencies and businesses. An inventory taken from Flock's own
+servers puts the real figure higher, at more than 170,000 cameras plus
+around 130,000 other devices such as gunshot detectors and network
+equipment, and volunteer mappers have logged roughly 144,000 plate readers
+of all makes nationwide.
 
 ## Where the cameras are
 
@@ -34,6 +37,19 @@ Because DeFlock stores its data in
 appears in the other maps built on the same dataset, and you can query it
 yourself through the Overpass API instead of relying on any one site's
 interface.
+
+Flock's own footprint has also been mapped from the inside. In late 2025
+security researcher Joshua Michael found that Flock's servers exposed an access
+token that let anyone retrieve the company's device inventory, and in September
+2026 he published a map of it. The Intercept
+[checked a sample of locations](https://theintercept.com/2026/09/24/how-many-flock-devices-in-united-states-300000/)
+and found a Flock camera at each one. Flock responded with a trademark complaint
+asking for the site to be taken down. Proton hosts a
+[searchable copy](https://proton.me/flock-camera-map). Two limits apply: it is a
+December 2025 snapshot that will not be updated, so newer installs and removals
+are missing, and it covers Flock devices only. Use it to see how large the
+network was, and DeFlock to see what is on the street now, including other
+vendors.
 
 The [Atlas of Surveillance](https://www.atlasofsurveillance.org/), run by the
 Electronic Frontier Foundation with student and volunteer researchers,
@@ -53,6 +69,14 @@ delay between a search happening and the log becoming public. Its
 [guide to audit logs](https://haveibeenflocked.com/about/audit-logs) is the
 clearest available explanation of the different report types and how to ask for
 them.
+
+Audits are now producing results inside police departments too. In December
+2026 Atlanta's police chief told the city council that an internal audit,
+ordered by the mayor, had reviewed 115,578 Flock searches made between January
+and August and flagged about 25 employees. Five were
+[fired and ten suspended](https://gizmodo.com/atlanta-police-fires-five-employees-for-misusing-flock-cameras-you-have-to-be-held-to-a-higher-standard-2000852874).
+Atlanta is Flock's home city. If your department has run an audit like that,
+the report is a record you can request.
 
 For filing your own requests, [MuckRock](https://www.muckrock.com/) handles the
 mechanics and publishes the results, and its archive often already contains the
@@ -104,7 +128,10 @@ involved in most of them, and found officers whose own departments had never
 checked their logs at all. The
 Institute for Justice
 [maintains a running tally](https://ij.org/police-have-reportedly-used-license-plate-readers-to-stalk-romantic-interests-at-least-14-times-in-recent-years/)
-of such cases. In several, including one in Milwaukee, the misuse surfaced only
+of such cases. In Texas, a Lufkin officer
+[faces 100 counts](https://www.texastribune.org/2026/08/28/texas-greg-abbott-flock-cameras-order-state-money/)
+of misusing official information for allegedly using Flock to watch 11 people.
+In several cases, including one in Milwaukee, the misuse surfaced only
 because the victims looked up their own plates in publicly released audit logs.
 That is the single strongest argument for this kind of transparency work: the
 oversight mechanism that caught it was members of the public reading records,
@@ -117,15 +144,88 @@ search reasons vague. Request early, request often, and keep what you get,
 because the version of a record available today may be better than the version
 available next year.
 
+Flock now says it
+[flags suspicious searches and locks the user out](https://turnto10.com/i-team/flock-camera-adds-lockouts-to-curb-misuse-as-aclu-criticizes-rhode-island-model-policy-oversight-investigation-license-plate-technology-december-15-2026)
+until an administrator reviews them. That is the company's description, and no
+one outside it has tested it yet. It also creates a new record worth asking for:
+how many lockouts your agency has had, and what the administrator decided each
+time.
+
+## In the courts
+
+The legal question is whether a network of plate readers adds up to tracking a
+person's movements, which needs a warrant, or only to photographing cars in
+public, which does not. Courts are split, and none of the cases below has
+settled it.
+
+- **Norfolk, Virginia.** In *Schmidt v. City of Norfolk*, brought by the
+  Institute for Justice, the federal district court ruled for the city on
+  27 January 2026. The judge held that Norfolk's Flock cameras, with 21 day
+  retention and gaps in coverage, did not yet capture "the whole of a person's
+  movements," and noted that this could change as the network grows. The appeal
+  is pending at the Fourth Circuit as
+  [No. 26-1227](https://epic.org/wp-content/uploads/2026/04/EPIC-Amicus-Schmidt-v.-Norfolk.pdf).
+- **The Supreme Court on location data.** In *Chatrie v. United States*, decided
+  [29 June 2026](https://www.scotusblog.com/2026/06/court-rules-that-law-enforcements-use-of-geofence-warrant-was-a-search/),
+  the Court held 6-3 that obtaining a phone's stored location history is a
+  Fourth Amendment search, even when police take only a short slice of it. It is
+  a phone case, not a camera case, but it undercuts the "small slice" reasoning
+  that has protected plate reader networks, and both sides in the Norfolk appeal
+  are arguing about it.
+- **Oklahoma.** In *United States v. Kyle*, a federal judge in the Northern
+  District of Oklahoma held on 1 October 2026 that a deputy's warrantless Flock
+  search of a driver's plate, prompted by little more than her out of state
+  registration, was unconstitutional, and suppressed the evidence. The judge
+  [called it](https://techcrunch.com/2026/10/03/federal-judge-calls-flock-indiscriminate-mass-surveillance/)
+  "a type of indiscriminate mass surveillance." It is a single district court
+  ruling and binds no one else.
+- **Illinois expressways.** In December 2026 the Seventh Circuit
+  [upheld the dismissal](https://www.recordinglaw.com/news/seventh-circuit-illinois-alpr-fourth-amendment/)
+  of *Scholl v. Illinois State Police*, a challenge to the state police's
+  expressway plate readers. It held that photographing plates on public roads is
+  not a search, but it expressly did not decide how police may retrieve and use
+  the stored location history, or whether a denser network or longer retention
+  would change the answer.
+
+For records work, the practical point is that retention periods, camera counts,
+and sharing settings are exactly the facts these cases turn on. A request that
+pins them down for your area is useful to litigators as well as to your council.
+
 ## Law and local leverage
 
 State law varies and is worth checking before you write anything. California's
 S.B. 34 is the most cited example, requiring agencies that operate plate
 readers to publish a usage and privacy policy and restricting who they may share
-data with. Several states have since moved to limit sharing, particularly across
-state lines. Your state may impose duties that your local agency is quietly
+data with. Several states have since gone further:
+
+- **Washington** passed
+  [SB 6002](https://washingtonstatestandard.com/2026/03/06/automated-license-plate-reader-regulations-close-to-becoming-wa-law/),
+  signed on 30 March 2026. It bars using plate readers for immigration
+  enforcement, limits sharing to court proceedings, requires deletion after 21
+  days unless the data is evidence, restricts use to listed purposes, and
+  requires agencies to keep an access log for two years.
+- **Texas.** On 28 August 2026 Governor Abbott
+  [ordered state agencies](https://www.texastribune.org/2026/08/28/texas-greg-abbott-flock-cameras-order-state-money/)
+  to stop spending state money on Flock cameras. Cities funded through state
+  grants, Dallas among them, then switched off cameras that depended on that
+  money.
+- **Florida.** On 31 August 2026 the state Department of Transportation
+  [revoked permits](https://www.wusf.org/transportation/2026-08-31/fdot-revokes-permits-for-flock-cameras-installed-on-state-land-next-to-roads)
+  for plate readers in state highway rights of way and gave agencies 30 days to
+  remove them. Cameras on private property were not affected.
+
+Your state may impose duties that your local agency is quietly
 ignoring, and a documented failure to publish a required policy is a much
 easier argument to win than a general objection to surveillance.
+
+Local decisions have moved even faster. The Institute for Justice
+[tracks local governments](https://ij.org/article/institute-for-justice-unveils-new-database-tracking-cancelations-of-license-plate-reader-contracts/)
+that have cancelled or declined to renew plate reader contracts since the start
+of 2025, and counted 320 as of 15 December 2026. Some places, such as Knox
+County, Tennessee, have gone past cancelling Flock and banned fixed plate
+readers outright. Minutes and staff reports from those votes are public, and
+they are a ready made template for the arguments that persuaded a council near
+you.
 
 The practical leverage is almost always local and almost always procedural. Camera
 contracts come up for renewal, budgets get approved in public meetings, and

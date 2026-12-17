@@ -5,7 +5,7 @@ tags:
   - flock-off
   - records-requests
 status: published
-last_reviewed: 2026-08-25
+last_reviewed: 2026-12-17
 ---
 
 ::: note
@@ -114,6 +114,10 @@ unhurried request is much harder to refuse than an angry one.
 
 - Absence from a map is not evidence that no cameras exist. Coverage is
   incomplete everywhere and a small number of entries are stale.
+- Know where a map's data comes from. Some are crowdsourced and checked on the
+  street, some are snapshots of a vendor's own inventory, and some mix imported
+  lists of unknown origin with confirmed sightings. Cite the source, not just
+  the map, and treat an entry nobody has seen in person as a lead.
 - Understand your redactions. An opaque user identifier is not a name, and
   guessing at one is how good research becomes defamation.
 - Do not publish other people's plates. A plate is personal data about a person

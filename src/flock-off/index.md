@@ -3,7 +3,7 @@ title: Flock Off
 description: Country by country resources for finding automated licence plate readers, obtaining the records of who searched them, and holding the agencies that run them accountable.
 layout: layouts/section.njk
 status: published
-last_reviewed: 2026-08-25
+last_reviewed: 2026-12-17
 ---
 
 Automated licence plate readers are the most widely deployed form of mass
@@ -91,6 +91,27 @@ is probably built by a different vendor, or run directly by the police, under a
 different legal framework and with different paperwork attached. So the country
 pages here cover the plate reader network you actually have, along with the
 route to information about it, rather than pretending Flock is everywhere.
+
+## What gets listed here
+
+Tools, maps, and datasets are added to these pages when they meet all of the
+following:
+
+- **Known provenance.** It is clear who runs it and where its data comes from.
+  Open data, especially data in OpenStreetMap, is preferred because anyone can
+  check and correct it.
+- **Verifiable.** Its claims can be checked against the street, a public record,
+  or reporting by an established outlet.
+- **Independent.** It is not run by or for a vendor or an agency it covers, and
+  any affiliation is disclosed.
+- **Useful beyond itself.** It adds something the listed tools do not, such as
+  a different country, a different kind of record, or data nobody else has.
+- **Responsible.** It does not publish individuals' plates or encourage
+  interference with equipment.
+
+Suggestions are welcome as issues in the
+[repository](https://github.com/alloct/privacy-cookbook/issues). Being
+popular or recent is not enough on its own.
 
 If your country is not covered yet, [Everywhere Else](/flock-off/other-countries/)
 describes the general approach, and the
