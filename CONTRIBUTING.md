@@ -134,11 +134,11 @@ flags the most common problems; the rest is judgment.
 
 - Write full sentences. Use a full stop, colon, or parentheses instead of a
   dash.
-- Cut filler and stock phrases ("genuinely", "honestly", "it's worth
-  noting", "leverage", "not just X"). If a sentence still says something
+- Cut filler and stock phrases (`genuinely`, `honestly`,
+  `it's worth noting`, `leverage`, `not just X`). If a sentence still says something
   without the word, drop the word.
 - Name the property, not the marketing: "end-to-end encrypted with the
-  Signal protocol", not "military-grade".
+  Signal protocol", not `military-grade`.
 - One idea per paragraph; short paragraphs.
 - If a flagged word is correct in one specific place (a quotation, a
   product name), end that line with `<!-- style-ok -->`.
@@ -146,8 +146,8 @@ flags the most common problems; the rest is judgment.
 ## Editorial ground rules
 
 1. **State the threat model.** Who does this advice protect, from whom?
-2. **No absolute claims.** "Makes you anonymous/secure" doesn't appear on
-   this site.
+2. **No absolute claims.** No page says a tool will keep you anonymous or
+   secure. The style check enforces this.
 3. **Source important claims.** Standards, audits, court records, primary
    documentation. Never fabricate a source or statistic.
 4. **State the tradeoffs.** Every recommendation lists drawbacks.

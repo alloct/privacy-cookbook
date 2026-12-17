@@ -184,6 +184,11 @@ for (const file of walk(CONTENT_ROOT)) {
   }
 }
 
+// Repository docs and templates follow the same style.
+for (const doc of ["README.md", "CONTRIBUTING.md", "SECURITY.md", ...readdirSync("templates").map((f) => `templates/${f}`)]) {
+  if (existsSync(doc)) checkStyle(doc, readFileSync(doc, "utf8"));
+}
+
 // Templates and layouts carry visible copy too.
 for (const file of walk(CONTENT_ROOT, [], ".njk")) {
   checkStyle(relative(".", file).replaceAll("\\", "/"), readFileSync(file, "utf8"));

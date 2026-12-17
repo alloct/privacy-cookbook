@@ -33,7 +33,7 @@ contributions and no single site owns the result.
 
 Useful practice when logging one:
 
-- Record the direction it faces, not just the position. A reader covers specific
+- Record the direction it faces as well as the position. A reader covers specific
   lanes, and direction is what makes the data usable for understanding coverage.
 - Note the manufacturer if it is marked. Mixed vendor deployments are common and
   the vendor determines what records exist.
@@ -116,7 +116,7 @@ unhurried request is much harder to refuse than an angry one.
   incomplete everywhere and a small number of entries are stale.
 - Know where a map's data comes from. Some are crowdsourced and checked on the
   street, some are snapshots of a vendor's own inventory, and some mix imported
-  lists of unknown origin with confirmed sightings. Cite the source, not just
+  lists of unknown origin with confirmed sightings. Cite the original source as well as
   the map, and treat an entry nobody has seen in person as a lead.
 - Understand your redactions. An opaque user identifier is not a name, and
   guessing at one is how good research becomes defamation.

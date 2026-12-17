@@ -44,8 +44,8 @@ content:
 Reports are acknowledged as quickly as maintainer capacity allows
 (volunteer project, no SLA). Confirmed issues are fixed via revert or
 patch, redeployed (deployment is automatic on merge), and credited in the
-fix's release notes if you want credit. There is no bug bounty; there is
-genuine gratitude.
+fix's release notes if you want credit. There is no bug bounty, but we are
+grateful for every report.
 
 ## Scope note
 

@@ -53,7 +53,7 @@ obtaining a search log and reading who queried what does not have a direct
 British counterpart.
 
 There is no patchwork of local policies to compare. That removes some of the
-leverage available in the United States, where an agency can be shown to be
+pressure points available in the United States, where an agency can be shown to be
 breaking its own published rules or its state's statute.
 
 The oversight, such as it is, is national. The Surveillance Camera Code of

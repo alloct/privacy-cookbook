@@ -191,7 +191,7 @@ For records work, the practical point is that retention periods, camera counts,
 and sharing settings are exactly the facts these cases turn on. A request that
 pins them down for your area is useful to litigators as well as to your council.
 
-## Law and local leverage
+## Law and local pressure points
 
 State law varies and is worth checking before you write anything. California's
 S.B. 34 is the most cited example, requiring agencies that operate plate
@@ -227,7 +227,7 @@ readers outright. Minutes and staff reports from those votes are public, and
 they are a ready made template for the arguments that persuaded a council near
 you.
 
-The practical leverage is almost always local and almost always procedural. Camera
+The practical pressure points are almost always local and almost always procedural. Camera
 contracts come up for renewal, budgets get approved in public meetings, and
 council agendas are published in advance. The questions that tend to land:
 

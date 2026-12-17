@@ -7,7 +7,7 @@
 // To allow a word in one specific place (a quotation, a product name), put
 // `<!-- style-ok -->` at the end of that line.
 
-export const ENFORCE_STYLE = false;
+export const ENFORCE_STYLE = true;
 
 export const STYLE_RULES = [
   // Claims the site never makes (see CONTRIBUTING, editorial rule 2).
