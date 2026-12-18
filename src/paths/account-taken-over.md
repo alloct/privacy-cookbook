@@ -26,10 +26,10 @@ before changing passwords on it, or use a different device.
    email, recovery phone, forwarding rules and connected apps for anything
    the attacker added. [If it worked on you](/opsec/social-engineering/#if-it-worked-on-you)
    covers who to warn.
-2. **Find where else that password was used.**
-   [Checking for exposure](/accounts/passwords/#checking-for-exposure)
-   shows how to see which breaches include your address. Change the
-   password everywhere it was reused.
+2. **[Check What's Been Exposed](/accounts/check-exposure/)** (recipe).
+   See which breaches include your address and passwords, so you know
+   where else the attacker can get in. Change the password everywhere it
+   was reused.
 3. **[Multi-Factor Authentication](/accounts/multi-factor-authentication/)**
    (recipe). Turn it on for this account and for your email today.
 4. **[Account Recovery](/accounts/account-recovery/)** (recipe). If the

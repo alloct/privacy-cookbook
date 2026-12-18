@@ -96,6 +96,7 @@ protects you. The master passphrase is the one place where effort is mandatory.
 - Your master passphrase is five or more random words and exists on paper
   until you have it memorized.
 - The manager's breach or reuse report shows no reused passwords on your
-  email, banking, or payment accounts.
+  email, banking, or payment accounts. For breaches beyond what the
+  manager knows about, see [Check What's Been Exposed](/accounts/check-exposure/).
 - The recovery kit is printed and stored with your important documents.
 

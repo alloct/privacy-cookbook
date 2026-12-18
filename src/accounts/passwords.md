@@ -65,6 +65,8 @@ and can tell you which of your email addresses appear in known breaches. Most
 password managers can also check stored passwords against breach corpora
 locally or via privacy-preserving hashed lookups. If a password appears in a
 breach, change it on that site and anywhere it was reused, then stop reusing.
+[Check What's Been Exposed](/accounts/check-exposure/) walks through the
+full check, including alerts for future breaches.
 
 ## Security questions are passwords too
 

@@ -31,7 +31,8 @@
       { "title": "Password Managers", "url": "/accounts/password-managers/" },
       { "title": "Multi-Factor Authentication", "url": "/accounts/multi-factor-authentication/" },
       { "title": "Passkeys", "url": "/accounts/passkeys/" },
-      { "title": "Account Recovery", "url": "/accounts/account-recovery/" }
+      { "title": "Account Recovery", "url": "/accounts/account-recovery/" },
+      { "title": "Check What's Been Exposed", "url": "/accounts/check-exposure/" }
     ]
   },
   {

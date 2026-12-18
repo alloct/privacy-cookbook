@@ -26,7 +26,8 @@ The whole path takes a weekend, spread over a few sittings.
    reading that tells you which of the later steps matter most for you.
 2. **[Password Managers](/accounts/password-managers/)** (recipe). Unique
    passwords prevent most account takeovers, and a manager is the only
-   practical way to have them.
+   practical way to have them. Then [check what's been exposed](/accounts/check-exposure/)
+   to see which old passwords to change first.
 3. **[Multi-Factor Authentication](/accounts/multi-factor-authentication/)**
    (recipe). Start with your email account. It resets everything else.
 4. **[Account Recovery](/accounts/account-recovery/)** (recipe). Make sure
