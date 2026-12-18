@@ -125,8 +125,7 @@ npm run new -- paths/new-job "I'm Starting a New Job"
 ## Adding a tool recommendation
 
 This section stays small on purpose. It covers the categories the recipes
-depend on; for everything else the site sends readers to Privacy Guides.
-Open an issue before proposing a new category.
+depend on. Open an issue before proposing a new category.
 
 
 Recommendation pages live in `src/recommendations/` and follow

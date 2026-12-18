@@ -70,7 +70,7 @@ mobile you need a separate app from the KeePass ecosystem.
 
 **Licensing:** GPLv2/GPLv3, community-maintained, no company behind it.
 
-[^kpxc]: Zaur Molotnikov, [KeePassXC security review](https://keepassxc.org/assets/pdf/KeePassXC-Review-V1-Molotnikov.pdf) (independent audit, published April 2023). In November 2025 KeePassXC also received a security visa from ANSSI, France's national cybersecurity agency, as [reported by Privacy Guides](https://www.privacyguides.org/news/2025/11/25/keepassxc-awarded-anssi-security-visa/).
+[^kpxc]: Zaur Molotnikov, [KeePassXC security review](https://keepassxc.org/assets/pdf/KeePassXC-Review-V1-Molotnikov.pdf) (independent audit, published April 2023). In November 2025 KeePassXC also received a security visa from ANSSI, France's national cybersecurity agency, for version 2.7.9 ([certificate ANSSI-CSPN-2025/16](https://cyber.gouv.fr/sites/default/files/document_type/Certificat-ANSSI-CSPN-2025-16fr.pdf), in French).
 
 ## 1Password: paid, polished
 

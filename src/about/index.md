@@ -1,12 +1,12 @@
 ---
 title: About
-description: What The Privacy Cookbook covers that other guides don't, how it's funded (it isn't), and when to use Privacy Guides instead.
+description: What The Privacy Cookbook covers that other guides don't, how it's funded (it isn't), and how to contribute.
 status: published
 last_reviewed: 2026-12-18
 ---
 
 The Privacy Cookbook is an open-source field guide to digital privacy and
-operational security. It covers the ground other privacy guides mostly
+operational security. It covers the ground other privacy sites mostly
 leave out:
 
 - **[Darwin Awards](/darwin-awards/):** sourced case studies of real OPSEC
@@ -35,21 +35,6 @@ done. [Paths](/paths/) put those recipes in order for common situations.
   perfect one you abandon.
 - **No revenue.** No ads, no affiliate links, no sponsorships, no paid
   placements. Nothing here is for sale.
-
-## Relationship to Privacy Guides
-
-This project is openly inspired by
-[Privacy Guides](https://www.privacyguides.org/): criteria-driven
-recommendations, threat-model thinking, community maintenance. It is
-**independent and unaffiliated**, with separate people, separate code, and
-separate editorial decisions.
-
-We don't try to match its tool catalog. Privacy Guides reviews far more
-tools than this site will, with a larger community checking the work, so
-for a VPN, an email provider, or anything else we don't cover, go there.
-The cookbook's own [recommendations](/recommendations/) stay limited to the
-few categories the recipes depend on. If you want a second opinion on
-anything here, Privacy Guides is a good place to get one.
 
 ## Contributing
 
