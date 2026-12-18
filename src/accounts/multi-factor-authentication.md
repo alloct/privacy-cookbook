@@ -5,12 +5,45 @@ tags:
   - authentication
   - mfa
 status: published
+type: recipe
+time: 1 hour for your most important accounts
+difficulty: easy
+threat: Someone who has your password, from a breach or a phishing page, signing in as you.
+needs: Your phone with an authenticator app, or a hardware security key. Two keys if you use keys.
 last_reviewed: 2026-08-24
 ---
 
 Multi-factor authentication (MFA) requires something beyond the password, typically something you have. It turns "attacker knows your password" from
 game over into a non-event. But MFA methods differ enormously in what they
 stop, and the weakest common method can be actively dangerous to rely on.
+
+## Steps
+
+1. **Pick the strongest method each account offers,** using
+   [the ranking below](#the-methods-ranked): a hardware key or passkey
+   first, an authenticator app second, SMS only when nothing else is
+   available.
+2. **Turn it on for your email account first.** Email resets everything
+   else.
+3. **Then work down the list:** password manager, banking and payment
+   services, cloud storage, and social accounts with your name on them.
+4. **Save the backup codes for each account as you go,** in your password
+   manager or on paper (see [Backup codes](#backup-codes)).
+5. **If you use hardware keys, register the second key** on every account
+   where you registered the first.
+6. **Remove your phone number as a second factor** on any account where a
+   stronger method is now on.
+
+## Done when
+
+- Signing in to your email in a private window asks for a second factor
+  after the password.
+- Each account on the list in step 3 shows two-step verification on in its
+  security settings.
+- You know where the backup codes for each of those accounts are, and you
+  can reach them without your phone.
+- No account on the list uses SMS as its only second factor unless it offers
+  nothing stronger.
 
 ## The methods, ranked
 

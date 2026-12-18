@@ -91,13 +91,29 @@ function h2s(body) {
   }));
 }
 
-function checkStructure(rel, type, body) {
+function checkStructure(rel, type, body, data = {}) {
   const def = CONTENT_TYPES[type];
   if (!def) {
     errors.push(`${rel}: unknown type "${type}" (expected one of: ${Object.keys(CONTENT_TYPES).join(", ")})`);
     return;
   }
+  for (const [field, spec] of Object.entries(def.fields || {})) {
+    const value = data[field];
+    if (value === undefined || value === null || String(value).trim() === "") {
+      errors.push(`${rel}: ${type} pages need "${field}" in the frontmatter (${spec.description}); see ${def.template}`);
+    } else if (spec.values && !spec.values.includes(String(value))) {
+      errors.push(`${rel}: "${field}" is "${value}" (expected one of: ${spec.values.join(", ")})`);
+    }
+  }
   const headings = h2s(body);
+  for (const want of def.lists || []) {
+    const at = headings.findIndex((h) => h.title.toLowerCase() === want.toLowerCase());
+    if (at === -1) continue; // reported below as a missing heading
+    const section = proseOnly(body).slice(headings[at].index, headings[at + 1]?.index ?? body.length);
+    if (!/^\s*([-*+]|\d+\.) +\S/m.test(section)) {
+      errors.push(`${rel}: the "## ${headings[at].title}" section needs a list; see ${def.template}`);
+    }
+  }
   let from = 0;
   for (const want of def.requiredHeadings || []) {
     const at = headings.findIndex((h, i) => i >= from && h.title.toLowerCase() === want.toLowerCase());
@@ -141,9 +157,9 @@ for (const file of walk(CONTENT_ROOT)) {
   const url = "/" + rel.replace(/^src\//, "").replace(/(index)?\.md$/, "").replace(/([^/])$/, "$1/");
   pageUrls.add(data.permalink || url);
 
-  checkStructure(rel, typeOf(rel, data), body);
+  checkStructure(rel, typeOf(rel, data), body, data);
   checkStyle(rel, body, bodyStartLine);
-  checkStyle(rel, `${data.title ?? ""} ${data.description ?? ""}`, 1, " (title or description)");
+  checkStyle(rel, `${data.title ?? ""} ${data.description ?? ""} ${data.threat ?? ""}`, 1, " (frontmatter text)");
 
   if (!data.title) errors.push(`${rel}: missing "title"`);
   if (!data.description) {

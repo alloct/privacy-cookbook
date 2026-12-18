@@ -25,6 +25,15 @@ layout: layouts/base.njk
     </div>
   </header>
 
+  {% if type == "recipe" %}
+  <dl class="recipe-card" data-pagefind-ignore>
+    <div class="recipe-card__item"><dt>Time</dt><dd>{{ time }}</dd></div>
+    <div class="recipe-card__item"><dt>Difficulty</dt><dd>{{ difficulty | capitalize }}</dd></div>
+    <div class="recipe-card__item recipe-card__item--wide"><dt>Protects against</dt><dd>{{ threat }}</dd></div>
+    {% if needs %}<div class="recipe-card__item recipe-card__item--wide"><dt>You need</dt><dd>{{ needs }}</dd></div>{% endif %}
+  </dl>
+  {% endif %}
+
   {% set headings = content | toc %}
   {% if headings.length > 1 %}
   <details class="toc" data-pagefind-ignore>

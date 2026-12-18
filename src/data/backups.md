@@ -5,6 +5,11 @@ tags:
   - backups
   - encryption
 status: published
+type: recipe
+time: 2 hours to set up, then 15 minutes twice a year
+difficulty: medium
+threat: Losing your files to ransomware, theft, seizure, or a dead drive.
+needs: An external drive, plus an encrypted cloud backup service or a second drive kept somewhere else.
 last_reviewed: 2026-08-24
 ---
 
@@ -13,6 +18,35 @@ security controls: they turn ransomware, theft, seizure, and hardware
 death from catastrophes into inconveniences. An attacker who can destroy or
 withhold your only copy of something has power over you. An attacker who
 can't, doesn't.
+
+## Steps
+
+1. **Decide what to back up.** Documents and photos, plus the recovery
+   material listed in [What to include](#what-to-include).
+2. **Set up an automatic local backup with version history:** Time Machine
+   on macOS, File History on Windows, `restic` or `borg` on Linux, to an
+   external drive or a NAS.
+3. **Encrypt the local backup drive** (encrypted APFS, BitLocker, LUKS).
+4. **Set up an automatic off-site backup** that encrypts on your device
+   before upload, or rotate a second encrypted drive to another building.
+5. **Make one copy that ransomware can't reach:** a drive you disconnect
+   between backups, or a target that accepts new snapshots but refuses
+   deletes (see [Ransomware changes the design](#ransomware-changes-the-design)).
+6. **Write the backup passphrases on paper** and store them with your
+   important documents, and also save them in your password manager.
+7. **Decide on phone backups on purpose** (see [Phones](#phones)).
+8. **Test a restore** from each tier on a different machine.
+
+## Done when
+
+- You have three copies of what matters, on two kinds of storage, with one
+  copy in another building or with an encrypted cloud service.
+- Both backups ran in the last week without you starting them.
+- Every backup is encrypted, and the passphrase is on paper away from the
+  computer.
+- At least one copy can't be deleted from your logged-in computer.
+- You restored three files, including one older version, without using the
+  original machine.
 
 ## The 3-2-1 baseline
 

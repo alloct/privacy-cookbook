@@ -19,6 +19,9 @@ layout: layouts/base.njk
       <li class="page-list__item">
         <a href="{{ item.url }}">
           <span class="page-list__title">{{ item.title }}</span>
+          {% if itemPage and itemPage.data.type == "recipe" %}
+          <span class="page-list__recipe">Recipe · {{ itemPage.data.time }} · {{ itemPage.data.difficulty | capitalize }}</span>
+          {% endif %}
           {% if itemPage and itemPage.data.description %}
           <span class="page-list__desc">{{ itemPage.data.description }}</span>
           {% endif %}

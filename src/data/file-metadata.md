@@ -5,6 +5,10 @@ tags:
   - metadata
   - files
 status: published
+type: recipe
+time: 30 minutes to set up a tool, then a minute per file
+difficulty: easy
+threat: Photos and documents you share revealing where you were, who wrote them, or what you deleted.
 last_reviewed: 2026-08-24
 ---
 
@@ -18,6 +22,32 @@ This happens. John McAfee's location in Guatemala was exposed in
 him, and an Anonymous-affiliated hacker was identified after posting a photo
 whose EXIF data pointed to his girlfriend's house. That case has its own
 [Darwin Award entry](/darwin-awards/w0rmer-exif/).
+
+## Steps
+
+1. **Decide which files need it.** Anything going to an audience you don't
+   fully trust (see [When it matters](#when-it-matters)).
+2. **On your phone, turn off location in the share sheet** before sending a
+   photo, and don't send photos "as a file" to people who shouldn't learn
+   where they were taken.
+3. **On a computer, install a stripping tool:** [ExifTool](https://exiftool.org/)
+   or mat2, or use Windows' "Remove Properties and Personal Information."
+4. **Strip a copy, not the original,** before it leaves your machine.
+5. **For documents, remove comments and tracked changes** with the
+   application's inspector, and redact with a tool that deletes text
+   instead of covering it.
+6. **Check the copy** you are about to share (the checks are below).
+7. **Build it into any recurring workflow,** such as posting listings or
+   publishing documents, so it doesn't depend on memory.
+
+## Done when
+
+- `exiftool` on the copy shows no GPS fields, no author or owner name, and
+  no camera serial number.
+- A redacted PDF gives you nothing when you select and copy the blacked-out
+  area.
+- A screenshot you are about to post shows no usernames, tab titles,
+  notification previews or Wi-Fi names that you didn't mean to share.
 
 ## What lives in common formats
 

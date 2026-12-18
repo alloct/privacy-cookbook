@@ -13,3 +13,4 @@ and at what cost to your daily life?
 Read these four pages in order. They take about twenty minutes total and will
 save you from buying things you do not need and breaking workflows that were
 never at risk.
+Then pick the [path](/paths/) that matches your situation.

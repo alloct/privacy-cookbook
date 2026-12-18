@@ -10,6 +10,11 @@
 // requiredHeadings: level-2 headings that must appear, in this order.
 // Other headings may appear between them.
 //
+// fields: frontmatter keys the type needs. A field with a list of `values`
+// must be one of them.
+//
+// lists: level-2 sections that must contain a list (numbered or bulleted).
+//
 // entries: for types made of repeated blocks (one per tool), every level-2
 // heading after `afterHeading` and before any heading matching `endAt` is an
 // entry and must contain each of the bold labels listed in `requiredLabels`.
@@ -33,6 +38,24 @@ export const CONTENT_TYPES = {
       endAt: /^(not recommended|notable non-recommendations|the ones people already use|also considered)/i,
       requiredLabels: ["Who it's for", "Why", "Drawbacks", "Licensing"],
     },
+  },
+  recipe: {
+    template: "templates/recipe.md",
+    description: "A task with a finish line: time, difficulty, threat, steps, and a \"done when\" check.",
+    fields: {
+      time: { description: "how long it takes, e.g. \"30 minutes\"" },
+      difficulty: { description: "how hard it is", values: ["easy", "medium", "hard"] },
+      threat: { description: "what it protects against, in one sentence" },
+    },
+    requiredHeadings: ["Steps", "Done when"],
+    lists: ["Steps", "Done when"],
+  },
+  path: {
+    template: "templates/path.md",
+    description: "A starting path: an ordered reading list for one situation.",
+    directories: ["paths"],
+    requiredHeadings: ["Who this is for", "The path", "Skip for now"],
+    lists: ["The path"],
   },
   "case-study": {
     template: "templates/case-study.md",

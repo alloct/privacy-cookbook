@@ -6,6 +6,10 @@ tags:
   - tracking
   - hardening
 status: published
+type: recipe
+time: 1 hour, then 5 minutes every quarter
+difficulty: easy
+threat: Ad networks and trackers following you from site to site, and the browser vendor collecting usage data.
 last_reviewed: 2026-08-24
 ---
 
@@ -14,23 +18,39 @@ chosen extensions. More is not better: every extension is code with access to
 your browsing, and an unusual pile of them makes your browser more
 [fingerprintable](/browsing/fingerprinting/), not less.
 
-## The settings that matter (any browser)
+## Steps
 
-- **Turn off telemetry / "help improve" options.** Usually under Privacy
-  settings.
-- **Disable search and URL-bar suggestions from the network.** Otherwise
-  every keystroke in the address bar is sent to your search provider as you
-  type.
-- **Set the default search engine** to one that doesn't profile you. See
-  [Search Engines](/browsing/search-engines/).
-- **Block third-party cookies** if the browser doesn't already isolate them.
-  Firefox's Total Cookie Protection and Brave's defaults handle this.
-- **Turn off password saving** in the browser if you use a
-  [password manager](/accounts/password-managers/). One credential store
-  is enough.
-- **Review "enhanced" features** that phone home: shopping assistants,
-  sponsored new-tab tiles, cloud-sync of history. Off unless you need them.
-- **HTTPS-only mode.** Every mainstream browser has it now; it should be on.
+These work in any mainstream browser. Firefox users should also do the
+[Firefox specifics](#firefox-specifics) below.
+
+1. **Turn off telemetry and "help improve" options.** Usually under Privacy
+   settings.
+2. **Disable search and URL-bar suggestions from the network.** Otherwise
+   every keystroke in the address bar is sent to your search provider as you
+   type.
+3. **Set the default search engine** to one that doesn't profile you. See
+   [Search Engines](/browsing/search-engines/).
+4. **Block third-party cookies** if the browser doesn't already isolate them.
+   Firefox's Total Cookie Protection and Brave's defaults handle this.
+5. **Turn off password saving** in the browser if you use a
+   [password manager](/accounts/password-managers/). One credential store
+   is enough.
+6. **Turn off "enhanced" features** that phone home: shopping assistants,
+   sponsored new-tab tiles, cloud sync of history. Leave them off unless you
+   need them.
+7. **Turn on HTTPS-only mode.** Every mainstream browser has it now.
+8. **Install uBlock Origin**, and no other privacy extension. See
+   [The one extension](#the-one-extension) for which version.
+
+## Done when
+
+- Typing in the address bar shows only your history and bookmarks, with no
+  live search suggestions.
+- A search from the address bar opens the search engine you chose.
+- Visiting an `http://` address shows a warning or upgrades to `https://`.
+- The extensions page lists uBlock Origin (or uBlock Origin Lite) and
+  nothing you can't explain.
+- The privacy settings show telemetry and data collection off.
 
 ## Firefox specifics
 
@@ -81,6 +101,6 @@ uBlock adds attack surface without adding protection.
 
 ## Maintenance
 
-Hardening is a one-time hour plus a five-minute quarterly review: update the
+The quarterly review takes five minutes: update the
 browser, prune extensions you stopped needing, and re-check that an update
 didn't quietly re-enable telemetry or "personalization" features.

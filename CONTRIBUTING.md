@@ -28,7 +28,10 @@ Search does not work on the live-reload server. To try search, run
 - **Reviews of stale pages.** `npm run find-stale` lists pages due for
   re-verification.
 - **New articles.** Open an issue first for anything substantial so we can
-  agree on scope before you write.
+  agree on scope before you write. The sections nobody else covers (Darwin
+  Awards, Private AI, Flock Off, Bill Watch) are where new work helps most.
+- **Recipes.** Converting a how-to article into a recipe, or writing a new
+  one. See [Adding a recipe](#adding-a-recipe).
 - **Darwin Awards.** New entries need public sources: court records,
   official releases, established reporting. See
   [Adding a Darwin Awards entry](#adding-a-darwin-awards-entry).
@@ -78,7 +81,53 @@ last_reviewed: 2026-12-17
 ---
 ```
 
+## Adding a recipe
+
+A recipe is a guide with a finish line. Use it for any page where the
+reader does something and should know when they have finished: a settings
+pass, a migration, a setup. Explainers stay articles.
+
+```sh
+npm run new -- devices/smart-tv "Smart TV Settings" --type recipe
+```
+
+Recipes follow `templates/recipe.md`. The validator checks:
+
+1. The frontmatter has `type: recipe` (the generator adds it), `time`
+   ("30 minutes"), `difficulty` (`easy`, `medium` or `hard`), and `threat`
+   (one sentence on what it protects against). An optional `needs` lists
+   what the reader should have on hand. These show in a box at the top of
+   the page and on the section page.
+2. A `## Steps` section with a numbered list. One action per step, with the
+   explanation after the action.
+3. A `## Done when` section after the steps, with a list of checks the
+   reader can see for themselves ("the setting shows Off", "the restore
+   worked on another machine").
+
+Background, tradeoffs and alternatives go in other sections, before the
+steps or after the checks.
+
+Give the time and difficulty a first-timer will see. If a step needs a
+purchase or another person, say so in `needs`.
+
+## Adding a path
+
+Paths live in `src/paths/` and follow `templates/path.md`: who the path is
+for, an ordered list of existing pages under `## The path`, and a
+`## Skip for now` list of advice that does not help in that situation.
+Link to recipes where one exists. A path should not hold advice of its
+own that belongs on a topic page; add it to the topic page and link it.
+
+```sh
+npm run new -- paths/new-job "I'm Starting a New Job"
+```
+
 ## Adding a tool recommendation
+
+This section stays small on purpose. It covers the categories the recipes
+depend on; for everything else the site sends readers to Privacy Guides.
+Open an issue before proposing a new category.
+
 
 Recommendation pages live in `src/recommendations/` and follow
 `templates/recommendation.md`. The validator enforces the format:

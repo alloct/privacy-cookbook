@@ -6,6 +6,10 @@ tags:
   - authentication
   - tools
 status: published
+type: recipe
+time: 1 hour to set up, then a few weeks of saving logins as you use them
+difficulty: medium
+threat: Reused passwords letting one breached website unlock your other accounts, and phishing pages collecting what you type.
 last_reviewed: 2026-08-24
 ---
 
@@ -13,6 +17,8 @@ A password manager is an encrypted database of credentials unlocked by one
 strong master passphrase. It is the highest-value security tool available to
 a normal person, because it makes unique passwords effortless instead of impossible, and
 unique passwords are what prevent most account takeovers.
+
+If you already know you want one, go straight to the [steps](#steps).
 
 ## The trust question
 
@@ -64,7 +70,7 @@ browser's attack surface, historically weaker local protection, and lock you
 into one vendor's ecosystem. A dedicated manager is worth the small setup
 cost. See our [specific recommendations](/recommendations/password-managers/).
 
-## Doing the migration
+## Steps
 
 1. Install the manager and its browser extension.
 2. Choose a master passphrase: five to seven random diceware words (see
@@ -83,3 +89,13 @@ cost. See our [specific recommendations](/recommendations/password-managers/).
 If the vault is protected by a weak master passphrase, none of the above
 protects you. The master passphrase is the one place where effort is mandatory.
 :::
+
+## Done when
+
+- The browser extension offers to fill your login on the sites you use.
+- Your master passphrase is five or more random words and exists on paper
+  until you have it memorized.
+- The manager's breach or reuse report shows no reused passwords on your
+  email, banking, or payment accounts.
+- The recovery kit is printed and stored with your important documents.
+

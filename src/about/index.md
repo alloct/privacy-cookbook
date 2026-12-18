@@ -1,14 +1,27 @@
 ---
 title: About
-description: What The Privacy Cookbook is, who it's for, how it's funded (it isn't), and how it relates to Privacy Guides.
+description: What The Privacy Cookbook covers that other guides don't, how it's funded (it isn't), and when to use Privacy Guides instead.
 status: published
-last_reviewed: 2026-08-24
+last_reviewed: 2026-12-18
 ---
 
 The Privacy Cookbook is an open-source field guide to digital privacy and
-operational security: threat modeling, hardening guides, tool
-recommendations with their tradeoffs stated, and a
-[case-study collection](/darwin-awards/) of real OPSEC failures.
+operational security. It covers the ground other privacy guides mostly
+leave out:
+
+- **[Darwin Awards](/darwin-awards/):** sourced case studies of real OPSEC
+  failures, each with the mistake and the defensive lesson.
+- **[AI Chats as Evidence](/ai/ai-chats-as-evidence/)** and the rest of
+  **[Private AI](/ai/):** what happens to what you type into an AI
+  assistant, including the cases where it reached a courtroom.
+- **[Flock Off](/flock-off/):** licence plate readers, country by country,
+  and how to get the records of who searched them.
+- **[Bill Watch](/bills/):** surveillance legislation explained bill by
+  bill, with the practical response.
+
+The practical guides are written as **recipes**: each says how long it
+takes, how hard it is, what it protects against, and how you know you are
+done. [Paths](/paths/) put those recipes in order for common situations.
 
 ## Principles
 
@@ -25,12 +38,18 @@ recommendations with their tradeoffs stated, and a
 
 ## Relationship to Privacy Guides
 
-This project is openly inspired by the approach of
+This project is openly inspired by
 [Privacy Guides](https://www.privacyguides.org/): criteria-driven
 recommendations, threat-model thinking, community maintenance. It is
-**independent and unaffiliated**: separate people, separate code, separate
-editorial decisions. If you want a second opinion on anything here, Privacy
-Guides is a good place to get one.
+**independent and unaffiliated**, with separate people, separate code, and
+separate editorial decisions.
+
+We don't try to match its tool catalog. Privacy Guides reviews far more
+tools than this site will, with a larger community checking the work, so
+for a VPN, an email provider, or anything else we don't cover, go there.
+The cookbook's own [recommendations](/recommendations/) stay limited to the
+few categories the recipes depend on. If you want a second opinion on
+anything here, Privacy Guides is a good place to get one.
 
 ## Contributing
 

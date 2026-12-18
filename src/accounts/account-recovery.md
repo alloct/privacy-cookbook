@@ -5,6 +5,11 @@ tags:
   - authentication
   - recovery
 status: published
+type: recipe
+time: 1 to 2 hours
+difficulty: medium
+threat: An attacker taking over an account through "forgot password," a SIM swap, or a call to support, and you being locked out of your own accounts.
+needs: Paper, or another offline place to keep a recovery kit.
 last_reviewed: 2026-08-24
 ---
 
@@ -13,6 +18,32 @@ entrance is propped open. Recovery flows ("forgot password," security
 questions, SMS resets, support tickets) exist to let in people who *can't*
 prove who they are, which makes them the weakest point of any account by
 design. Your security is the security of your weakest enabled recovery path.
+
+## Steps
+
+1. **List the ways into each important account:** email, password manager,
+   banking, cloud storage. [Audit the paths that exist](#audit-the-paths-that-exist)
+   explains what to look for.
+2. **Remove your recovery phone number** wherever a better option exists,
+   and set a port-out PIN with your carrier.
+3. **Point every recovery email at your best-secured inbox,** and remove
+   addresses you no longer check.
+4. **Replace security answers** with random strings stored in your password
+   manager.
+5. **Build your recovery kit** on paper and store it somewhere physically
+   secure (see [Build your own recovery plan](#build-your-own-recovery-plan)).
+6. **Test it:** pretend your phone is gone and regain access to your email
+   using only the kit.
+
+## Done when
+
+- Every recovery path on your important accounts leads to something you
+  control today: no old numbers, no dead inboxes.
+- Your carrier account has a port-out or transfer PIN.
+- No security answer on those accounts is a true fact about you.
+- The kit holds your password manager's emergency kit, email backup codes,
+  and any recovery phrases, and you know where it is.
+- You got back into your email in the test using only the kit.
 
 ## Audit the paths that exist
 

@@ -1,0 +1,5 @@
+{
+  "section": "Paths",
+  "layout": "layouts/article.njk",
+  "sectionUrl": "/paths/"
+}

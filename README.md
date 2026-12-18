@@ -1,14 +1,18 @@
 # The Privacy Cookbook
 
-A practical field guide to digital privacy and operational security:
-threat modeling, hardening guides, criteria-driven tool recommendations,
-and a collection of real, sourced OPSEC failures
-(the [Darwin Awards](src/darwin-awards/)).
+A practical field guide to digital privacy and operational security. It
+focuses on what other privacy guides leave out: real, sourced OPSEC failures
+(the [Darwin Awards](src/darwin-awards/)), what happens to AI chats
+([Private AI](src/ai/)), licence plate readers ([Flock Off](src/flock-off/)),
+and surveillance legislation ([Bill Watch](src/bills/)). The practical
+guides are recipes with a time, a difficulty, a threat, steps, and a
+"done when" check, and [Paths](src/paths/) order them by situation.
 
 **Live site:** https://theprivacycookbook.com
 
 Inspired by the approach of [Privacy Guides](https://www.privacyguides.org/),
-but independent and unaffiliated.
+but independent and unaffiliated. For a full tool catalog, use Privacy
+Guides.
 
 ## What the site stands for
 

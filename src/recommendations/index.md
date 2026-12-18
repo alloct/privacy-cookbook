@@ -3,8 +3,14 @@ title: Recommendations
 description: Specific tools we recommend, with the criteria, tradeoffs, and reasoning stated in full, no affiliate links, no sponsorships.
 layout: layouts/section.njk
 status: published
-last_reviewed: 2026-08-24
+last_reviewed: 2026-12-18
 ---
+
+This section is deliberately small. It covers the categories the
+cookbook's recipes depend on: password managers, browsers, and messengers.
+For everything else (VPNs, email providers, operating systems, cloud
+storage), use [Privacy Guides](https://www.privacyguides.org/en/tools/),
+which reviews far more tools with a larger community checking the work.
 
 Recommendation pages name specific products. That obligates us to some
 rules, stated here once:

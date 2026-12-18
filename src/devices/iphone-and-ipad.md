@@ -6,6 +6,10 @@ tags:
   - mobile
   - devices
 status: published
+type: recipe
+time: 20 minutes
+difficulty: easy
+threat: Apps, advertisers and anyone who picks up your phone learning more than they need to.
 last_reviewed: 2026-08-24
 ---
 
@@ -15,7 +19,7 @@ Transparency, on-device processing, and per-app privacy labels. That is a
 head start, not a finish line: iCloud custody, Apple's own data collection,
 and lock-screen leaks all remain your decisions to make.
 
-## The settings pass (20 minutes)
+## Steps
 
 1. **Settings > Privacy & Security > Tracking:** "Allow Apps to Request to
    Track" off. Apps stop asking; the cross-app advertising identifier stays
@@ -39,6 +43,19 @@ and lock-screen leaks all remain your decisions to make.
    way set a non-profiling [search engine](/browsing/search-engines/) and
    confirm "Prevent Cross-Site Tracking" is on.
 7. **Mail > Privacy Protection on.** Blocks read-receipt tracking pixels.
+
+## Done when
+
+- Settings > Privacy & Security > Tracking shows "Allow Apps to Request to
+  Track" off.
+- Every app under Location Services shows "Never," "Ask Next Time" or
+  "While Using," and the ones that only need a city have Precise Location
+  off.
+- Analytics sharing and Personalized Ads both show off.
+- Changing the passcode would ask for more than four digits.
+- A message notification on the locked phone shows the app name and no
+  text.
+- Mail > Privacy Protection shows Protect Mail Activity on.
 
 ## iCloud is the main decision
 

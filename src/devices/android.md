@@ -6,6 +6,11 @@ tags:
   - mobile
   - devices
 status: published
+type: recipe
+time: 30 minutes
+difficulty: easy
+threat: Apps, advertisers and Google collecting more about you than the phone needs to work.
+needs: The phone, unlocked, and the password for your Google account.
 last_reviewed: 2026-08-24
 ---
 
@@ -13,9 +18,10 @@ Android's privacy story is really two stories: the operating system, which
 has developed strong isolation and permission controls, and the Google
 services layered onto it, which are a comprehensive data-collection platform.
 Most "Android privacy" work is about narrowing the second while keeping the
-first.
+first. The steps below use the menu names on stock Android (Pixel);
+manufacturers rename some of them (see [Vendor skins](#vendor-skins)).
 
-## The settings pass (30 minutes, stock Android)
+## Steps
 
 1. **Settings > Security & privacy > Permission manager.** Audit Location,
    Camera, Microphone, and Contacts. Revoke anything without an obvious
@@ -38,6 +44,21 @@ first.
 7. **Updates:** take them immediately, and treat the device's end-of-support
    date as a real deadline. An unpatched phone accumulates publicly known,
    actively exploited holes.
+
+## Done when
+
+- Permission manager shows no app with "Allow all the time" for location
+  that you can't name a reason for.
+- Settings > Privacy > Ads offers to get a new advertising ID instead of
+  deleting one, which means it is gone.
+- Web & App Activity, Timeline and YouTube History in your Google account
+  each show off, or an auto-delete period.
+- Private DNS shows the provider hostname you chose.
+- A notification from a messaging app on the locked phone shows the app
+  name and no message text.
+- Special app access lists nothing under accessibility or device admin
+  that you didn't install on purpose.
+- Settings > System > Software updates says the phone is up to date.
 
 ## App hygiene
 

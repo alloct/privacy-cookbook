@@ -6,6 +6,10 @@ tags:
   - settings
   - hardening
 status: published
+type: recipe
+time: 15 minutes per service
+difficulty: easy
+threat: AI providers training on, reviewing, or keeping your conversations longer than you need them to.
 last_reviewed: 2026-12-17
 ---
 
@@ -22,9 +26,10 @@ provider's own help page, linked. Where the provider's page was out of date
 or we couldn't confirm the current path, the entry says so.
 :::
 
-## The universal checklist
+## Steps
 
-Whatever service you use:
+Whatever service you use, do these. The sections after the checks give the
+menu paths for each provider.
 
 1. **Turn off training.** Every major consumer service has a toggle, and on
    most it's on by default.
@@ -46,6 +51,17 @@ Whatever service you use:
    Gemini in Workspace) are generally excluded from training by contract,
    and ChatGPT Enterprise was excluded from the 2025 preservation
    order.[^oai-nyt] Check your organization's agreement, not the marketing.
+
+## Done when
+
+- The training setting shows off on every AI service you use, on each
+  account you use it with.
+- You have read the assistant's saved memory and removed what you don't
+  want kept, or memory shows off.
+- The list of shared links holds only links you still need.
+- History is set to auto-delete, or you have deleted the old chats you
+  don't need.
+- Work questions go through a work account, or not at all.
 
 ## ChatGPT (OpenAI)
 
