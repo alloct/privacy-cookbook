@@ -1,101 +1,107 @@
 ---
 layout: layouts/base.njk
-description: A practical field guide to digital privacy and operational security. Real OPSEC failures, AI chats in court, licence plate cameras, and step-by-step recipes with a finish line.
+description: A practical field guide to digital privacy and security. Start with three short recipes that cover most of the risk, then follow the path that fits your situation.
 eleventyExcludeFromCollections: true
 ---
+{% set firstSteps = [
+  { url: "/accounts/password-managers/", title: "Set up a password manager", why: "Unique passwords stop one breached website from unlocking your other accounts." },
+  { url: "/accounts/multi-factor-authentication/", title: "Turn on two-step login for your email", why: "Your email resets every other account, so it gets protected first." },
+  { url: "/devices/iphone-and-ipad/", altUrl: "/devices/android/", title: "Go through your phone's privacy settings", why: "Twenty to thirty minutes to cut what apps and advertisers collect.", label: "iPhone", altLabel: "Android" }
+] %}
 <div class="home">
   <div class="home__intro">
     <div class="home__intro-text">
       <h1>The Privacy Cookbook</h1>
       <p class="home__tagline">{{ site.tagline }}</p>
       <p>
-        Recipes, not sermons. Every recipe here says how long it takes, what
-        it protects against, and how you know you are done. The rest of the
-        site covers what other privacy sites leave out: how real people got
-        caught, how AI chats end up in court, and who is reading your licence
-        plate. No ads, no analytics, no affiliate links.
+        You don't need to understand encryption or buy anything to start.
+        Most people get most of the protection from the three recipes below.
+        Each one says how long it takes and ends with a check, so you know
+        when you are done.
       </p>
       <div class="home__actions">
-        <a class="button button--primary" href="/paths/">Find your path</a>
-        <a class="button button--secondary" href="/start-here/">Start here</a>
+        <a class="button button--primary" href="#first-steps">Start with step 1</a>
+        <a class="button button--secondary" href="/paths/">Pick your situation</a>
       </div>
     </div>
     <img class="home__mark" src="/assets/img/pigeon.png" alt="The Privacy Cookbook mark: a pigeon with a surveillance camera for a head" width="130" height="140">
   </div>
 
-  <h2>Only in the cookbook</h2>
-  <ul class="home__sections home__sections--featured">
-    <li>
-      <a href="/ai/ai-chats-as-evidence/">
-        <span class="home__section-title">AI Chats as Evidence</span>
-        <span class="home__section-desc">Real cases where prompts and AI conversations reached investigators and courts, and what that means for what you type.</span>
-      </a>
+  <h2 id="first-steps">Your first afternoon</h2>
+  <ol class="home__steps">
+    {% for step in firstSteps %}
+    {% set stepPage = collections.all | pageByUrl(step.url) %}
+    {% set altPage = collections.all | pageByUrl(step.altUrl) if step.altUrl else null %}
+    <li class="home__step">
+      <span class="home__step-number" aria-hidden="true">{{ loop.index }}</span>
+      <div>
+        {% if step.altUrl %}
+        <span class="home__step-title">{{ step.title }}</span>
+        {% else %}
+        <a class="home__step-title" href="{{ step.url }}">{{ step.title }}</a>
+        {% endif %}
+        <span class="home__step-desc">{{ step.why }}</span>
+        {% if step.altUrl %}
+        <span class="home__step-meta">
+          <a href="{{ step.url }}">{{ step.label }}</a> ({{ stepPage.data.time }}) ·
+          <a href="{{ step.altUrl }}">{{ step.altLabel }}</a> ({{ altPage.data.time }})
+        </span>
+        {% elif stepPage %}
+        <span class="home__step-meta">{{ stepPage.data.time }} · {{ stepPage.data.difficulty | capitalize }}</span>
+        {% endif %}
+      </div>
     </li>
-    <li>
-      <a href="/darwin-awards/">
-        <span class="home__section-title">Darwin Awards</span>
-        <span class="home__section-desc">Sourced OPSEC failures that unmasked people with everything to lose, each with the mistake and the defensive lesson.</span>
-      </a>
-    </li>
-    <li>
-      <a href="/flock-off/">
-        <span class="home__section-title">Flock Off</span>
-        <span class="home__section-desc">Finding licence plate readers, getting the records of who searched them, and holding the agencies that run them accountable.</span>
-      </a>
-    </li>
-    <li>
-      <a href="/ai/">
-        <span class="home__section-title">Private AI</span>
-        <span class="home__section-desc">What AI chat services do with what you type, the settings that change it, and the private and self-hosted alternatives.</span>
-      </a>
-    </li>
-    <li>
-      <a href="/bills/">
-        <span class="home__section-title">Bill Watch</span>
-        <span class="home__section-desc">Surveillance and privacy laws explained bill by bill: what each allows, where it stands, and what to do about it.</span>
-      </a>
-    </li>
-  </ul>
+    {% endfor %}
+  </ol>
+  <p>
+    Done all three? <a href="/paths/starting-from-zero/">I'm Starting From Zero</a>
+    continues with recovery, browser and backup recipes. If you want to know
+    why any of this matters first, read
+    <a href="/start-here/threat-modeling/">Threat Modeling</a>. It takes ten
+    minutes.
+  </p>
 
-  <h2>Start from your situation</h2>
+  <h2>Something specific going on?</h2>
   {% for section in nav %}
     {% if section.url == "/paths/" %}
-    <ul class="home__sections">
+    <ul class="home__paths">
       {% for item in section.items %}
-      {% set itemPage = collections.all | pageByUrl(item.url) %}
-      <li>
-        <a href="{{ item.url }}">
-          <span class="home__section-title">{{ item.title }}</span>
-          {% if itemPage and itemPage.data.description %}
-          <span class="home__section-desc">{{ itemPage.data.description }}</span>
-          {% endif %}
-        </a>
-      </li>
+      <li><a href="{{ item.url }}">{{ item.title }}</a></li>
       {% endfor %}
     </ul>
     {% endif %}
   {% endfor %}
 
-  <h2>Browse the cookbook</h2>
-  <ul class="home__sections">
-    {% for section in nav %}
-    {% set sectionPage = collections.all | pageByUrl(section.url) %}
+  <h2>When you want to go further</h2>
+  <ul class="home__sections home__sections--featured">
     <li>
-      <a href="{{ section.url }}">
-        <span class="home__section-title">{{ section.title }}</span>
-        {% if sectionPage and sectionPage.data.description %}
-        <span class="home__section-desc">{{ sectionPage.data.description }}</span>
-        {% endif %}
+      <a href="/ai/">
+        <span class="home__section-title">Private AI</span>
+        <span class="home__section-desc">What happens to what you type into ChatGPT and similar assistants, including the cases where chats reached a courtroom.</span>
       </a>
     </li>
-    {% endfor %}
+    <li>
+      <a href="/darwin-awards/">
+        <span class="home__section-title">Darwin Awards</span>
+        <span class="home__section-desc">How real people with everything to lose got caught, and the lesson each mistake teaches.</span>
+      </a>
+    </li>
+    <li>
+      <a href="/flock-off/">
+        <span class="home__section-title">Flock Off</span>
+        <span class="home__section-desc">Licence plate cameras: where they are, who searches them, and how to get the records.</span>
+      </a>
+    </li>
+    <li>
+      <a href="/bills/">
+        <span class="home__section-title">Bill Watch</span>
+        <span class="home__section-desc">Surveillance laws explained bill by bill, with what to do about each one.</span>
+      </a>
+    </li>
   </ul>
-
-  <h2>What this site is not</h2>
   <p>
-    This is not a product catalog and not a promise of anonymity. No tool makes
-    you anonymous; some tools reduce specific exposures under specific
-    conditions, and every recommendation here says which. Where we are unsure,
-    we say so.
+    Everything else is in the menu, by topic. No ads, no analytics, no
+    affiliate links, and no promises of anonymity: every page says what it
+    protects against and what it doesn't.
   </p>
 </div>
