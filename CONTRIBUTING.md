@@ -29,7 +29,7 @@ Search does not work on the live-reload server. To try search, run
   re-verification.
 - **New articles.** Open an issue first for anything substantial so we can
   agree on scope before you write. The sections nobody else covers (Darwin
-  Awards, Private AI, Flock Off, Bill Watch) are where new work helps most.
+  Awards, Private AI, Flock Off, Privacy News) are where new work helps most.
 - **Recipes.** Converting a how-to article into a recipe, or writing a new
   one. See [Adding a recipe](#adding-a-recipe).
 - **Darwin Awards.** New entries need public sources: court records,
@@ -161,6 +161,27 @@ attribution comes only from a security vendor and nobody has been charged,
 add a warning callout saying it is vendor research, not a court record,
 and do not repeat the person's published real name or personal details.
 
+## Adding a Privacy News entry
+
+```sh
+npm run new -- news/canada-c-22-lawful-access "Canada: Bill C-22, the Lawful Access Act"
+```
+
+Entries cover laws, court rulings, enforcement actions, breaches, policy
+changes and research reports. Set `kind` to one of `law`, `ruling`,
+`enforcement`, `breach`, `policy` or `report`, and `date` to the date of
+the event itself (royal assent, the judgment, the disclosure), not the
+date you wrote the entry. The generator puts new entries at the top of the
+menu, and the entry appears in the Atom feed at `/news/feed.xml`
+automatically.
+
+Follow `templates/news.md`: a status box, then "The short version", "What
+this changes for you", "What to do" and "Sources", which the validator
+checks. Cite the primary source (the bill text, the judgment, the
+regulator's decision, the company's own notice) wherever one exists. When
+a story moves, update the status box and `last_reviewed` rather than
+writing a second entry.
+
 ## Adding a section
 
 ```sh
@@ -170,6 +191,11 @@ npm run new -- section laws "Privacy Laws"
 This creates `src/laws/` with its data file and index page and adds the
 section to the end of the menu. Move it in `nav.json` if it belongs
 elsewhere. The section page lists its pages automatically.
+
+## Moving or renaming a page
+
+Add the old and new URLs to `src/_data/redirects.json` so existing links
+keep working. The build writes a small redirect page at each old URL.
 
 ## Adding a page type
 

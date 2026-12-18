@@ -16,8 +16,9 @@ leave out:
   assistant, including the cases where it reached a courtroom.
 - **[Flock Off](/flock-off/):** licence plate readers, country by country,
   and how to get the records of who searched them.
-- **[Bill Watch](/bills/):** surveillance legislation explained bill by
-  bill, with the practical response.
+- **[Privacy News](/news/):** new laws, court rulings, breaches and policy
+  changes, each with the practical response. Also available as an
+  [Atom feed](/news/feed.xml).
 
 The practical guides are written as **recipes**: each says how long it
 takes, how hard it is, what it protects against, and how you know you are

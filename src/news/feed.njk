@@ -1,0 +1,25 @@
+---
+permalink: /news/feed.xml
+layout: false
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ site.name }}: Privacy News</title>
+  <subtitle>Privacy and surveillance news, with what each change means and what to do about it.</subtitle>
+  <link href="{{ site.url }}/news/feed.xml" rel="self"/>
+  <link href="{{ site.url }}/news/"/>
+  <id>{{ site.url }}/news/</id>
+  <updated>{% if collections.news.length %}{{ collections.news[0].data.last_reviewed | isoDate }}T00:00:00Z{% endif %}</updated>
+  {%- for entry in collections.news %}
+  <entry>
+    <title>{{ entry.data.title }}</title>
+    <link href="{{ site.url }}{{ entry.url }}"/>
+    <id>{{ site.url }}{{ entry.url }}</id>
+    <published>{{ entry.date | isoDate }}T00:00:00Z</published>
+    <updated>{{ entry.data.last_reviewed | isoDate }}T00:00:00Z</updated>
+    <category term="{{ entry.data.kind }}"/>
+    <summary>{{ entry.data.description }}</summary>
+  </entry>
+  {%- endfor %}
+</feed>

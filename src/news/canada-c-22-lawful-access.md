@@ -1,6 +1,8 @@
 ---
 title: "Canada: Bill C-22, the Lawful Access Act"
 description: Canada's lawful access law passed in December 2026. It lets police confirm which services you use without a warrant, allows metadata retention on everyone for up to six months, and lets the government order providers in secret to build surveillance capabilities.
+date: 2026-12-16
+kind: law
 tags:
   - canada
   - lawful-access

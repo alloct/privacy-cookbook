@@ -140,10 +140,10 @@
     ]
   },
   {
-    "title": "Bill Watch",
-    "url": "/bills/",
+    "title": "Privacy News",
+    "url": "/news/",
     "items": [
-      { "title": "Canada: Bill C-22, Lawful Access Act", "url": "/bills/canada-c-22-lawful-access/" }
+      { "title": "Canada: Bill C-22, Lawful Access Act", "url": "/news/canada-c-22-lawful-access/" }
     ]
   }
 ]

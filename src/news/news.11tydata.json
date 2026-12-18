@@ -1,0 +1,5 @@
+{
+  "section": "Privacy News",
+  "layout": "layouts/article.njk",
+  "sectionUrl": "/news/"
+}

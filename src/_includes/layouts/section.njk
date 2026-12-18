@@ -22,6 +22,9 @@ layout: layouts/base.njk
           {% if itemPage and itemPage.data.type == "recipe" %}
           <span class="page-list__recipe">Recipe · {{ itemPage.data.time }} · {{ itemPage.data.difficulty | capitalize }}</span>
           {% endif %}
+          {% if itemPage and itemPage.data.kind %}
+          <span class="page-list__desc">{{ itemPage.data.kind | capitalize }} · {{ itemPage.date | humanDate }}</span>
+          {% endif %}
           {% if itemPage and itemPage.data.description %}
           <span class="page-list__desc">{{ itemPage.data.description }}</span>
           {% endif %}

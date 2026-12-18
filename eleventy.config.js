@@ -69,6 +69,14 @@ export default function (eleventyConfig) {
     return headings;
   });
 
+  // Privacy News entries, newest first, for the section page and the feed.
+  eleventyConfig.addCollection("news", (api) =>
+    api
+      .getFilteredByGlob("src/news/*.md")
+      .filter((p) => !p.inputPath.endsWith("/index.md"))
+      .sort((a, b) => b.date - a.date)
+  );
+
   eleventyConfig.addFilter("pageByUrl", (all, url) =>
     all.find((p) => p.url === url)
   );

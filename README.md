@@ -4,7 +4,7 @@ A practical field guide to digital privacy and operational security. It
 focuses on what other privacy sites leave out: real, sourced OPSEC failures
 (the [Darwin Awards](src/darwin-awards/)), what happens to AI chats
 ([Private AI](src/ai/)), licence plate readers ([Flock Off](src/flock-off/)),
-and surveillance legislation ([Bill Watch](src/bills/)). The practical
+and privacy news with the practical response ([Privacy News](src/news/)). The practical
 guides are recipes with a time, a difficulty, a threat, steps, and a
 "done when" check, and [Paths](src/paths/) order them by situation.
 

@@ -87,7 +87,9 @@ if (explicitType && explicitType !== typeOf(file.replaceAll("\\", "/"), {})) {
 create(file, text);
 
 const navTitle = type === "recommendation" ? title.replace(/^Recommendations:\s*/, "") : title;
-navSection.items.push({ title: navTitle, url: `/${section}/${slug}/` });
+const entry = { title: navTitle, url: `/${section}/${slug}/` };
+if (def.newestFirst) navSection.items.unshift(entry);
+else navSection.items.push(entry);
 writeNav(nav);
 console.log(`added "${navTitle}" to the ${navSection.title} menu in src/_data/nav.json`);
 console.log(`\nNext: write the page, run "npm run serve" to preview, then "npm test".`);

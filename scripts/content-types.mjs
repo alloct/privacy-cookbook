@@ -57,6 +57,21 @@ export const CONTENT_TYPES = {
     requiredHeadings: ["Who this is for", "The path", "Skip for now"],
     lists: ["The path"],
   },
+  news: {
+    template: "templates/news.md",
+    description: "A Privacy News entry: a law, ruling, breach or policy change, and what to do about it.",
+    directories: ["news"],
+    newestFirst: true,
+    fields: {
+      date: { description: "the date of the event itself, e.g. royal assent or a ruling, as YYYY-MM-DD" },
+      kind: {
+        description: "what sort of news it is",
+        values: ["law", "ruling", "enforcement", "breach", "policy", "report"],
+      },
+    },
+    requiredHeadings: ["The short version", "What this changes for you", "What to do", "Sources"],
+    lists: ["What to do", "Sources"],
+  },
   "case-study": {
     template: "templates/case-study.md",
     description: "A Darwin Awards entry: one sourced OPSEC failure.",
