@@ -172,8 +172,12 @@ changes and research reports. Set `kind` to one of `law`, `ruling`,
 `enforcement`, `breach`, `policy` or `report`, and `date` to the date of
 the event itself (royal assent, the judgment, the disclosure), not the
 date you wrote the entry. The generator puts new entries at the top of the
-menu, and the entry appears in the Atom feed at `/news/feed.xml`
-automatically.
+menu, and once published the entry appears in the Atom feed at
+`/news/feed.xml` automatically.
+
+News entries marked `status: draft` are left out of the built site, the
+menu and the feed. They still show on the preview server (`npm run serve`)
+so you can review them. Change `status` to `published` to put one live.
 
 Follow `templates/news.md`: a status box, then "The short version", "What
 this changes for you", "What to do" and "Sources", which the validator

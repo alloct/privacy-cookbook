@@ -6,7 +6,7 @@
         <summary>{{ section.title }}</summary>
         <ul class="sidebar__pages">
           <li><a href="{{ section.url }}" {% if page.url == section.url %}aria-current="page"{% endif %}>Overview</a></li>
-          {% for item in section.items %}
+          {% for item in section.items | visibleItems %}
           <li><a href="{{ item.url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.title }}</a></li>
           {% endfor %}
         </ul>

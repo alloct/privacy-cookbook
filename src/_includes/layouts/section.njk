@@ -14,7 +14,7 @@ layout: layouts/base.njk
   {% for s in nav %}
     {% if s.url == page.url %}
     <ul class="page-list" data-pagefind-ignore>
-      {% for item in s.items %}
+      {% for item in s.items | visibleItems %}
       {% set itemPage = collections.all | pageByUrl(item.url) %}
       <li class="page-list__item">
         <a href="{{ item.url }}">

@@ -1,3 +1,4 @@
+import { readFileSync, readdirSync } from "node:fs";
 import { HtmlBasePlugin } from "@11ty/eleventy";
 import markdownItAnchor from "markdown-it-anchor";
 import markdownItContainer from "markdown-it-container";
@@ -19,7 +20,42 @@ function slugify(s) {
     .replace(/^-+|-+$/g, "");
 }
 
+// Privacy News drafts stay off the live site and out of the feed until
+// they are published. They still render on the local preview server
+// (`npm run serve`) so they can be reviewed. Other sections keep the
+// older behaviour: drafts build and show a "draft" badge.
+const HIDE_NEWS_DRAFTS = process.env.ELEVENTY_RUN_MODE === "build";
+const NEWS_DIR = "src/news";
+
+function draftNewsUrls() {
+  const urls = new Set();
+  for (const file of readdirSync(NEWS_DIR)) {
+    if (!file.endsWith(".md") || file === "index.md") continue;
+    const raw = readFileSync(`${NEWS_DIR}/${file}`, "utf8");
+    const front = raw.startsWith("---") ? raw.slice(3, raw.indexOf("\n---", 3)) : "";
+    if (/^status:\s*["']?draft["']?\s*$/m.test(front)) {
+      urls.add(`/news/${file.replace(/\.md$/, "")}/`);
+    }
+  }
+  return urls;
+}
+
 export default function (eleventyConfig) {
+  const hiddenUrls = HIDE_NEWS_DRAFTS ? draftNewsUrls() : new Set();
+
+  // Skip the file entirely, so it has no output page and no feed entry.
+  eleventyConfig.addPreprocessor("news-drafts", "md", (data) => {
+    if (HIDE_NEWS_DRAFTS && data.page.inputPath.includes("/news/") && data.status === "draft") {
+      return false;
+    }
+  });
+
+  // Menu items whose page is not being built (news drafts in a production
+  // build) are left out of the sidebar and section lists.
+  eleventyConfig.addFilter("visibleItems", (items) =>
+    (items || []).filter((i) => !hiddenUrls.has(i.url))
+  );
+
   eleventyConfig.addPlugin(HtmlBasePlugin);
 
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
