@@ -115,7 +115,9 @@ purchase or another person, say so in `needs`.
 Paths live in `src/paths/` and follow `templates/path.md`: who the path is
 for, an ordered list of existing pages under `## The path`, and a
 `## Skip for now` list of advice that does not help in that situation.
-Link to recipes where one exists. A path should not hold advice of its
+Link to recipes where one exists. Add `general: true` to the frontmatter
+of a path that suits most readers rather than one situation; the home page
+shows those as cards and lists the rest below them. A path should not hold advice of its
 own that belongs on a topic page; add it to the topic page and link it.
 
 ```sh

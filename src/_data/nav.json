@@ -14,11 +14,13 @@
     "url": "/paths/",
     "items": [
       { "title": "I'm Starting From Zero", "url": "/paths/starting-from-zero/" },
+      { "title": "I Want to Be a More Private Person", "url": "/paths/more-private/" },
+      { "title": "I Want to Go a Bit Further", "url": "/paths/going-further/" },
+      { "title": "I'm Helping Someone Less Technical", "url": "/paths/helping-family/" },
       { "title": "Someone Got Into My Account", "url": "/paths/account-taken-over/" },
       { "title": "I Tell AI Chatbots Personal Things", "url": "/paths/ai-chatbots/" },
       { "title": "I Post Under Another Name", "url": "/paths/another-name/" },
-      { "title": "I'm Going to a Protest", "url": "/paths/going-to-a-protest/" },
-      { "title": "My Town Uses Plate Readers", "url": "/paths/plate-readers/" }
+      { "title": "I'm Going to a Protest", "url": "/paths/going-to-a-protest/" }
     ]
   },
   {

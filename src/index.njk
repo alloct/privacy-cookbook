@@ -53,20 +53,36 @@ eleventyExcludeFromCollections: true
     </li>
     {% endfor %}
   </ol>
+  <h2>Where to go next</h2>
   <p>
-    Done all three? <a href="/paths/starting-from-zero/">I'm Starting From Zero</a>
-    continues with recovery, browser and backup recipes. If you want to know
-    why any of this matters first, read
+    Done all three? Pick the path that sounds most like you. If you want to
+    know why any of this matters first, read
     <a href="/start-here/threat-modeling/">Threat Modeling</a>. It takes ten
     minutes.
   </p>
-
-  <h2>Something specific going on?</h2>
   {% for section in nav %}
     {% if section.url == "/paths/" %}
+    <ul class="home__sections">
+      {% for item in section.items %}
+      {% set itemPage = collections.all | pageByUrl(item.url) %}
+      {% if itemPage and itemPage.data.general %}
+      <li>
+        <a href="{{ item.url }}">
+          <span class="home__section-title">{{ item.title }}</span>
+          <span class="home__section-desc">{{ itemPage.data.description }}</span>
+        </a>
+      </li>
+      {% endif %}
+      {% endfor %}
+    </ul>
+
+  <h2>Something specific going on?</h2>
     <ul class="home__paths">
       {% for item in section.items %}
+      {% set itemPage = collections.all | pageByUrl(item.url) %}
+      {% if itemPage and not itemPage.data.general %}
       <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+      {% endif %}
       {% endfor %}
     </ul>
     {% endif %}
