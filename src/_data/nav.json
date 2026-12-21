@@ -144,6 +144,8 @@
     "title": "Privacy News",
     "url": "/news/",
     "items": [
+      { "title": "US: Congress renews Section 702 until June 2027", "url": "/news/us-section-702-short-term-renewal/" },
+      { "title": "US: Google settles over Gemini for children", "url": "/news/google-gemini-children-ftc/" },
       { "title": "Canada: Bill C-22, Lawful Access Act", "url": "/news/canada-c-22-lawful-access/" }
     ]
   }
