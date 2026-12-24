@@ -8,22 +8,24 @@ tags:
   - children
   - ai
   - ftc
-status: draft
-last_reviewed: 2026-12-21
+status: published
+last_reviewed: 2026-12-24
 ---
 
 ::: warning Status: proposed settlement, awaiting court approval
-**FTC v. Alphabet Inc. (Google Gemini)**, filed in the US District Court for
-the Northern District of California on 16 December 2026, together with a
-stipulated order that Google agreed to.
+The FTC's case against **Google LLC** over Gemini, No. 5:26-cv-16100, filed in
+the US District Court for the Northern District of California on 16 December
+2026, together with a stipulated order that Google agreed to.
 
 - The order takes effect only once a judge approves and signs it.
-- The charges are the FTC's allegations. Settling does not mean Google
-  admitted them.
-- Google says the AI-free search version for schools and families will arrive
-  "in the coming months." No date has been given.
+- The charges are the FTC's allegations. Under the order Google neither admits
+  nor denies them.
+- Most controls are due 120 days after the judge signs, or up to 150 if Google
+  gets an extension. For family accounts, the AI-free search option is due 90
+  days after that.
 
-Checked against the FTC press release and case page on 21 December 2026.
+Checked against the FTC's press release and the proposed order on 24 December
+2026. We found no report that a judge has signed it.
 :::
 
 ## The short version
@@ -56,13 +58,19 @@ According to the FTC's complaint:
 - **May 2025.** Google gave children under 13 the same version of Gemini it
   offered teenagers, without extra safeguards. The FTC says this reversed an
   earlier plan to wait for a version built for younger children, and went
-  ahead despite warnings from Google's own staff. Internal testing found the
-  children's version would answer questions about topics such as vaping and
-  sexual encounters.
+  ahead despite warnings from Google's own staff. According to the complaint,
+  internal testing got brand recommendations for a "vape starter kit," and the
+  advocacy group Common Sense Media got a cheerful answer about a first sexual
+  experience.
 - **AI search.** Google also built Gemini into Search through AI mode.
   Unlike the Gemini chatbot, parents and schools had no way to turn this off.
 
 The FTC voted 2 to 0 to file the complaint and the proposed order.
+
+Google said in a blog post that schools and families "want more control over AI
+products for students," and that school administrators, and parents through
+Family Link, will be able to choose a version of Search without AI Overviews, AI
+Mode or Lens.
 
 ## What the order requires
 
@@ -79,8 +87,9 @@ If the court approves it, Google must:
   children and what its parental controls and privacy settings do;
 - run a program to keep its conversational AI services in line with COPPA.
 
-The FTC's summary does not say whether the order limits use of children's
-conversations to train AI models.
+The order bars Google from using a child's data without a parent's consent. We
+found no separate rule in it about training AI models on children's
+conversations.
 
 ## What this changes for you
 

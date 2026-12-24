@@ -144,9 +144,20 @@
     "title": "Privacy News",
     "url": "/news/",
     "items": [
-      { "title": "US: Congress renews Section 702 until June 2027", "url": "/news/us-section-702-short-term-renewal/" },
+      { "title": "Netherlands: Court bans sale of Meta's camera glasses", "url": "/news/meta-glasses-netherlands-2026/" },
+      { "title": "US: Congress votes to extend Section 702 to June 2027", "url": "/news/us-section-702-short-term-renewal/" },
       { "title": "US: Google settles over Gemini for children", "url": "/news/google-gemini-children-ftc/" },
-      { "title": "Canada: Bill C-22, Lawful Access Act", "url": "/news/canada-c-22-lawful-access/" }
+      { "title": "Canada: Bill C-22, Lawful Access Act", "url": "/news/canada-c-22-lawful-access/" },
+      { "title": "US: Geofence requests to Google are searches", "url": "/news/chatrie-geofence-2026/" },
+      { "title": "UK: Apple withdraws Advanced Data Protection", "url": "/news/apple-adp-uk-2025/" },
+      { "title": "Salt Typhoon: Phone networks breached for spying", "url": "/news/salt-typhoon-telecoms-2024/" },
+      { "title": "US: Avast banned from selling browsing data for ads", "url": "/news/avast-browsing-data-2024/" },
+      { "title": "Canada: Police need authorization to get your IP address", "url": "/news/canada-bykovets-ip-addresses-2024/" },
+      { "title": "23andMe breach exposes almost 7 million profiles", "url": "/news/23andme-breach-2023/" },
+      { "title": "Canada: Tim Hortons app tracked customers' location", "url": "/news/tim-hortons-location-2022/" },
+      { "title": "US: Police need a warrant for phone location history", "url": "/news/carpenter-cell-location-2018/" },
+      { "title": "Equifax breach exposes 147 million people", "url": "/news/equifax-breach-2017/" },
+      { "title": "US: Leaked order reveals bulk collection of phone records", "url": "/news/nsa-phone-records-2013/" }
     ]
   }
 ]

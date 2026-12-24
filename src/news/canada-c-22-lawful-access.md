@@ -9,7 +9,7 @@ tags:
   - metadata
   - encryption
 status: published
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-24
 ---
 
 ::: warning Status: law, not yet in force
@@ -24,7 +24,7 @@ Statutes of Canada 2026, chapter 34.
   providers it covers, and none have been named yet.
 
 Checked against LEGISinfo and the Library of Parliament legislative summary on
-17 December 2026.
+24 December 2026.
 :::
 
 ## The short version
@@ -136,7 +136,8 @@ settles exactly what this covers.
 **Secret ministerial orders.** The Minister can order a specific provider to
 do things that go beyond the regulations. Each order needs Intelligence
 Commissioner approval, must weigh privacy and cybersecurity impacts, and lasts
-at most two years, though it can be renewed. The provider may not disclose
+at most two years. The House committee removed a way to extend orders without
+going back to the Intelligence Commissioner. The provider may not disclose
 information about the order unless the Minister authorises it. You will not
 know if your provider has received one.
 
@@ -155,7 +156,8 @@ provider that disagrees with an order challenges it in the Federal Court, which
 has exclusive jurisdiction, while the order itself stays confidential.
 
 **Penalties.** Administrative penalties reach $250,000 per day for a company,
-and criminal fines reach $500,000 per day on summary conviction.
+and criminal fines reach $500,000 on summary conviction. Each day an offence
+continues counts as a separate one.
 
 ## The encryption fight
 
@@ -165,15 +167,17 @@ bar the government from compelling providers to decrypt information or to
 encryption. It was defeated 49 to 13. Senators opposing it argued both that it
 would undermine the framework and that it was unnecessary because the bill
 does not touch end-to-end encryption. Asked how it could be both, Senator Tony
-Dean answered, "I obviously believe it can."
+Dean answered, "I obviously believe it can." Public Safety Canada's position is
+that the Act already protects end-to-end encrypted communications.
 
 The House also rejected a Senate amendment requiring that every obligation
-imposed by regulation or order be necessary and proportionate. It accepted one
+imposed by regulation or order be necessary and proportionate. The minister, Gary
+Anandasangaree, says the law strikes "the appropriate balance" between privacy
+and police powers. The House accepted one
 amendment that makes it easier for a provider to refuse an order on security
 grounds, which OpenMedia described as an improvement that is "not airtight."
 
-Signal told both the House and Senate committees that it would leave Canada
-rather than compromise its service. Whether that becomes necessary depends on
+Signal has said that it would leave Canada rather than compromise its service. Whether that becomes necessary depends on
 regulations and orders that have not been written yet.
 
 ## What this changes for you
@@ -251,5 +255,6 @@ The law is passed, but most of what it will actually do is still undecided.
 - [Citizen Lab: "(Un)forced Errors", analysis of Bill C-22](https://citizenlab.ca/research/analysis-of-proposed-surveillance-law-expansion-under-bill-c-22/) (June 2026)
 - [Michael Geist: Senate passes Bill C-22 after rejecting an encryption safeguard](https://www.michaelgeist.ca/2026/12/i-obviously-believe-it-can-senate-passes-bill-c-22-after-rejecting-an-encryption-safeguard-as-both-unnecessary-and-harmful-to-lawful-access/) (December 2026)
 - [OpenMedia: "Bill C-22's passage is a generational mistake"](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) (December 2026)
+- [Citizen Lab: Signal warns it would pull out of Canada](https://citizenlab.ca/signal-warns-it-would-pull-out-of-canada-if-made-to-comply-with-lawful-access-bill/) (2026)
 - [CP24 / Canadian Press: lawful access bill clears final legislative hurdle](https://www.cp24.com/news/canada/2026/12/16/federal-lawful-access-bill-clears-final-legislative-hurdle-awaits-royal-assent/) (December 2026)
 - Background on earlier attempts: [Protecting Canadians from Online Crime Act (Bill C-13, 2014)](https://en.wikipedia.org/wiki/Protecting_Canadians_from_Online_Crime_Act)

@@ -2,6 +2,7 @@
 //   - frontmatter (title, description, status, last_reviewed, tags)
 //   - structure for its page type (scripts/content-types.mjs)
 //   - house style (scripts/style-rules.mjs)
+//   - a passing second review for published news (reviews/README.md)
 //   - that src/_data/nav.json and the files on disk agree
 //   - that each section directory has a data file matching nav.json
 // Run directly (`npm run validate`) or with --stale to list pages whose
@@ -138,6 +139,43 @@ function checkStructure(rel, type, body, data = {}) {
   }
 }
 
+// A published page whose type has a `review` rule needs a record showing that
+// its current version passed the second review.
+function checkReview(rel, type, data) {
+  const rule = CONTENT_TYPES[type]?.review;
+  if (!rule || data.status !== "published") return;
+  const record = `${rule.directory}/${rel.split("/").pop()}`;
+  if (!existsSync(record)) {
+    errors.push(`${rel}: published without a second review; add ${record} (see reviews/README.md)`);
+    return;
+  }
+  const raw = readFileSync(record, "utf8");
+  const { data: review, error, body, bodyStartLine } = parseFrontmatter(raw, record);
+  if (error) {
+    errors.push(`${record}: ${error}`);
+    return;
+  }
+  for (const check of rule.checks) {
+    if (review[check] !== "pass") {
+      errors.push(`${record}: "${check}" is "${review[check] ?? "missing"}"; the entry stays a draft until it is "pass"`);
+    }
+  }
+  if (typeof review.independent !== "boolean") {
+    errors.push(`${record}: "independent" must be true or false (was the reviewer someone other than the writer?)`);
+  }
+  const reviewed = new Date(review.reviewed).getTime();
+  if (Number.isNaN(reviewed)) {
+    errors.push(`${record}: "reviewed" is not a valid date`);
+  } else if (reviewed < new Date(data.last_reviewed).getTime()) {
+    errors.push(`${record}: the entry changed after its second review; check the changes and update "reviewed"`);
+  }
+  const titles = h2s(body).map((h) => h.title);
+  for (const want of rule.requiredHeadings) {
+    if (!titles.includes(want)) errors.push(`${record}: missing the "## ${want}" section; see ${rule.template}`);
+  }
+  checkStyle(record, body, bodyStartLine);
+}
+
 const errors = [];
 const warnings = [];
 const stale = [];
@@ -158,6 +196,7 @@ for (const file of walk(CONTENT_ROOT)) {
   pageUrls.add(data.permalink || url);
 
   checkStructure(rel, typeOf(rel, data), body, data);
+  checkReview(rel, typeOf(rel, data), data);
   checkStyle(rel, body, bodyStartLine);
   checkStyle(rel, `${data.title ?? ""} ${data.description ?? ""} ${data.threat ?? ""}`, 1, " (frontmatter text)");
 

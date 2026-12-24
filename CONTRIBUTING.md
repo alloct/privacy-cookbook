@@ -44,6 +44,7 @@ Search does not work on the live-reload server. To try search, run
 | The menu (sections and page order) | `src/_data/nav.json` |
 | A section's name and layout | `src/<section>/<section>.11tydata.json` |
 | Page types and their required structure | `scripts/content-types.mjs` |
+| Second-review process and records for news | `reviews/` |
 | Starting text for each page type | `templates/` |
 | House style rules | `scripts/style-rules.mjs` |
 | Layouts and styles | `src/_includes/`, `src/assets/` |
@@ -177,14 +178,26 @@ menu, and once published the entry appears in the Atom feed at
 
 News entries marked `status: draft` are left out of the built site, the
 menu and the feed. They still show on the preview server (`npm run serve`)
-so you can review them. Change `status` to `published` to put one live.
+so you can review them.
+
+**Every entry needs a second review before it is published.** The generator
+creates a review record in `reviews/news/` next to the entry. Reopen each
+source, check the entry against it, and fill in the record as described in
+[reviews/README.md](reviews/README.md). When all three checks (sources,
+accuracy, balance) pass, change the entry's `status` to `published`. The
+validator refuses a published entry without a passing record, or one that
+changed after its review.
 
 Follow `templates/news.md`: a status box, then "The short version", "What
 this changes for you", "What to do" and "Sources", which the validator
 checks. Cite the primary source (the bill text, the judgment, the
 regulator's decision, the company's own notice) wherever one exists. When
 a story moves, update the status box and `last_reviewed` rather than
-writing a second entry.
+writing a second entry, and review the change.
+
+Older events are welcome when they still affect what a reader should do. Use
+the date of the event, say in the status box when the entry was written, and
+list what has happened since.
 
 ## Adding a section
 

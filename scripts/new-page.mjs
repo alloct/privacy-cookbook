@@ -85,6 +85,10 @@ if (explicitType && explicitType !== typeOf(file.replaceAll("\\", "/"), {})) {
   text = text.replace(/^---\n/, `---\ntype: ${explicitType}\n`);
 }
 create(file, text);
+if (def.review) {
+  mkdirSync(def.review.directory, { recursive: true });
+  create(join(def.review.directory, `${slug}.md`), fill(def.review.template, { title, today, section, slug }));
+}
 
 const navTitle = type === "recommendation" ? title.replace(/^Recommendations:\s*/, "") : title;
 const entry = { title: navTitle, url: `/${section}/${slug}/` };

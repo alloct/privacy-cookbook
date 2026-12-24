@@ -13,6 +13,9 @@
 // fields: frontmatter keys the type needs. A field with a list of `values`
 // must be one of them.
 //
+// review: published pages of this type need a second-review record (see
+// reviews/README.md) with every check in `checks` set to "pass".
+//
 // lists: level-2 sections that must contain a list (numbered or bulleted).
 //
 // entries: for types made of repeated blocks (one per tool), every level-2
@@ -61,6 +64,14 @@ export const CONTENT_TYPES = {
     template: "templates/news.md",
     description: "A Privacy News entry: a law, ruling, breach or policy change, and what to do about it.",
     directories: ["news"],
+    // Published entries need a passing record in this directory, named after
+    // the entry. The process is in reviews/README.md.
+    review: {
+      directory: "reviews/news",
+      template: "templates/news-review.md",
+      checks: ["sources", "accuracy", "balance"],
+      requiredHeadings: ["Claims checked", "Balance", "Changed in review", "Not confirmed"],
+    },
     newestFirst: true,
     fields: {
       date: { description: "the date of the event itself, e.g. royal assent or a ruling, as YYYY-MM-DD" },
