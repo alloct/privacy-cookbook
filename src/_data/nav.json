@@ -145,8 +145,11 @@
     "url": "/news/",
     "items": [
       { "title": "Netherlands: Court bans sale of Meta's camera glasses", "url": "/news/meta-glasses-netherlands-2026/" },
+      { "title": "US: Roblox sued by the FTC, settles with Texas", "url": "/news/roblox-ftc-texas-age-checks/" },
       { "title": "US: Congress votes to extend Section 702 to June 2027", "url": "/news/us-section-702-short-term-renewal/" },
+      { "title": "US: Quest Diagnostics breach exposes 2.45 million patients", "url": "/news/quest-diagnostics-breach-2026/" },
       { "title": "US: Google settles over Gemini for children", "url": "/news/google-gemini-children-ftc/" },
+      { "title": "US: Guitar Center breach exposes 4.4 million customers", "url": "/news/guitar-center-breach-2026/" },
       { "title": "Canada: Bill C-22, Lawful Access Act", "url": "/news/canada-c-22-lawful-access/" },
       { "title": "US: Geofence requests to Google are searches", "url": "/news/chatrie-geofence-2026/" },
       { "title": "UK: Apple withdraws Advanced Data Protection", "url": "/news/apple-adp-uk-2025/" },
