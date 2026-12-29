@@ -22,6 +22,12 @@ around 130,000 other devices such as gunshot detectors and network
 equipment, and volunteer mappers have logged roughly 144,000 plate readers
 of all makes nationwide.
 
+::: warning Older search logs go on 1 January 2027
+Flock says it will permanently delete its search and video audit logs from
+before 2025 on that date. If you want your agency's older logs, see
+[what to do about it](#older-logs-are-being-deleted).
+:::
+
 ## Where the cameras are
 
 [DeFlock](https://deflock.org) is the main crowdsourced mapping project. It
@@ -89,6 +95,56 @@ Every state has its own public records statute, and that statute, not federal
 FOIA, is what applies to a city police department or county sheriff. Cite it by
 name. See the [research methods](/flock-off/methods/) page for how to word a
 request so it produces a usable spreadsheet rather than a printout.
+
+## Older logs are being deleted
+
+On 16 December 2026 Flock
+[announced](https://www.flocksafety.com/blog/updating-lpr-and-video-audit-log-retention)
+that it will keep plate search and video audit logs for two years instead of
+indefinitely. On 1 January 2027 it will permanently delete logs dated before
+1 January 2025 from its platform, and from then on older logs drop off as they
+pass two years.
+
+Flock says it is responding to conflicting state laws: Virginia requires
+deletion after two years, with exceptions for ongoing cases, while Utah requires
+some search records to be kept for at least five. It says agencies can use its
+bulk export tools to keep their own copies. The ACLU
+[urged state attorneys general](https://www.spokesman.com/stories/2026/dec/23/flock-plans-to-delete-police-search-logs-will-evid/)
+to step in before evidence of misuse is lost.
+
+The deletion covers Flock's copy. Whether the older logs survive in your area
+depends on whether your agency exported them, so:
+
+1. **File a records request before 1 January if you can.** Ask for the
+   Organization Audit and Network Audit covering everything before 1 January
+   2025, as spreadsheets. In some states a pending request legally blocks
+   destruction, including
+   [Washington](https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.100) and, for
+   local government records,
+   [Texas](https://texas.public.law/statutes/tex._local_gov't_code_section_202.002).
+   Name your state's rule if it has one.
+2. **Ask separately for preservation.** Write to the records officer, the chief,
+   and the city or county attorney, asking them to export the logs now and to
+   tell Flock to hold them. Do not assume your request does this by itself.
+   Flock [has not said](https://www.military.com/flock-safety-will-delete-records-of-who-searched-its-cameras-before-2025-including-federal-agencies)
+   whether a records request to an agency stops the deletion. It does say
+   agencies can ask it to preserve records.
+3. **After 1 January, ask anyway.** Request any exported copies, and any emails
+   or decisions about whether to export. If nothing was kept, ask which
+   retention schedule allowed that. An answer of "we have no records" is worth
+   having in writing.
+4. **For newer logs, do not wait.** Each month that passes now removes another
+   month from the far end.
+
+If you are in a legal dispute where these logs could matter, tell your lawyer
+about the date. A formal preservation demand is a different tool from a records
+request.
+
+In Monterey Park, California, a residents' group
+[asked a court on 14 December](https://www.yahoo.com/news/us/articles/california-city-demanded-flock-erase-183000639.html)
+to order the city to preserve its logs. The city says it has asked Flock to hold
+them. As of 28 December no ruling had been reported, and Flock had not said
+whether it would comply.
 
 ## What the records have already shown
 

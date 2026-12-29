@@ -80,7 +80,7 @@ text reason, a case number, and filters such as vehicle make. Some agencies also
 run a public Transparency Portal, but the audit published there is heavily
 redacted and normally identifies users only by an opaque identifier.
 
-Three limits to keep in mind:
+Four limits to keep in mind:
 
 - The audit records the search, not the result. It shows that someone looked,
   not what they found or what they did next.
@@ -90,6 +90,9 @@ Three limits to keep in mind:
   network audits, citing officer safety, and agencies have been advised to keep
   stated reasons as vague as the rules allow. Blanket entries like
   "investigation" are now common.
+- The records expire. From 1 January 2027 Flock keeps audit logs for two years
+  and deletes anything older, so an older log exists only if the agency exported
+  it. See [older logs are being deleted](/flock-off/united-states/#older-logs-are-being-deleted).
 
 ## Write a request that works
 
