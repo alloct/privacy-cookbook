@@ -11,22 +11,27 @@ tags:
   - gdpr
   - ai
 status: published
-last_reviewed: 2026-12-24
+last_reviewed: 2026-12-29
 ---
 
-::: warning Status: in force now, appeal announced
+::: warning Status: sales ban in force, one order starts in January, appeal announced
 Two interim rulings by the Amsterdam District Court on 24 December 2026, one
 brought by the foundations Offlimits and The Firewall and one by the consumer
 association Consumentenbond.
 
-- **Interim:** these are fast-track decisions. They apply right away, but a
-  higher court or a full trial could come to a different result.
+- **In force now:** the sales ban and one order on using recordings, both from the
+  foundations' case. They apply even while an appeal is running.
+- **From about 7 January 2027:** a second, broader order on using recordings, from
+  the Consumentenbond case. It starts two weeks after the ruling.
+- **Interim:** these are fast-track decisions. A higher court or a full trial
+  could come to a different result.
 - **Appeal:** Meta says it "fundamentally" disagrees and will appeal.
 - **Penalties:** €100,000 a day per order, up to €10 million each, from 18
-  January 2027.
+  January 2027, and only once the groups that won have formally served the
+  rulings on Meta.
 - **Where:** the sales ban covers the Netherlands only.
 
-Checked against press reports on 24 December 2026. We could not open the
+Checked against press and legal reports on 29 December 2026. We could not open the
 rulings themselves (ECLI:NL:RBAMS:2026:12601 and 12602), so the details here
 rest on reporting that agrees across several outlets. This box will be updated.
 :::
@@ -94,4 +99,6 @@ are already in use. Assume that a recording light can be missed.
 - Associated Press via ABC News (US), [Dutch court bans sales of Meta glasses in the Netherlands](https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747) (24 December 2026)
 - ABC News (Australia), [Dutch court bans sale of Meta glasses, citing privacy concerns](https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098) (24 December 2026), including Meta's response
 - HBP Media, [report on the rulings and penalties](https://hbpmedia.nl/nieuws/rechter-grijpt-in-bij-slimme-brillen-meta-dwangsom-kan-oplopen-tot-10-miljoen-euro) (24 December 2026, in Dutch)
+- PPC Land, [Dutch court bans sale of Meta's camera glasses](https://ppc.land/dutch-court-bans-sale-of-metas-camera-glasses-the-little-light-fell-short/) (December 2026), start dates and penalties, citing the rulings by paragraph
+- Recording Law, [Dutch Court Bans Meta Glasses Sales in Interim Privacy Ruling](https://www.recordinglaw.com/news/netherlands-court-bans-meta-glasses-sales/) (December 2026), the same points from its own reading
 - The Company Chronicle, [comparison of the two rulings](https://thecompanychronicle.com/story/dutch-court-bans-meta-glasses-sales-netherlands-december-24-2026) (24 December 2026)

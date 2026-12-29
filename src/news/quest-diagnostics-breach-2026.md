@@ -8,7 +8,7 @@ tags:
   - united-states
   - health-data
   - identity-theft
-status: draft
+status: published
 last_reviewed: 2026-12-28
 ---
 

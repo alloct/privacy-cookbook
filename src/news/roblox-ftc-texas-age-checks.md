@@ -9,7 +9,7 @@ tags:
   - ftc
   - age-verification
   - biometrics
-status: draft
+status: published
 last_reviewed: 2026-12-28
 ---
 
